@@ -101,9 +101,9 @@ We test a difference from unchanged electron neutrinos, not oscillation. Chen, H
 
 In 2002 the Sudbury Neutrino Observatory reported “direct evidence for neutrino flavor transformation” [1]. Its detector held heavy water, in which the hydrogen nuclei are deuterons, each made of one proton and one neutron. Solar neutrinos from the decay of boron-8 react there in three ways:
 
-\[ \begin{align*}\nu_e + d &\to p + p + e^- && \text{charged current (CC), electron neutrinos only,}\\
+\[ \begin{aligned}\nu_e + d &\to p + p + e^- && \text{charged current (CC), electron neutrinos only,}\\
 \nu_x + d &\to p + n + \nu_x && \text{neutral current (NC), all types $x=e,\mu,\tau$,}\\
-\nu_x + e^- &\to \nu_x + e^- && \text{electron scattering (ES), mostly electron neutrinos.}\end{align*} \]
+\nu_x + e^- &\to \nu_x + e^- && \text{electron scattering (ES), mostly electron neutrinos.}\end{aligned} \]
 
 SNO converted each count into the neutrino flux that would produce it. In units of \(10^6\) per cm\(^2\) and second the results were \(1.76\) (CC), \(2.39\) (ES) and \(5.09\) (NC). If only electron neutrinos arrived, the three numbers would agree. SNO stated the excess as a flux of
 \(3.41\) of other types, \(5.3\) standard deviations above zero.
@@ -415,17 +415,12 @@ over \(\phi_e\), \(\phi_x\) and \(q\). In one version \(q=(k_{\mathrm{NC}},k_{\m
 
 \(C\) is the sum of a statistical and a systematic part. The statistical errors are those on the side facing the hypothesis, \(0.06\) (CC), \(0.43\) (NC) and \(0.23\) (ES), with the printed correlations \(-0.520\) (CC, NC), \(-0.162\) (CC, ES) and \(-0.105\) (NC, ES). Each of the 14 systematic sources in Table XXIV of [6] shifts the three fluxes together, with the printed signs, in the direction that lowers NC; the products of these shifts are added.
 These sources do not include the cross-sections, for which SNO prints a separate line [1]. The cross-section error therefore enters only through \(K\) and is not counted twice. In units of \((10^6 \mathrm{cm}^{-2} \mathrm{s}^{-1})^2\), order CC, NC, ES:
-\[
-C=
 
-0.0118 & -0.0333 & 0.0064  
-
--0.0333 & 0.3727 & -0.0263  
-
-0.0064 & -0.0263 & 0.0654
-
-.
-\]
+\[ C=\begin{pmatrix}
+0.0118 & -0.0333 & 0.0064 \\
+-0.0333 & 0.3727 & -0.0263 \\
+0.0064 & -0.0263 & 0.0654 \\
+\end{pmatrix}. \]
 
 #### Errors of the cross-sections.
 
