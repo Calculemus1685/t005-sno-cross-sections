@@ -1,0 +1,21 @@
+{
+ "inputs_derived_from_SNO_neutrino_data": [],
+ "error_growth_factor": 1.0,
+ "limit_for_O2": 2,
+ "quadrature_percent": {
+  "NC_2002": 1.32,
+  "CC_2002": 1.52,
+  "NC_2005": 1.12,
+  "CC_2005": 1.16
+ },
+ "printed_percent": {
+  "2002": {
+   "NC": 1.3,
+   "CC": 1.8
+  },
+  "2005": {
+   "NC": 1.1,
+   "CC": 1.2
+  }
+ }
+}

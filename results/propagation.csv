@@ -1,0 +1,18 @@
+case,k_NC,k_NC_error,k_CC,k_CC_error,k_correlation,Z_2002_linear,Z_2002_log,Z_2011_linear,Z_2011_log,note
+a SNO's own errors,1.000,0.013,1.000,0.018,0.748,5.360,5.360,42.968,43.024,2002: 1.3% and 1.8%; 2011: 1.1% and 1.2% added by us (D7)
+b1 reactor mean,0.933,0.085,0.954,0.095,0.008,4.534,4.573,6.592,8.217,"Rovno 1991, Krasnoyarsk 2000, Bugey after erratum"
+b2 Bugey alone,1.015,0.142,0.902,0.197,-0.540,3.311,3.213,2.622,3.252,"after erratum, second hand"
+b3 CC from Los Alamos,0.933,0.085,0.930,0.323,0.000,3.966,3.961,2.021,3.195,only neutrino measurement; not a condition
+"b1 with Bugey 3.29, 1.10",0.942,0.086,0.975,0.097,0.007,4.573,4.624,6.637,8.295,"traceable Bugey values, required variation (A9)"
+"b2 with Bugey 3.29, 1.10",1.060,0.149,1.045,0.227,-0.599,3.140,3.085,2.784,3.518,"traceable Bugey values, required variation (A9)"
+b1 centred on 1,1.000,0.092,1.000,0.100,0.008,4.449,4.519,6.511,8.060,same relative errors
+b2 centred on 1,1.000,0.140,1.000,0.218,-0.540,3.404,3.326,2.821,3.616,same relative errors
+b1 with KRA2002a,0.975,0.088,0.954,0.085,0.071,4.504,4.538,7.234,8.635,abstract only
+b1 with KRA2002b,0.963,0.087,0.971,0.078,0.136,4.730,4.761,8.254,9.575,abstract only
+b1 with Savannah River,0.899,0.081,0.935,0.091,0.063,4.639,4.668,6.923,8.739,"closed source, second hand"
+b1 NC and CC errors independent,0.933,0.085,0.954,0.095,0.274,4.678,4.721,7.123,9.438,ignores the common subtraction
+"b1, calculation without SNO's corrections",0.957,0.088,0.994,0.099,0.008,4.584,4.648,6.648,8.327,after gate (b) failed for one of four values (D15)
+"b1, Kopeikin spectrum",0.981,0.090,1.001,0.100,0.008,4.523,4.592,6.586,8.206,after gate (b) failed for one of four values (D15)
+b2 NC and CC errors independent,1.015,0.142,0.902,0.197,0.082,3.506,3.455,2.955,4.079,ignores the common subtraction
+"b2, calculation without SNO's corrections",1.042,0.146,0.940,0.205,-0.540,3.219,3.131,2.649,3.300,after gate (b) failed for one of four values (D15)
+"b2, Kopeikin spectrum",1.064,0.149,0.949,0.207,-0.540,3.131,3.049,2.628,3.262,after gate (b) failed for one of four values (D15)

@@ -1,0 +1,162 @@
+{
+ "note": "Every term of the cross-section error SNO quoted, percent. null = not listed in that paper.",
+ "printed_total": {
+  "2002": {
+   "NC": 1.3,
+   "CC": 1.8
+  },
+  "2005": {
+   "NC": 1.1,
+   "CC": 1.2
+  }
+ },
+ "inputs": [
+  {
+   "input": "gA, axial coupling of the nucleon",
+   "NC_2002": 0.6,
+   "CC_2002": 0.6,
+   "NC_2005": 0.5,
+   "CC_2005": 0.5,
+   "source": "nucl-ex/0204008 p. 5 ref. 7; nucl-ex/0502021 p. 40 ref. 45",
+   "origin": "neutron beta decay, 1.267 +/- 0.004, PDG 2000 (nucl-th/0201062 p. 5; hep-ph/0106128 p. 1)",
+   "derived_from_SNO_data": "no"
+  },
+  {
+   "input": "difference between the two calculations",
+   "NC_2002": 0.6,
+   "CC_2002": 0.6,
+   "NC_2005": null,
+   "CC_2005": null,
+   "source": "nucl-ex/0204008 p. 5 ref. 7",
+   "origin": "comparison of nucl-th/0009012 with nucl-th/0008032; the latter's free constant 5.6 was fitted to the former (nucl-th/0008032 p. 16), so the two are not independent",
+   "derived_from_SNO_data": "no"
+  },
+  {
+   "input": "radiative corrections",
+   "NC_2002": 0.1,
+   "CC_2002": 0.3,
+   "NC_2005": 0.1,
+   "CC_2005": 0.3,
+   "source": "nucl-ex/0204008 p. 5 ref. 7; nucl-ex/0502021 p. 40 ref. 45",
+   "origin": "calculation, nucl-th/0110051; the only SNO input is the detector's photon threshold, not data",
+   "derived_from_SNO_data": "no"
+  },
+  {
+   "input": "real photons neglected by SNO",
+   "NC_2002": 0.0,
+   "CC_2002": 0.7,
+   "NC_2005": null,
+   "CC_2005": null,
+   "source": "nucl-ex/0204008 p. 5 ref. 7",
+   "origin": "SNO detector simulation",
+   "derived_from_SNO_data": "not an input from SNO neutrino data"
+  },
+  {
+   "input": "nuclear part of the calculation",
+   "NC_2002": 1.0,
+   "CC_2002": 1.0,
+   "NC_2005": 1.0,
+   "CC_2005": 1.0,
+   "source": "nucl-ex/0204008 p. 5 ref. 7; nucl-th/0201062 p. 10",
+   "origin": "judgment of the authors from: energy dependence 0.2% (p. 8), agreement with a second method within 1% (p. 9), exchange of the nuclear force, negligible (p. 9). Fixed by the tritium half-life (pp. 3, 6); its error gives 0.5% (p. 9)",
+   "derived_from_SNO_data": "no"
+  }
+ ],
+ "other_inputs_of_the_calculation": [
+  {
+   "input": "nuclear forces",
+   "origin": "nucleon-nucleon scattering data (AV18, CD-Bonn)",
+   "source": "nucl-th/0201062 pp. 3, 7",
+   "derived_from_SNO_data": "no"
+  },
+  {
+   "input": "weak coupling and Vud",
+   "origin": "superallowed nuclear beta decays",
+   "source": "nucl-th/0201062 p. 4",
+   "derived_from_SNO_data": "no"
+  },
+  {
+   "input": "vector two-body current",
+   "origin": "checked on capture of neutrons by protons",
+   "source": "nucl-th/0201062 p. 7; nucl-th/0009012 p. 19",
+   "derived_from_SNO_data": "no"
+  },
+  {
+   "input": "axial form factor",
+   "origin": "neutrino and antineutrino scattering, pion electroproduction; no effect at these energies",
+   "source": "nucl-th/0201062 p. 5",
+   "derived_from_SNO_data": "no"
+  },
+  {
+   "input": "boron-8 spectrum shape",
+   "origin": "laboratory alpha spectrum after boron-8 decay (nucl-ex/0003006)",
+   "source": "nucl-ex/0610020 p. 6",
+   "derived_from_SNO_data": "no"
+  }
+ ],
+ "values_of_L1A": [
+  {
+   "value": "5.6",
+   "origin": "fit to nucl-th/0009012",
+   "used_by_SNO": "yes, then rescaled to nucl-th/0201062",
+   "derived_from_SNO_data": "no",
+   "source": "nucl-ex/0502021 p. 27; nucl-ex/0610020 pp. 6, 68"
+  },
+  {
+   "value": "4.0",
+   "origin": "equivalent of nucl-th/0201062",
+   "used_by_SNO": "equivalent",
+   "derived_from_SNO_data": "no",
+   "source": "nucl-th/0210073 p. 9"
+  },
+  {
+   "value": "4.2 +/- 3.7 (4.2 +/- 0.1 without theory error)",
+   "origin": "tritium decay",
+   "used_by_SNO": "no",
+   "derived_from_SNO_data": "no",
+   "source": "nucl-th/0206026 p. 4; nucl-th/0210073 p. 9"
+  },
+  {
+   "value": "3.6 +/- 5.5",
+   "origin": "reactor measurements",
+   "used_by_SNO": "no",
+   "derived_from_SNO_data": "no",
+   "source": "nucl-th/0206026 p. 6"
+  },
+  {
+   "value": "4.8 +/- 6.7",
+   "origin": "oscillations of the Sun, with a solar model",
+   "used_by_SNO": "no",
+   "derived_from_SNO_data": "no",
+   "source": "nucl-th/0206026 p. 4"
+  },
+  {
+   "value": "4.0 +/- 6.3",
+   "origin": "SNO and Super-Kamiokande",
+   "used_by_SNO": "no",
+   "derived_from_SNO_data": "YES",
+   "source": "nucl-th/0210073 p. 9"
+  },
+  {
+   "value": "4.5 +18 -12",
+   "origin": "solar neutrino data with SNO",
+   "used_by_SNO": "no",
+   "derived_from_SNO_data": "YES",
+   "source": "hep-ph/0307227 p. 1"
+  },
+  {
+   "value": "4.9 +1.9 -1.5",
+   "origin": "chiral theory, constants from scattering, nuclear properties and tritium decay",
+   "used_by_SNO": "no, 2020",
+   "derived_from_SNO_data": "no",
+   "source": "arXiv:1911.12659 pp. 6, 9"
+  },
+  {
+   "value": "3.9 (0.2)(1.0)(0.4)(0.9)",
+   "origin": "lattice calculation",
+   "used_by_SNO": "no, 2017",
+   "derived_from_SNO_data": "no",
+   "source": "arXiv:1610.04545 p. 1"
+  }
+ ]
+}

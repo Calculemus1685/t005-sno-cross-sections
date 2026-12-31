@@ -1,0 +1,1478 @@
+{
+ "gate_phi": {
+  "printed": "3.42",
+  "value": 3.419766728578125,
+  "source": "P[\"gate_a_2002\"][\"phi_mutau_with_full_covariance\"]",
+  "ok": true
+ },
+ "gate_Z": {
+  "printed": "5.36",
+  "value": 5.360224009736145,
+  "source": "case(\"a SNO's own errors\")",
+  "ok": true
+ },
+ "gate_Z_SK": {
+  "printed": "5.54",
+  "value": 5.5365916049920045,
+  "source": "pair[\"SNO CC, NC, ES and SK\"][\"a\"]",
+  "ok": true
+ },
+ "gate_stat": {
+  "printed": "0.45",
+  "value": 0.45355566708554174,
+  "source": "P[\"gate_a_2002\"][\"stat_error\"]",
+  "ok": true
+ },
+ "gate_stat_corr": {
+  "printed": "-0.69",
+  "value": -0.6862156874990986,
+  "source": "P[\"gate_a_2002\"][\"stat_correlation\"]",
+  "ok": true
+ },
+ "gate_xs_percent": {
+  "printed": "1.4",
+  "value": 1.40517427241046,
+  "source": "P[\"gate_a_2002\"][\"cross_section_error_of_phi_mutau_percent_ours_NC_minus_CC\"]",
+  "ok": true
+ },
+ "gateb_kra_nc": {
+  "printed": "1.06",
+  "value": 1.061393512813753,
+  "source": "P[\"gate_b_calculated_over_printed_theory\"][\"Krasnoyarsk NC\"]",
+  "ok": true
+ },
+ "gateb_kra_cc": {
+  "printed": "1.095",
+  "value": 1.0950485473972877,
+  "source": "P[\"gate_b_calculated_over_printed_theory\"][\"Krasnoyarsk CC\"]",
+  "ok": true
+ },
+ "gateb_rov_nc": {
+  "printed": "1.05",
+  "value": 1.0512150343580156,
+  "source": "P[\"gate_b_calculated_over_printed_theory\"][\"Rovno NC\"]",
+  "ok": true
+ },
+ "gateb_rov_cc": {
+  "printed": "0.98",
+  "value": 0.9786241296714325,
+  "source": "P[\"gate_b_calculated_over_printed_theory\"][\"Rovno CC\"]",
+  "ok": true
+ },
+ "b1_Z": {
+  "printed": "4.53",
+  "value": 4.534409744415208,
+  "source": "case(\"b1 reactor mean\")",
+  "ok": true
+ },
+ "b2_Z": {
+  "printed": "3.21",
+  "value": 3.212731570473285,
+  "source": "case(\"b2 Bugey alone\")",
+  "ok": true
+ },
+ "b3_Z": {
+  "printed": "3.96",
+  "value": 3.960612833461302,
+  "source": "case(\"b3 CC from Los Alamos\")",
+  "ok": true
+ },
+ "b1_kNC": {
+  "printed": "0.933",
+  "value": 0.9331863371432747,
+  "source": "km(\"b1 reactor mean\", 0)",
+  "ok": true
+ },
+ "b1_kNC_err": {
+  "printed": "0.085",
+  "value": 0.0854867791074417,
+  "source": "ke(\"b1 reactor mean\", 0)",
+  "ok": true
+ },
+ "b1_kCC": {
+  "printed": "0.954",
+  "value": 0.9541309792591987,
+  "source": "km(\"b1 reactor mean\", 1)",
+  "ok": true
+ },
+ "b1_kCC_err": {
+  "printed": "0.095",
+  "value": 0.09499746768253549,
+  "source": "ke(\"b1 reactor mean\", 1)",
+  "ok": true
+ },
+ "b2_kNC": {
+  "printed": "1.015",
+  "value": 1.0151797312101567,
+  "source": "km(\"b2 Bugey alone\", 0)",
+  "ok": true
+ },
+ "b2_kNC_err": {
+  "printed": "0.142",
+  "value": 0.14185286419228774,
+  "source": "ke(\"b2 Bugey alone\", 0)",
+  "ok": true
+ },
+ "b2_kCC": {
+  "printed": "0.902",
+  "value": 0.9021742359525488,
+  "source": "km(\"b2 Bugey alone\", 1)",
+  "ok": true
+ },
+ "b2_kCC_err": {
+  "printed": "0.197",
+  "value": 0.19708187632691618,
+  "source": "ke(\"b2 Bugey alone\", 1)",
+  "ok": true
+ },
+ "b3_kCC": {
+  "printed": "0.930",
+  "value": 0.930198247205651,
+  "source": "km(\"b3 CC from Los Alamos\", 1)",
+  "ok": true
+ },
+ "b3_kCC_err": {
+  "printed": "0.323",
+  "value": 0.3231986964478737,
+  "source": "ke(\"b3 CC from Los Alamos\", 1)",
+  "ok": true
+ },
+ "b1_2011": {
+  "printed": "6.59",
+  "value": 6.592028892825865,
+  "source": "case(\"b1 reactor mean\", \"2011\")",
+  "ok": true
+ },
+ "b2_2011": {
+  "printed": "2.62",
+  "value": 2.6221473255908943,
+  "source": "case(\"b2 Bugey alone\", \"2011\")",
+  "ok": true
+ },
+ "b3_2011": {
+  "printed": "2.02",
+  "value": 2.0205918092818447,
+  "source": "case(\"b3 CC from Los Alamos\", \"2011\")",
+  "ok": true
+ },
+ "b2_2011_SK": {
+  "printed": "5.55",
+  "value": 5.5515773945481355,
+  "source": "P[\"post_hoc_2011_with_SK2001\"][\"b2\"]",
+  "ok": true
+ },
+ "b2_SK": {
+  "printed": "3.83",
+  "value": 3.8311991973788553,
+  "source": "pair[\"SNO CC, NC, ES and SK\"][\"b2\"]",
+  "ok": true
+ },
+ "b1_printed_bugey": {
+  "printed": "4.57",
+  "value": 4.573090662037632,
+  "source": "case(\"b1 with Bugey 3.29, 1.10\")",
+  "ok": true
+ },
+ "b2_printed_bugey": {
+  "printed": "3.08",
+  "value": 3.0849638146778235,
+  "source": "case(\"b2 with Bugey 3.29, 1.10\")",
+  "ok": true
+ },
+ "b1_centred": {
+  "printed": "4.45",
+  "value": 4.448785471453966,
+  "source": "case(\"b1 centred on 1\")",
+  "ok": true
+ },
+ "b2_centred": {
+  "printed": "3.33",
+  "value": 3.3257722929075126,
+  "source": "case(\"b2 centred on 1\")",
+  "ok": true
+ },
+ "b1_kra2002a": {
+  "printed": "4.50",
+  "value": 4.503786050898635,
+  "source": "case(\"b1 with KRA2002a\")",
+  "ok": true
+ },
+ "b1_kra2002b": {
+  "printed": "4.73",
+  "value": 4.729614030973259,
+  "source": "case(\"b1 with KRA2002b\")",
+  "ok": true
+ },
+ "b1_srp": {
+  "printed": "4.64",
+  "value": 4.638990089200679,
+  "source": "case(\"b1 with Savannah River\")",
+  "ok": true
+ },
+ "b1_kop": {
+  "printed": "4.52",
+  "value": 4.522879547259761,
+  "source": "case(\"b1, Kopeikin spectrum\")",
+  "ok": true
+ },
+ "b2_kop": {
+  "printed": "3.05",
+  "value": 3.0493215696368865,
+  "source": "case(\"b2, Kopeikin spectrum\")",
+  "ok": true
+ },
+ "b1_nocorr": {
+  "printed": "4.58",
+  "value": 4.5842025763809495,
+  "source": "case(\"b1, calculation without SNO's corrections\")",
+  "ok": true
+ },
+ "b2_nocorr": {
+  "printed": "3.13",
+  "value": 3.131102317914984,
+  "source": "case(\"b2, calculation without SNO's corrections\")",
+  "ok": true
+ },
+ "b2_edge": {
+  "printed": "2.91",
+  "value": 2.9109372227876222,
+  "source": "K[\"b2 edge\"][\"printed rates, Kopeikin\"][\"Z\"]",
+  "ok": true
+ },
+ "c1_low": {
+  "printed": "5.02",
+  "value": 5.022922045386102,
+  "source": "P[\"c1_L1A_free\"][\"alpha_ours_true_cross_sections_1.29_1.19\"][\"Z_2002\"]",
+  "ok": true
+ },
+ "c1_high": {
+  "printed": "5.16",
+  "value": 5.164536565719567,
+  "source": "P[\"c1_L1A_free\"][\"alpha_Chen_et_al_1.3_1.0\"][\"Z_2002\"]",
+  "ok": true
+ },
+ "c2": {
+  "printed": "4.95",
+  "value": 4.9485677525122345,
+  "source": "P[\"c2_common_factor_free\"][\"Z_2002\"][\"k\"]",
+  "ok": true
+ },
+ "r_rov_nc": {
+  "printed": "0.871",
+  "value": 0.8709355465979115,
+  "source": "rk(\"ROV1991\", \"NC\")",
+  "ok": true
+ },
+ "r_rov_nc_e": {
+  "printed": "0.152",
+  "value": 0.15200214531577494,
+  "source": "rk(\"ROV1991\", \"NC\", \"err\")",
+  "ok": true
+ },
+ "r_rov_cc": {
+  "printed": "1.107",
+  "value": 1.1069963436289438,
+  "source": "rk(\"ROV1991\", \"CC\")",
+  "ok": true
+ },
+ "r_rov_cc_e": {
+  "printed": "0.148",
+  "value": 0.14809601304603626,
+  "source": "rk(\"ROV1991\", \"CC\", \"err\")",
+  "ok": true
+ },
+ "r_kra_nc": {
+  "printed": "0.915",
+  "value": 0.9154927945918725,
+  "source": "rk(\"KRA2000\", \"NC\")",
+  "ok": true
+ },
+ "r_kra_nc_e": {
+  "printed": "0.089",
+  "value": 0.08888279559144392,
+  "source": "rk(\"KRA2000\", \"NC\", \"err\")",
+  "ok": true
+ },
+ "r_kra_cc": {
+  "printed": "0.896",
+  "value": 0.8961323345410831,
+  "source": "rk(\"KRA2000\", \"CC\")",
+  "ok": true
+ },
+ "r_kra_cc_e": {
+  "printed": "0.102",
+  "value": 0.10241512394755234,
+  "source": "rk(\"KRA2000\", \"CC\", \"err\")",
+  "ok": true
+ },
+ "r_bug_nc": {
+  "printed": "1.015",
+  "value": 1.0151797312101567,
+  "source": "rk(\"BUG2001\", \"NC\")",
+  "ok": true
+ },
+ "r_bug_nc_e": {
+  "printed": "0.129",
+  "value": 0.12891171189970244,
+  "source": "rk(\"BUG2001\", \"NC\", \"err\")",
+  "ok": true
+ },
+ "r_bug_cc": {
+  "printed": "0.902",
+  "value": 0.9021742359525488,
+  "source": "rk(\"BUG2001\", \"CC\")",
+  "ok": true
+ },
+ "r_bug_cc_e": {
+  "printed": "0.190",
+  "value": 0.18993141809527345,
+  "source": "rk(\"BUG2001\", \"CC\", \"err\")",
+  "ok": true
+ },
+ "r_srp_nc": {
+  "printed": "0.690",
+  "value": 0.6903230457602145,
+  "source": "rk(\"SRP1979\", \"NC\")",
+  "ok": true
+ },
+ "r_rov90_nc": {
+  "printed": "1.028",
+  "value": 1.0284109775325894,
+  "source": "rk(\"ROV1990\", \"NC\")",
+  "ok": true
+ },
+ "r_kra90_nc": {
+  "printed": "0.889",
+  "value": 0.8888279559144393,
+  "source": "rk(\"KRA1990\", \"NC\")",
+  "ok": true
+ },
+ "chi2_nc": {
+  "printed": "0.61",
+  "value": 0.6119000967788208,
+  "source": "P[\"cases\"][\"b1 reactor mean\"][\"mean\"][\"chi2\"][\"NC\"]",
+  "ok": true
+ },
+ "chi2_cc": {
+  "printed": "1.46",
+  "value": 1.4609848372043839,
+  "source": "P[\"cases\"][\"b1 reactor mean\"][\"mean\"][\"chi2\"][\"CC\"]",
+  "ok": true
+ },
+ "lampf_calc": {
+  "printed": "0.559",
+  "value": 0.5590206190584628,
+  "source": "P[\"los_alamos_calculated_1e-40\"]",
+  "ok": true
+ },
+ "largest95": {
+  "printed": "1.63",
+  "value": 1.6259882222567332,
+  "source": "P[\"verdict\"][\"largest_single_95_limit\"]",
+  "ok": true
+ },
+ "mean_plus_3": {
+  "printed": "1.19",
+  "value": 1.1896466744655998,
+  "source": "P[\"verdict\"][\"b1_mean_plus_3_errors\"]",
+  "ok": true
+ },
+ "F0": {
+  "printed": "2.96",
+  "value": 2.9631418898753363,
+  "source": "inv[\"2002 all three reactions\"][\"F0_NC\"]",
+  "ok": true
+ },
+ "F3": {
+  "printed": "1.79",
+  "value": 1.7860046968162409,
+  "source": "inv[\"2002 all three reactions\"][\"F3_NC\"]",
+  "ok": true
+ },
+ "F2": {
+  "printed": "2.15",
+  "value": 2.1475851019964787,
+  "source": "inv[\"2002 all three reactions\"][\"F2_NC\"]",
+  "ok": true
+ },
+ "F0_pair": {
+  "printed": "2.89",
+  "value": 2.8920454545454533,
+  "source": "inv[\"2002 NC and CC only\"][\"F0_NC\"]",
+  "ok": true
+ },
+ "F0_2011": {
+  "printed": "3.15",
+  "value": 3.1545741324921135,
+  "source": "inv[\"2011\"][\"F0_NC\"]",
+  "ok": true
+ },
+ "F3_2011": {
+  "printed": "2.75",
+  "value": 2.747325721565221,
+  "source": "inv[\"2011\"][\"F3_NC\"]",
+  "ok": true
+ },
+ "F2_2011": {
+  "printed": "2.87",
+  "value": 2.8731923563341635,
+  "source": "inv[\"2011\"][\"F2_NC\"]",
+  "ok": true
+ },
+ "F3_CC": {
+  "printed": "0.66",
+  "value": 0.658356752787256,
+  "source": "inv[\"2002 all three reactions\"][\"F3_CC\"]",
+  "ok": true
+ },
+ "F2_CC": {
+  "printed": "0.53",
+  "value": 0.5259454524708281,
+  "source": "inv[\"2002 all three reactions\"][\"F2_CC\"]",
+  "ok": true
+ },
+ "F2_errors_above": {
+  "printed": "14",
+  "value": 14.205690956339815,
+  "source": "(inv[\"2002 all three reactions\"][\"F2_NC\"] - km(\"b1 reactor mean\", 0)) / ke(\"b1 reactor mean\", 0)",
+  "ok": true
+ },
+ "pair_b1_noCC": {
+  "printed": "3.87",
+  "value": 3.8670404692118554,
+  "source": "pair[\"NC and SNO ES, no CC\"][\"b1\"]",
+  "ok": true
+ },
+ "pair_b1_noCC_SK": {
+  "printed": "4.48",
+  "value": 4.479441694771445,
+  "source": "pair[\"NC and SK, no CC\"][\"b1\"]",
+  "ok": true
+ },
+ "pair_b2_noES": {
+  "printed": "2.30",
+  "value": 2.3043849088688297,
+  "source": "pair[\"CC and NC\"][\"b2\"]",
+  "ok": true
+ },
+ "pair_b3_noES": {
+  "printed": "1.85",
+  "value": 1.8461817360731163,
+  "source": "pair[\"CC and NC\"][\"b3\"]",
+  "ok": true
+ },
+ "pair_b2_noCC": {
+  "printed": "3.20",
+  "value": 3.202782048386157,
+  "source": "pair[\"NC and SNO ES, no CC\"][\"b2\"]",
+  "ok": true
+ },
+ "es_min": {
+  "printed": "3.12",
+  "value": 3.1173539891101925,
+  "source": "min(v[\"Z\"] for v in es.values())",
+  "ok": true
+ },
+ "es_max": {
+  "printed": "5.44",
+  "value": 5.439640674996342,
+  "source": "max(v[\"Z\"] for v in es.values())",
+  "ok": true
+ },
+ "v_b1_flux": {
+  "printed": "4.52",
+  "value": 4.524599244694681,
+  "source": "var(\"b1, flux 10% instead of 5%\")",
+  "ok": true
+ },
+ "v_b1_extr": {
+  "printed": "4.39",
+  "value": 4.391403186116854,
+  "source": "var(\"b1, extrapolation 6% instead of 3%\")",
+  "ok": true
+ },
+ "v_b1_both": {
+  "printed": "4.39",
+  "value": 4.388276692085622,
+  "source": "var(\"b1, both doubled\")",
+  "ok": true
+ },
+ "v_b2_flux": {
+  "printed": "3.09",
+  "value": 3.0892354209564132,
+  "source": "var(\"b2, flux 10% instead of 5%\")",
+  "ok": true
+ },
+ "v_b2_extr": {
+  "printed": "3.15",
+  "value": 3.1456548026361166,
+  "source": "var(\"b2, extrapolation 6% instead of 3%\")",
+  "ok": true
+ },
+ "v_b2_both": {
+  "printed": "3.03",
+  "value": 3.029228467008722,
+  "source": "var(\"b2, both doubled\")",
+  "ok": true
+ },
+ "lim_b1_extr": {
+  "printed": "23",
+  "value": 22.540245484163556,
+  "source": "100 * V[\"error_at_which_Z_falls_to_3\"][\"b1 extrapolation\"]",
+  "ok": true
+ },
+ "lim_b2_extr": {
+  "printed": "10",
+  "value": 9.983990466051614,
+  "source": "100 * V[\"error_at_which_Z_falls_to_3\"][\"b2 extrapolation\"]",
+  "ok": true
+ },
+ "lim_b2_flux": {
+  "printed": "14",
+  "value": 13.617936205122103,
+  "source": "100 * V[\"error_at_which_Z_falls_to_3\"][\"b2 flux\"]",
+  "ok": true
+ },
+ "v_b1_sys0": {
+  "printed": "4.74",
+  "value": 4.744297633603421,
+  "source": "var(\"b1, SNO systematics independent between reactions\")",
+  "ok": true
+ },
+ "v_b1_sys1": {
+  "printed": "5.28",
+  "value": 5.2823808137036945,
+  "source": "var(\"b1, SNO systematics fully correlated\")",
+  "ok": true
+ },
+ "v_b1_sysm": {
+  "printed": "4.37",
+  "value": 4.365646626188967,
+  "source": "var(\"b1, SNO systematics: NC opposite to CC and scattering\")",
+  "ok": true
+ },
+ "v_b2_sys0": {
+  "printed": "3.31",
+  "value": 3.312051671798253,
+  "source": "var(\"b2, SNO systematics independent between reactions\")",
+  "ok": true
+ },
+ "v_b2_sys1": {
+  "printed": "3.62",
+  "value": 3.6162080252303888,
+  "source": "var(\"b2, SNO systematics fully correlated\")",
+  "ok": true
+ },
+ "v_b2_sysm": {
+  "printed": "3.06",
+  "value": 3.064428185041798,
+  "source": "var(\"b2, SNO systematics: NC opposite to CC and scattering\")",
+  "ok": true
+ },
+ "v_b1_rel": {
+  "printed": "5.10",
+  "value": 5.098353209951707,
+  "source": "var(\"b1, SNO systematics as a share of the true rate\")",
+  "ok": true
+ },
+ "v_b2_rel": {
+  "printed": "3.36",
+  "value": 3.358202208698495,
+  "source": "var(\"b2, SNO systematics as a share of the true rate\")",
+  "ok": true
+ },
+ "v_b1_reac": {
+  "printed": "4.07",
+  "value": 4.07272388681398,
+  "source": "var(\"b1, errors of the three reactor experiments fully correlated\")",
+  "ok": true
+ },
+ "v_b1_rhom": {
+  "printed": "4.37",
+  "value": 4.3709991124816145,
+  "source": "var(\"b1, NC and CC errors of one reactor: -0.99\")",
+  "ok": true
+ },
+ "v_b1_rhop": {
+  "printed": "5.07",
+  "value": 5.072110460005586,
+  "source": "var(\"b1, NC and CC errors of one reactor: +0.99\")",
+  "ok": true
+ },
+ "v_b2_rhom": {
+  "printed": "3.20",
+  "value": 3.2048576462372043,
+  "source": "var(\"b2, NC and CC errors of one reactor: -0.99\")",
+  "ok": true
+ },
+ "v_b2_rhop": {
+  "printed": "4.33",
+  "value": 4.333962619741842,
+  "source": "var(\"b2, NC and CC errors of one reactor: +0.99\")",
+  "ok": true
+ },
+ "v_b1_L1A": {
+  "printed": "4.50",
+  "value": 4.504986016406208,
+  "source": "var(\"b1, deviation from theory grows as L1,A demands\")",
+  "ok": true
+ },
+ "v_b2_L1A": {
+  "printed": "3.11",
+  "value": 3.10717777792708,
+  "source": "var(\"b2, deviation from theory grows as L1,A demands\")",
+  "ok": true
+ },
+ "v_one_L1A": {
+  "printed": "5.07",
+  "value": 5.068807692921327,
+  "source": "var(\"reactors through L1,A, one constant\")",
+  "ok": true
+ },
+ "L1A": {
+  "printed": "-1.2",
+  "value": -1.2434022764694852,
+  "source": "V[\"L1A_from_reactors_ours\"][\"value\"]",
+  "ok": true
+ },
+ "L1A_err": {
+  "printed": "5.0",
+  "value": 5.025664842875339,
+  "source": "V[\"L1A_from_reactors_ours\"][\"error\"]",
+  "ok": true
+ },
+ "grow_3": {
+  "printed": "1.47",
+  "value": 1.4742068498647862,
+  "source": "dr[\"b1\"][\"Z=3\"][\"growth_reactor_to_SNO\"]",
+  "ok": true
+ },
+ "grow_0": {
+  "printed": "3.2",
+  "value": 3.1752949780064847,
+  "source": "dr[\"b1\"][\"effect gone\"][\"growth_reactor_to_SNO\"]",
+  "ok": true
+ },
+ "pow_3": {
+  "printed": "0.62",
+  "value": 0.6196364219709807,
+  "source": "dr[\"b1\"][\"Z=3\"][\"power\"]",
+  "ok": true
+ },
+ "pow_0": {
+  "printed": "1.85",
+  "value": 1.8485828149626011,
+  "source": "dr[\"b1\"][\"effect gone\"][\"power\"]",
+  "ok": true
+ },
+ "grow_3_b2": {
+  "printed": "1.06",
+  "value": 1.055236860211984,
+  "source": "dr[\"b2\"][\"Z=3\"][\"growth_reactor_to_SNO\"]",
+  "ok": true
+ },
+ "cc_pow": {
+  "printed": "-0.01",
+  "value": -0.013459949558245527,
+  "source": "V[\"energy_drift_of_CC_measured\"][\"power\"]",
+  "ok": true
+ },
+ "cc_pow_up": {
+  "printed": "0.16",
+  "value": 0.16295177118388635,
+  "source": "V[\"energy_drift_of_CC_measured\"][\"error_up\"]",
+  "ok": true
+ },
+ "cc_pow_dn": {
+  "printed": "0.24",
+  "value": 0.23672993055418406,
+  "source": "V[\"energy_drift_of_CC_measured\"][\"error_down\"]",
+  "ok": true
+ },
+ "cc_low": {
+  "printed": "6.0",
+  "value": 6.024,
+  "source": "V[\"median_energies_MeV\"][\"CC reactor\"]",
+  "ok": true
+ },
+ "cc_high": {
+  "printed": "41",
+  "value": 40.5496845,
+  "source": "V[\"median_energies_MeV\"][\"CC Los Alamos, electron above 25 MeV\"]",
+  "ok": true
+ },
+ "nc_react": {
+  "printed": "5.0",
+  "value": 4.993,
+  "source": "V[\"median_energies_MeV\"][\"NC reactor\"]",
+  "ok": true
+ },
+ "nc_b8": {
+  "printed": "9.6",
+  "value": 9.591,
+  "source": "V[\"median_energies_MeV\"][\"NC boron-8\"]",
+  "ok": true
+ },
+ "ext_nc": {
+  "printed": "15",
+  "value": 14.823549603488232,
+  "source": "100 * V[\"extrapolation_error_from_measured_drift\"][\"NC\"]",
+  "ok": true
+ },
+ "ext_cc": {
+  "printed": "11",
+  "value": 11.1669054761877,
+  "source": "100 * V[\"extrapolation_error_from_measured_drift\"][\"CC\"]",
+  "ok": true
+ },
+ "v_b1_drift": {
+  "printed": "4.59",
+  "value": 4.587937984311084,
+  "source": "var(\"b1, extrapolation error from the measured drift of CC, common to both reactions\")",
+  "ok": true
+ },
+ "v_b1_drift0": {
+  "printed": "3.79",
+  "value": 3.7927877063278785,
+  "source": "var(\"b1, extrapolation error from the measured drift of CC, independent\")",
+  "ok": true
+ },
+ "v_b2_drift": {
+  "printed": "2.93",
+  "value": 2.9251030409774903,
+  "source": "var(\"b2, extrapolation error from the measured drift of CC, common to both reactions\")",
+  "ok": true
+ },
+ "v_b2_drift0": {
+  "printed": "2.77",
+  "value": 2.7708945277371106,
+  "source": "var(\"b2, extrapolation error from the measured drift of CC, independent\")",
+  "ok": true
+ },
+ "above8": {
+  "printed": "76",
+  "value": 75.7,
+  "source": "100 * E[\"boron-8 NC, all energies (SNO)\"][\"share_above_8MeV\"]",
+  "ok": true
+ },
+ "nu_anti_10": {
+  "printed": "1.055",
+  "value": 1.055,
+  "source": "E[\"neutrino_over_antineutrino_NC\"][\"10\"]",
+  "ok": true
+ },
+ "v_noRov": {
+  "printed": "4.13",
+  "value": 4.125808145492621,
+  "source": "var(\"without Rovno\")",
+  "ok": true
+ },
+ "v_noKra": {
+  "printed": "4.22",
+  "value": 4.221646850453368,
+  "source": "var(\"without Krasnoyarsk\")",
+  "ok": true
+ },
+ "v_noBug": {
+  "printed": "4.50",
+  "value": 4.497388976449198,
+  "source": "var(\"without Bugey\")",
+  "ok": true
+ },
+ "v_Rov": {
+  "printed": "4.26",
+  "value": 4.255895814315498,
+  "source": "var(\"Rovno alone\")",
+  "ok": true
+ },
+ "v_Kra": {
+  "printed": "4.08",
+  "value": 4.083759646355052,
+  "source": "var(\"Krasnoyarsk alone\")",
+  "ok": true
+ },
+ "v_KraP": {
+  "printed": "4.05",
+  "value": 4.048613963425646,
+  "source": "var(\"Krasnoyarsk alone, divided by its proton rate, Huber-Mueller spectrum\")",
+  "ok": true
+ },
+ "kra_p_nc": {
+  "printed": "0.96",
+  "value": 0.9584736769670779,
+  "source": "V[\"Krasnoyarsk_over_protons\"][\"Huber-Mueller\"][\"k_NC\"]",
+  "ok": true
+ },
+ "kra_p_nc_e": {
+  "printed": "0.10",
+  "value": 0.10155280363734778,
+  "source": "V[\"Krasnoyarsk_over_protons\"][\"Huber-Mueller\"][\"k_NC_error\"]",
+  "ok": true
+ },
+ "v_b1_D11": {
+  "printed": "3.63",
+  "value": 3.6275566245104454,
+  "source": "var(\"b1, Bugey neutron pairs, detection probability 0 or 0.41\")",
+  "ok": true
+ },
+ "v_b1_rovno": {
+  "printed": "3.26",
+  "value": 3.260506905745677,
+  "source": "var(\"b1, Bugey neutron pairs, spread as at Rovno\")",
+  "ok": true
+ },
+ "v_b2_D11": {
+  "printed": "2.51",
+  "value": 2.505336181561745,
+  "source": "var(\"b2, Bugey neutron pairs, detection probability 0 or 0.41\")",
+  "ok": true
+ },
+ "v_b2_rovno": {
+  "printed": "2.18",
+  "value": 2.1828216865193233,
+  "source": "var(\"b2, Bugey neutron pairs, spread as at Rovno\")",
+  "ok": true
+ },
+ "v_b1_worst": {
+  "printed": "2.99",
+  "value": 2.990109515396353,
+  "source": "var(\"b1 with four unfavourable choices, pairs: spread as at Rovno\")",
+  "ok": true
+ },
+ "v_b1_worst41": {
+  "printed": "3.36",
+  "value": 3.3553021959519063,
+  "source": "var(\"b1 with four unfavourable choices, pairs: detection probability 0 or 0.41\")",
+  "ok": true
+ },
+ "v_noBug_worst": {
+  "printed": "4.20",
+  "value": 4.198847368748138,
+  "source": "var(\"without Bugey, three unfavourable choices\")",
+  "ok": true
+ },
+ "v_noBug_worst_drift": {
+  "printed": "3.69",
+  "value": 3.6944403961855943,
+  "source": "var(\"without Bugey, three unfavourable choices, extrapolation error from the measured drift\")",
+  "ok": true
+ },
+ "v_b1_worst_drift": {
+  "printed": "2.64",
+  "value": 2.63555557509726,
+  "source": "var(\"b1 with four unfavourable choices, pairs: spread as at Rovno, extrapolation error from the measured drift\")",
+  "ok": true
+ },
+ "v_b1_worst41_drift": {
+  "printed": "2.93",
+  "value": 2.932153871483238,
+  "source": "var(\"b1 with four unfavourable choices, pairs: detection probability 0 or 0.41, extrapolation error from the measured drift\")",
+  "ok": true
+ },
+ "range_b1_low": {
+  "printed": "3.26",
+  "value": 3.260506905745677,
+  "source": "V[\"range\"][\"b1\"][0]",
+  "ok": true
+ },
+ "range_b1_high": {
+  "printed": "5.28",
+  "value": 5.2823808137036945,
+  "source": "V[\"range\"][\"b1\"][1]",
+  "ok": true
+ },
+ "range_b2_low": {
+  "printed": "2.18",
+  "value": 2.1828216865193233,
+  "source": "V[\"range\"][\"b2\"][0]",
+  "ok": true
+ },
+ "range_b2_high": {
+  "printed": "4.33",
+  "value": 4.333962619741842,
+  "source": "V[\"range\"][\"b2\"][1]",
+  "ok": true
+ },
+ "s05_b1": {
+  "printed": "6.16",
+  "value": 6.163069929361747,
+  "source": "var(\"2005 b1, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05_b2": {
+  "printed": "3.75",
+  "value": 3.746276018752559,
+  "source": "var(\"2005 b2, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05_b3": {
+  "printed": "5.11",
+  "value": 5.112106736440379,
+  "source": "var(\"2005 b3, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05c_b1": {
+  "printed": "6.44",
+  "value": 6.440316839857692,
+  "source": "var(\"2005 b1, with spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05c_b2": {
+  "printed": "3.75",
+  "value": 3.7460231074800174,
+  "source": "var(\"2005 b2, with spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05c_b3": {
+  "printed": "5.30",
+  "value": 5.300052755768283,
+  "source": "var(\"2005 b3, with spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05_b2_rovno": {
+  "printed": "2.79",
+  "value": 2.787555439788646,
+  "source": "var(\"2005 b2, Bugey neutron pairs, spread as at Rovno, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05_b2_D11": {
+  "printed": "3.09",
+  "value": 3.0882800291291326,
+  "source": "var(\"2005 b2, Bugey neutron pairs, detection probability 0 or 0.41, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05_b2_edge": {
+  "printed": "3.33",
+  "value": 3.3342772777334453,
+  "source": "var(\"2005 b2, printed Bugey rates and Kopeikin spectrum, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05_b2_drift": {
+  "printed": "3.28",
+  "value": 3.275354526395351,
+  "source": "var(\"2005 b2, extrapolation error from the measured drift of CC, common to both reactions, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05_b2_drift0": {
+  "printed": "3.04",
+  "value": 3.041887056184096,
+  "source": "var(\"2005 b2, extrapolation error from the measured drift of CC, independent, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "s05_diff": {
+  "printed": "3.26",
+  "value": 3.2600000000000007,
+  "source": "V[\"SNO_2005\"][\"without_spectrum_assumption\"][\"NC_minus_CC\"]",
+  "ok": true
+ },
+ "s05_err": {
+  "printed": "0.43",
+  "value": 0.4293040510808906,
+  "source": "V[\"SNO_2005\"][\"without_spectrum_assumption\"][\"error_if_systematics_independent\"]",
+  "ok": true
+ },
+ "s05_err_printed": {
+  "printed": "0.43",
+  "value": 0.4301162633521313,
+  "source": "V[\"SNO_2005\"][\"without_spectrum_assumption\"][\"printed_combined_lower_side\"]",
+  "ok": true
+ },
+ "bug_obs": {
+  "printed": "37.7",
+  "value": 37.7,
+  "source": "V[\"Bugey_single_neutrons_per_day\"][\"observed\"][0]",
+  "ok": true
+ },
+ "bug_exp": {
+  "printed": "37.4",
+  "value": 37.43372866250771,
+  "source": "V[\"Bugey_single_neutrons_per_day\"][\"expected_calculated_rate\"]",
+  "ok": true
+ },
+ "bug_F0": {
+  "printed": "87",
+  "value": 86.78157370342969,
+  "source": "V[\"Bugey_single_neutrons_per_day\"][\"expected_if_k_NC_removes_the_effect\"]",
+  "ok": true
+ },
+ "bug_factor": {
+  "printed": "4.0",
+  "value": 4.023308287456712,
+  "source": "B[\"bugey\"][\"NC_above_threshold\"][\"ratio_printed_to_independent\"]",
+  "ok": true
+ },
+ "bug_factor_cc": {
+  "printed": "4.4",
+  "value": 4.378732229249852,
+  "source": "B[\"bugey\"][\"CC_above_threshold\"][\"ratio_printed_to_independent\"]",
+  "ok": true
+ },
+ "bug_perfission": {
+  "printed": "6.8",
+  "value": 6.838372579072034,
+  "source": "B[\"bugey\"][\"table7_antineutrinos_per_fission_2_to_8_MeV\"]",
+  "ok": true
+ },
+ "bug_nc": {
+  "printed": "3.29",
+  "value": 3.2902431424053034,
+  "source": "B[\"bugey\"][\"sigma_1e-44_per_fission\"][\"NC\"]",
+  "ok": true
+ },
+ "rov_nc": {
+  "printed": "2.72",
+  "value": 2.7208298544789535,
+  "source": "B[\"rovno1991\"][\"sigma_1e-44\"][\"NC\"]",
+  "ok": true
+ },
+ "cov_b2_n": {
+  "printed": "191",
+  "value": 191.0,
+  "source": "cov(\"b2, most likely\", \"3.21\", \"count_excess\")",
+  "ok": true
+ },
+ "cov_b2_T": {
+  "printed": "300000",
+  "value": 300000.0,
+  "source": "C[\"b2, most likely\"][\"simulated\"]",
+  "ok": true
+ },
+ "cov_b2_n2": {
+  "printed": "364",
+  "value": 364.0,
+  "source": "cov(\"b2, most likely\", \"3.21\", \"count_two_sided\")",
+  "ok": true
+ },
+ "cov_b2_exp2": {
+  "printed": "398",
+  "value": 398.2049168639803,
+  "source": "cov(\"b2, most likely\", \"3.21\", \"gaussian_two_sided\") * C[\"b2, most likely\"][\"simulated\"]",
+  "ok": true
+ },
+ "cov_kNC": {
+  "printed": "1.25",
+  "value": 1.2495412844036695,
+  "source": "C[\"b2, most likely\"][\"k_NC\"]",
+  "ok": true
+ },
+ "cov_kCC": {
+  "printed": "0.70",
+  "value": 0.695959595959596,
+  "source": "C[\"b2, most likely\"][\"k_CC\"]",
+  "ok": true
+ },
+ "cov_phi": {
+  "printed": "2.78",
+  "value": 2.775429147264849,
+  "source": "C[\"b2, most likely\"][\"phi_e\"]",
+  "ok": true
+ },
+ "cov_b2_expected": {
+  "printed": "199",
+  "value": 199.10245843199016,
+  "source": "cov(\"b2, most likely\", \"3.21\", \"gaussian_excess\") * C[\"b2, most likely\"][\"simulated\"]",
+  "ok": true
+ },
+ "cov_b2_sigma": {
+  "printed": "3.22",
+  "value": 3.221923037981622,
+  "source": "cov(\"b2, most likely\", \"3.21\", \"equivalent_sigma_excess\")",
+  "ok": true
+ },
+ "cov_worst": {
+  "printed": "3.21",
+  "value": 3.2115956945614434,
+  "source": "min(v[\"levels\"][\"3.21\"][\"equivalent_sigma_excess\"] for v in C.values())",
+  "ok": true
+ },
+ "cov_worst3": {
+  "printed": "3.00",
+  "value": 2.9977283532625965,
+  "source": "min(v[\"levels\"][\"3.0\"][\"equivalent_sigma_excess\"] for v in C.values())",
+  "ok": true
+ },
+ "chen_free": {
+  "printed": "4.96",
+  "value": 4.959633505435821,
+  "source": "V[\"Chen_et_al\"][\"ours\"][\"NC_with_spectrum_constraint, systematics: True\"][\"L1A_free\"]",
+  "ok": true
+ },
+ "chen_free_unc": {
+  "printed": "2.52",
+  "value": 2.5171136964450542,
+  "source": "V[\"Chen_et_al\"][\"ours\"][\"NC_without_spectrum_constraint, systematics: True\"][\"L1A_free\"]",
+  "ok": true
+ },
+ "chen_reactor": {
+  "printed": "5.12",
+  "value": 5.117507768349797,
+  "source": "V[\"Chen_et_al\"][\"ours\"][\"NC_with_spectrum_constraint, systematics: True\"][\"L1A_from_reactors\"]",
+  "ok": true
+ },
+ "in_triggers_to_events": {
+  "printed": "6.5e-6",
+  "value": 6.503940084904273e-06,
+  "source": "2928 / 450188649",
+  "ok": true
+ },
+ "in_kra_nc": {
+  "printed": "3.09",
+  "value": 3.09,
+  "source": "D[\"KRA2000\"][\"NC\"][0]",
+  "ok": true
+ },
+ "in_phi_b_2011": {
+  "printed": "5.25",
+  "value": 5.25,
+  "source": "S[\"combined_2011\"][\"PhiB\"][\"value\"]",
+  "ok": true
+ },
+ "in_ratio": {
+  "printed": "2.89",
+  "value": 2.8920454545454546,
+  "source": "S[\"phase1_2002\"][\"NC\"][\"value\"] / S[\"phase1_2002\"][\"CC\"][\"value\"]",
+  "ok": true
+ },
+ "a_2005": {
+  "printed": "7.69",
+  "value": 7.688344698701601,
+  "source": "var(\"2005 a, without spectrum assumption, systematics independent\", \"Z_2005\")",
+  "ok": true
+ },
+ "fit_e_only": {
+  "printed": "2.13",
+  "value": 2.1277479343716723,
+  "source": "G[\"SNO\"][\"only_electron_calculated_rates\"][\"phi_e\"]",
+  "ok": true
+ },
+ "fit_meas_e": {
+  "printed": "2.60",
+  "value": 2.602264642860487,
+  "source": "G[\"SNO\"][\"only_electron_measured_rates\"][\"phi_e\"]",
+  "ok": true
+ },
+ "fit_meas_kNC": {
+  "printed": "1.04",
+  "value": 1.0407674132448987,
+  "source": "G[\"SNO\"][\"only_electron_measured_rates\"][\"k_NC\"]",
+  "ok": true
+ },
+ "fit_meas_kCC": {
+  "printed": "0.78",
+  "value": 0.7832685338452845,
+  "source": "G[\"SNO\"][\"only_electron_measured_rates\"][\"k_CC\"]",
+  "ok": true
+ },
+ "fit_meas_NC": {
+  "printed": "2.71",
+  "value": 2.708352240928569,
+  "source": "G[\"SNO\"][\"only_electron_measured_rates\"][\"prediction_CC_NC_ES\"][1]",
+  "ok": true
+ },
+ "fit_two_e": {
+  "printed": "1.76",
+  "value": 1.7574293983748972,
+  "source": "G[\"SNO\"][\"two_fluxes\"][\"phi_e\"]",
+  "ok": true
+ },
+ "calc_diff_nc": {
+  "printed": "0.8",
+  "value": 0.8388440426218446,
+  "source": "W[\"largest_difference_percent\"][\"NC\"]",
+  "ok": true
+ },
+ "calc_diff_cc": {
+  "printed": "1.3",
+  "value": 1.3085972850678473,
+  "source": "W[\"largest_difference_percent\"][\"CC\"]",
+  "ok": true
+ },
+ "react_low": {
+  "printed": "3.3",
+  "value": 3.3,
+  "source": "E[\"reactor NC, Bugey fuel\"][\"MeV_5_50_95\"][0]",
+  "ok": true
+ },
+ "react_high": {
+  "printed": "7.1",
+  "value": 7.11,
+  "source": "E[\"reactor NC, Bugey fuel\"][\"MeV_5_50_95\"][2]",
+  "ok": true
+ },
+ "sno_low": {
+  "printed": "5.9",
+  "value": 5.92,
+  "source": "E[\"boron-8 NC, all energies (SNO)\"][\"MeV_5_50_95\"][0]",
+  "ok": true
+ },
+ "sno_high": {
+  "printed": "12.8",
+  "value": 12.77,
+  "source": "E[\"boron-8 NC, all energies (SNO)\"][\"MeV_5_50_95\"][2]",
+  "ok": true
+ },
+ "b1_noflux": {
+  "printed": "4.60",
+  "value": 4.5962423840103295,
+  "source": "var(\"b1, both zero\")",
+  "ok": true
+ },
+ "rho_2002": {
+  "printed": "0.75",
+  "value": 0.747863247863248,
+  "source": "P[\"cases\"][\"a SNO's own errors\"][\"k_correlation\"]",
+  "ok": true
+ },
+ "bug_sig_nc": {
+  "printed": "2.5",
+  "value": 2.4613135694576678,
+  "source": "1e44 * B[\"bugey\"][\"NC_above_threshold\"][\"sigma_from_independent_spectrum\"]",
+  "ok": true
+ },
+ "bug_sig_cc": {
+  "printed": "4.3",
+  "value": 4.293013212194156,
+  "source": "1e44 * B[\"bugey\"][\"CC_above_threshold\"][\"sigma_from_independent_spectrum\"]",
+  "ok": true
+ },
+ "bug_fold_nc": {
+  "printed": "300",
+  "value": 299.9469966145964,
+  "source": "B[\"bugey\"][\"folding\"][\"NC\"][\"rate_with_table7\"]",
+  "ok": true
+ },
+ "bug_fold_ours": {
+  "printed": "81.3",
+  "value": 81.26291174967207,
+  "source": "B[\"bugey\"][\"folding\"][\"NC\"][\"rate_with_independent_spectrum\"]",
+  "ok": true
+ },
+ "bug_pair_nc": {
+  "printed": "19",
+  "value": 19.467169016742393,
+  "source": "100 * B[\"bugey\"][\"two_neutron_efficiency\"][\"change_at_bound_NC_CC\"][0]",
+  "ok": true
+ },
+ "bug_pair_cc": {
+  "printed": "29",
+  "value": 29.268292682926813,
+  "source": "-100 * B[\"bugey\"][\"two_neutron_efficiency\"][\"change_at_bound_NC_CC\"][1]",
+  "ok": true
+ },
+ "kra_calc_lamp": {
+  "printed": "0.93",
+  "value": 0.930198247205651,
+  "source": "P[\"cases\"][\"b3 CC from Los Alamos\"][\"k_mean_NC_CC\"][1]",
+  "ok": true
+ },
+ "quad_cc": {
+  "printed": "1.5",
+  "value": 1.52,
+  "source": "P[\"verdict\"][\"O2_input\"][\"quadrature_percent\"][\"CC_2002\"]",
+  "ok": true
+ },
+ "grow_drop_b2": {
+  "printed": "2.9",
+  "value": 2.91883476273023,
+  "source": "dr[\"b2\"][\"effect gone\"][\"growth_reactor_to_SNO\"]",
+  "ok": true
+ },
+ "cc_sno_pair": {
+  "printed": "4.53",
+  "value": 4.533751799226951,
+  "source": "pair[\"CC and NC\"][\"b1\"]",
+  "ok": true
+ },
+ "sk_def_lo": {
+  "printed": "3.35",
+  "value": 3.345598316791015,
+  "source": "es[\"SK 2024 against BP2000\"][\"Z\"]",
+  "ok": true
+ },
+ "sk_def_hi": {
+  "printed": "5.44",
+  "value": 5.439640674996342,
+  "source": "es[\"SK 2024 against BPS09(GS)\"][\"Z\"]",
+  "ok": true
+ },
+ "sk_rat_lo": {
+  "printed": "0.40",
+  "value": 0.39727891156462586,
+  "source": "min(es[f\"SK 2024 against {m}\"][\"ratio\"] for m in (\"BP2000\", \"BPS09(GS)\", \"BPS09(AGSS09)\"))",
+  "ok": true
+ },
+ "sk_rat_hi": {
+  "printed": "0.48",
+  "value": 0.4816494845360825,
+  "source": "max(es[f\"SK 2024 against {m}\"][\"ratio\"] for m in (\"BP2000\", \"BPS09(GS)\", \"BPS09(AGSS09)\"))",
+  "ok": true
+ },
+ "tau_g": {
+  "printed": "0.47",
+  "value": 0.4706312067851004,
+  "source": "E[\"tau_neutrino_coupling_if_nothing_else_is_invisible\"][\"g\"]",
+  "ok": true
+ },
+ "tau_ge": {
+  "printed": "0.10",
+  "value": 0.09710031116544622,
+  "source": "E[\"tau_neutrino_coupling_if_nothing_else_is_invisible\"][\"error\"]",
+  "ok": true
+ },
+ "b2_noflux": {
+  "printed": "3.29",
+  "value": 3.294226061511798,
+  "source": "var(\"b2, both zero\")",
+  "ok": true
+ },
+ "chen_reactor_unc": {
+  "printed": "3.11",
+  "value": 3.1095344698244682,
+  "source": "V[\"Chen_et_al\"][\"ours\"][\"NC_without_spectrum_constraint, systematics: True\"][\"L1A_from_reactors\"]",
+  "ok": true
+ },
+ "above_F0": {
+  "printed": "3.6",
+  "value": 3.5933182164799686,
+  "source": "JF[\"above_8_MeV\"][\"multiplier_effect_gone_unit_rate_below\"]",
+  "ok": true
+ },
+ "above_Z3": {
+  "printed": "1.63",
+  "value": 1.626435509126853,
+  "source": "JF[\"above_8_MeV\"][\"multiplier_Z3\"][\"b1\"]",
+  "ok": true
+ },
+ "above_Z3_b2": {
+  "printed": "1.07",
+  "value": 1.0729683494924362,
+  "source": "JF[\"above_8_MeV\"][\"multiplier_Z3\"][\"b2\"]",
+  "ok": true
+ },
+ "gof_b1_chi": {
+  "printed": "20.6",
+  "value": 20.563811108768558,
+  "source": "min(JF[\"fit\"][\"b1\"][q][\"chi2_null\"] for q in (\"k\", \"ln k\"))",
+  "ok": true
+ },
+ "gof_b2_chi": {
+  "printed": "10.3",
+  "value": 10.330388020905128,
+  "source": "min(JF[\"fit\"][\"b2\"][q][\"chi2_null\"] for q in (\"k\", \"ln k\"))",
+  "ok": true
+ },
+ "gof_b1": {
+  "printed": "4.1",
+  "value": 4.143214018230678,
+  "source": "min(JF[\"fit\"][\"b1\"][q][\"as_two_sided_standard_deviations\"] for q in (\"k\", \"ln k\"))",
+  "ok": true
+ },
+ "gof_b2": {
+  "printed": "2.8",
+  "value": 2.76387426131612,
+  "source": "min(JF[\"fit\"][\"b2\"][q][\"as_two_sided_standard_deviations\"] for q in (\"k\", \"ln k\"))",
+  "ok": true
+ },
+ "eps0_b1": {
+  "printed": "4.22",
+  "value": 4.222804533058491,
+  "source": "JF[\"Z_for_other_response_in_electron_scattering\"][\"b1\"][\"0.0\"]",
+  "ok": true
+ },
+ "eps0_b2": {
+  "printed": "3.11",
+  "value": 3.105864180572054,
+  "source": "JF[\"Z_for_other_response_in_electron_scattering\"][\"b2\"][\"0.0\"]",
+  "ok": true
+ },
+ "eps2_b1": {
+  "printed": "4.26",
+  "value": 4.25827647672996,
+  "source": "JF[\"Z_for_other_response_in_electron_scattering\"][\"b1\"][\"0.3118\"]",
+  "ok": true
+ },
+ "eps2_b2": {
+  "printed": "2.94",
+  "value": 2.937223504677352,
+  "source": "JF[\"Z_for_other_response_in_electron_scattering\"][\"b2\"][\"0.3118\"]",
+  "ok": true
+ },
+ "f_41": {
+  "printed": "1.41",
+  "value": 1.4137931034482758,
+  "source": "JF[\"bugey_pairs\"][\"cases\"][\"0 or 0.41\"][\"f\"]",
+  "ok": true
+ },
+ "f_rovno": {
+  "printed": "1.59",
+  "value": 1.5921740597065273,
+  "source": "JF[\"bugey_pairs\"][\"cases\"][\"as at Rovno\"][\"f\"]",
+  "ok": true
+ },
+ "rovno_nc": {
+  "printed": "25",
+  "value": 24.737980642029367,
+  "source": "100 * JF[\"bugey_pairs\"][\"cases\"][\"as at Rovno\"][\"NC_change\"]",
+  "ok": true
+ },
+ "rovno_cc": {
+  "printed": "37",
+  "value": 37.19279661016949,
+  "source": "-100 * JF[\"bugey_pairs\"][\"cases\"][\"as at Rovno\"][\"CC_change\"]",
+  "ok": true
+ },
+ "rovno_E": {
+  "printed": "0.385",
+  "value": 0.38459259259259254,
+  "source": "B[\"rovno1991\"][\"reading_amplitude_cut_on_singles_only\"][\"E\"]",
+  "ok": true
+ },
+ "f3_b1": {
+  "printed": "1.76",
+  "value": 1.7601157004766343,
+  "source": "JF[\"bugey_pairs\"][\"f_at_which_Z_is_3\"][\"b1\"]",
+  "ok": true
+ },
+ "f3_b2": {
+  "printed": "1.12",
+  "value": 1.123168832671332,
+  "source": "JF[\"bugey_pairs\"][\"f_at_which_Z_is_3\"][\"b2\"]",
+  "ok": true
+ },
+ "rho_rov": {
+  "printed": "-0.23",
+  "value": -0.228809755771393,
+  "source": "P[\"measured_over_calculated\"][\"ROV1991\"][\"rho\"]",
+  "ok": true
+ },
+ "rho_kra": {
+  "printed": "-0.41",
+  "value": -0.4070175438596491,
+  "source": "P[\"measured_over_calculated\"][\"KRA2000\"][\"rho\"]",
+  "ok": true
+ },
+ "rho_bug": {
+  "printed": "-0.71",
+  "value": -0.7099999999999999,
+  "source": "P[\"measured_over_calculated\"][\"BUG2001\"][\"rho\"]",
+  "ok": true
+ },
+ "tail_nc": {
+  "printed": "0.8",
+  "value": 0.7591136295083261,
+  "source": "100 * P[\"share_above_8_MeV_if_fit_extrapolated_U235\"][\"NC\"]",
+  "ok": true
+ },
+ "F0_chi2": {
+  "printed": "6.3",
+  "value": 6.348594990259602,
+  "source": "JF[\"NC_factor_effect_gone\"][\"chi2_only_electron_neutrinos\"]",
+  "ok": true
+ },
+ "muthr": {
+  "printed": "110",
+  "value": 109.61840708185306,
+  "source": "((105.6584 + 2 * 938.2721)**2 - 1875.6129**2) / (2 * 1875.6129)",
+  "ok": true
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "bugey": {
+  "rate_per_day": {
+   "NC": 88.12368608799052,
+   "CC": 29.30677764565993,
+   "printed": [
+    88.1,
+    29.4
+   ]
+  },
+  "sigma_1e-44_per_fission": {
+   "NC": 3.2902431424053034,
+   "CC": 1.094216872389438,
+   "kozlov_table1": [
+    3.29,
+    1.1
+   ]
+  },
+  "table7_over_independent_spectrum": {
+   "2.00": 3.947680726011026,
+   "2.25": 3.96331345411078,
+   "2.50": 3.8793187137594263,
+   "2.75": 3.889799207715362,
+   "3.00": 3.884236484916306,
+   "3.25": 3.8782210878754664,
+   "3.50": 3.851237791273322,
+   "3.75": 3.821913646137588,
+   "4.00": 3.811359459089155,
+   "4.25": 3.798064630786515,
+   "4.50": 3.7043720229061257,
+   "4.75": 3.636201340657457,
+   "5.00": 3.6763213675501065,
+   "5.25": 3.7027262080280416,
+   "5.50": 3.677108736640327,
+   "5.75": 3.72680919737403,
+   "6.00": 3.658427704658105,
+   "6.25": 3.5280457654125836,
+   "6.50": 3.5585966146240406,
+   "6.75": 3.602955110891224,
+   "7.00": 3.5643296453675193,
+   "7.25": 3.3783663148230687,
+   "7.50": 3.3814604652838196
+  },
+  "table7_antineutrinos_per_fission_2_to_8_MeV": 6.838372579072034,
+  "NC_above_threshold": {
+   "printed_antineutrinos_per_day": 3.86e+25,
+   "sum_table7_times_0.25": 4.0179e+25,
+   "independent_spectrum": 9.594094521750047e+24,
+   "ratio_printed_to_independent": 4.023308287456712,
+   "printed_per_fission": 5.378291765361571,
+   "independent_per_fission": 1.3367834083530787,
+   "sigma_from_printed_number": 6.117636018923021e-45,
+   "sigma_printed": 6.08e-45,
+   "sigma_from_independent_spectrum": 2.4613135694576674e-44,
+   "per_fission_if_printed_sigma_x4_times_independent_flux_1e-44": 3.251057249114688
+  },
+  "CC_above_threshold": {
+   "printed_antineutrinos_per_day": 8.01e+24,
+   "sum_table7_times_0.25": 7.986500000000001e+24,
+   "independent_spectrum": 1.8292966047326082e+24,
+   "ratio_printed_to_independent": 4.378732229249852,
+   "printed_per_fission": 1.1160652083043052,
+   "independent_per_fission": 0.2548831830475976,
+   "sigma_from_printed_number": 9.80423781914981e-45,
+   "sigma_printed": 9.83e-45,
+   "sigma_from_independent_spectrum": 4.293013212194156e-44,
+   "per_fission_if_printed_sigma_x4_times_independent_flux_1e-44": 1.0022006757431539
+  },
+  "folding": {
+   "NC": {
+    "rate_with_table7": 299.9469966145964,
+    "rate_with_independent_spectrum": 81.26291174967207,
+    "printed_expected": 87.2
+   },
+   "CC": {
+    "rate_with_table7": 97.26594131871235,
+    "rate_with_independent_spectrum": 27.01502789399668,
+    "printed_expected": 30.4
+   }
+  },
+  "two_neutron_efficiency": {
+   "used": 0.0841,
+   "upper_bound_if_0_to_0.41": 0.11889999999999998,
+   "rates_at_bound_NC_CC": [
+    105.27887300252314,
+    20.729184188393614
+   ],
+   "change_at_bound_NC_CC": [
+    0.19467169016742392,
+    -0.2926829268292681
+   ],
+   "savannah_river_ratio_0.112_over_0.32^2_second_hand_1808.05516_p5": 1.09375
+  }
+ },
+ "rovno1991": {
+  "N_CC": 216.10169491525426,
+  "N_NC": 499.67899332306104,
+  "printed": [
+   216,
+   500
+  ],
+  "sigma_1e-44": {
+   "NC": 2.7208298544789535,
+   "CC": 1.1767073480889323,
+   "printed": [
+    2.71,
+    1.17
+   ]
+  },
+  "sum_rule_mean_eps_from_doubles": 0.3635,
+  "printed_mean_eps": 0.33,
+  "reading_amplitude_cut_on_singles_only": {
+   "g": 0.8580508474576273,
+   "E": 0.38459259259259254,
+   "sd_of_E": 0.2967971322686729,
+   "mean_weighted": 0.6136363636363636
+  },
+  "1990_paper": {
+   "eps_c_weighted_mean": 0.6149425287356322,
+   "eps2_before_amplitude_cut": 0.236,
+   "cut_doubles": 0.427,
+   "cut_singles": 0.683
+  },
+  "gain_singles_1991_over_1990": 1.853932584269663,
+  "gain_printed": 1.8,
+  "doubles_1990_at_1375MW_without_cut": 46.61793381870204,
+  "doubles_1991": 51.0,
+  "doubles_1990_error": 18.05434431128923,
+  "NC_if_eps_0.3635_instead": 2.470079372704415
+ },
+ "R2_over_R1": {
+  "bugey": {
+   "counted": 0.0649867374005305
+  },
+  "rovno1991": {
+   "counted": 0.2318181818181818
+  },
+  "bugey_efficiency_ratio": 0.29,
+  "rovno_efficiency_ratio": 0.7151515151515151
+ },
+ "sno_budget": {
+  "2002_NC_quadrature": 1.3152946437965904,
+  "2002_NC_printed": 1.3,
+  "2002_CC_quadrature": 1.51657508881031,
+  "2002_CC_printed": 1.8,
+  "2002_CC_linear": 3.2,
+  "2005_NC_quadrature": 1.1224972160321824,
+  "2005_NC_printed": 1.1,
+  "2005_CC_quadrature": 1.1575836902790226,
+  "2005_CC_printed": 1.2
+ }
+}

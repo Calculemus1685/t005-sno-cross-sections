@@ -1,0 +1,6 @@
+input,NC_2002_percent,CC_2002_percent,NC_2005_percent,CC_2005_percent,source,origin,derived_from_SNO_data
+"gA, axial coupling of the nucleon",0.6,0.6,0.5,0.5,nucl-ex/0204008 p. 5 ref. 7; nucl-ex/0502021 p. 40 ref. 45,"neutron beta decay, 1.267 +/- 0.004, PDG 2000 (nucl-th/0201062 p. 5; hep-ph/0106128 p. 1)",no
+difference between the two calculations,0.6,0.6,not listed,not listed,nucl-ex/0204008 p. 5 ref. 7,"comparison of nucl-th/0009012 with nucl-th/0008032; the latter's free constant 5.6 was fitted to the former (nucl-th/0008032 p. 16), so the two are not independent",no
+radiative corrections,0.1,0.3,0.1,0.3,nucl-ex/0204008 p. 5 ref. 7; nucl-ex/0502021 p. 40 ref. 45,"calculation, nucl-th/0110051; the only SNO input is the detector's photon threshold, not data",no
+real photons neglected by SNO,0.0,0.7,not listed,not listed,nucl-ex/0204008 p. 5 ref. 7,SNO detector simulation,not an input from SNO neutrino data
+nuclear part of the calculation,1.0,1.0,1.0,1.0,nucl-ex/0204008 p. 5 ref. 7; nucl-th/0201062 p. 10,"judgment of the authors from: energy dependence 0.2% (p. 8), agreement with a second method within 1% (p. 9), exchange of the nuclear force, negligible (p. 9). Fixed by the tritium half-life (pp. 3, 6); its error gives 0.5% (p. 9)",no

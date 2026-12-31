@@ -1,0 +1,558 @@
+{
+ "sno2001cc": {
+  "url": "https://arxiv.org/pdf/nucl-ex/0106015",
+  "what": "SNO 2001, charged-current rate, first comparison with Super-Kamiokande (arXiv:nucl-ex/0106015)",
+  "http": "200",
+  "date": "2026-12-29T17:36:54",
+  "bytes": 166065,
+  "file": "literature/pdf/sno2001cc/paper.pdf",
+  "sha256": "affd1a901d7a64229904529573f2d7415603f376d42fc44f2b711f8bd4a85ccc"
+ },
+ "sno2002nc": {
+  "url": "https://arxiv.org/pdf/nucl-ex/0204008",
+  "what": "SNO 2002, direct evidence from neutral-current interactions (arXiv:nucl-ex/0204008)",
+  "http": "200",
+  "date": "2026-12-29T17:36:58",
+  "bytes": 172893,
+  "file": "literature/pdf/sno2002nc/paper.pdf",
+  "sha256": "f89f2098ed41a8a7416a8e344947ac1fa8c526b75fac095cfd93c4c299dfa76f"
+ },
+ "sno2002dn": {
+  "url": "https://arxiv.org/pdf/nucl-ex/0204009",
+  "what": "SNO 2002, day and night spectra (arXiv:nucl-ex/0204009)",
+  "http": "200",
+  "date": "2026-12-29T17:37:01",
+  "bytes": 158004,
+  "file": "literature/pdf/sno2002dn/paper.pdf",
+  "sha256": "0d9e44d3ad3fe0ef2b4e13ce8ce835730e3059746529cabbb772722a322bd2bc"
+ },
+ "sno2003salt": {
+  "url": "https://arxiv.org/pdf/nucl-ex/0309004",
+  "what": "SNO 2003, salt phase, first paper (arXiv:nucl-ex/0309004)",
+  "http": "200",
+  "date": "2026-12-29T17:37:04",
+  "bytes": 150758,
+  "file": "literature/pdf/sno2003salt/paper.pdf",
+  "sha256": "66a7fe2e8e4f2d50b6291a8702e942e1c881fc5e6f3e6159f3adbd673618304c"
+ },
+ "sno2005salt": {
+  "url": "https://arxiv.org/pdf/nucl-ex/0502021",
+  "what": "SNO 2005, salt phase, long paper (arXiv:nucl-ex/0502021)",
+  "http": "200",
+  "date": "2026-12-29T17:37:08",
+  "bytes": 1195124,
+  "file": "literature/pdf/sno2005salt/paper.pdf",
+  "sha256": "29bbfb8f5df0b47a5aa7a068e61f107544cd33b75f6833d351e77281e4128dbb"
+ },
+ "sno2007d2o": {
+  "url": "https://arxiv.org/pdf/nucl-ex/0610020",
+  "what": "SNO 2007, pure heavy water phase, long paper (arXiv:nucl-ex/0610020)",
+  "http": "200",
+  "date": "2026-12-29T17:37:12",
+  "bytes": 3636109,
+  "file": "literature/pdf/sno2007d2o/paper.pdf",
+  "sha256": "cb1d85a5e86ed785a4c56a4a213fef5a98fd338df9262d41c46d7f70cca25e1e"
+ },
+ "sno2008ncd": {
+  "url": "https://arxiv.org/pdf/0806.0989",
+  "what": "SNO 2008, proportional counter phase (arXiv:0806.0989)",
+  "http": "200",
+  "date": "2026-12-29T17:37:16",
+  "bytes": 96492,
+  "file": "literature/pdf/sno2008ncd/paper.pdf",
+  "sha256": "f9c5b3e7371e6f25684d46b81dbc66fecb3b7fdb41758c638ef467cccf27e837"
+ },
+ "sno2010leta": {
+  "url": "https://arxiv.org/pdf/0910.2984",
+  "what": "SNO 2010, low-energy threshold analysis (arXiv:0910.2984)",
+  "http": "200",
+  "date": "2026-12-29T17:37:20",
+  "bytes": 1303849,
+  "file": "literature/pdf/sno2010leta/paper.pdf",
+  "sha256": "3f1cfdc0aa866fe4835594653845fccc4b5a2d425bcf4de34eec07a3a6df55c8"
+ },
+ "sno2011comb": {
+  "url": "https://arxiv.org/pdf/1109.0763",
+  "what": "SNO 2011/2013, combined analysis of all three phases (arXiv:1109.0763)",
+  "http": "200",
+  "date": "2026-12-29T17:37:24",
+  "bytes": 2830682,
+  "file": "literature/pdf/sno2011comb/paper.pdf",
+  "sha256": "bf5f55a2974c79d3d7d73ec926c8630ad7803537483e2836b855c6e99e8bd5a8"
+ },
+ "riley1999": {
+  "url": "https://arxiv.org/pdf/hep-ex/9904001",
+  "what": "Riley et al. 1999, Bugey reactor antineutrino-deuteron (arXiv:hep-ex/9904001)",
+  "http": "200",
+  "date": "2026-12-29T17:37:28",
+  "bytes": 410803,
+  "file": "literature/pdf/riley1999/paper.pdf",
+  "sha256": "ac97272e32253face726aaf0d3596047d70ea31f7bdfa81543dfeae566abcb06"
+ },
+ "nsgk2001": {
+  "url": "https://arxiv.org/pdf/nucl-th/0009012",
+  "what": "Nakamura, Sato, Gudkov, Kubodera, neutrino reactions on the deuteron (arXiv:nucl-th/0009012)",
+  "http": "200",
+  "date": "2026-12-29T17:37:31",
+  "bytes": 399669,
+  "file": "literature/pdf/nsgk2001/paper.pdf",
+  "sha256": "97f964ecc417e4731e18a89062dc9a0d8100f675bc1c7ec64c1312d7b43d083b"
+ },
+ "nsa2002": {
+  "url": "https://arxiv.org/pdf/nucl-th/0201062",
+  "what": "Nakamura et al. 2002, updated cross-sections (arXiv:nucl-th/0201062)",
+  "http": "200",
+  "date": "2026-12-29T17:37:35",
+  "bytes": 209162,
+  "file": "literature/pdf/nsa2002/paper.pdf",
+  "sha256": "c21bc24057130acbbf747946ccd1fc2670cc36eb87f562763bfc1ebc14b99867"
+ },
+ "bck2001": {
+  "url": "https://arxiv.org/pdf/nucl-th/0008032",
+  "what": "Butler, Chen, Kong, effective field theory cross-sections (arXiv:nucl-th/0008032)",
+  "http": "200",
+  "date": "2026-12-29T17:37:38",
+  "bytes": 591660,
+  "file": "literature/pdf/bck2001/paper.pdf",
+  "sha256": "88f11f09bf3393932d2351ac9d110490c985e4036e40e385869df50a2d1ed0e6"
+ },
+ "bcv2002": {
+  "url": "https://arxiv.org/pdf/nucl-th/0206026",
+  "what": "Butler, Chen, Vogel, L1A from reactor data (arXiv:nucl-th/0206026)",
+  "http": "200",
+  "date": "2026-12-29T17:37:41",
+  "bytes": 139390,
+  "file": "literature/pdf/bcv2002/paper.pdf",
+  "sha256": "4d5a930cee76c63ae650ac7ce323fdcb17bff952d37e4838331ae9401d9a9458"
+ },
+ "chr2003": {
+  "url": "https://arxiv.org/pdf/nucl-th/0210073",
+  "what": "Chen, Heeger, Robertson, L1A from SNO and Super-Kamiokande (arXiv:nucl-th/0210073)",
+  "http": "200",
+  "date": "2026-12-29T17:37:45",
+  "bytes": 195353,
+  "file": "literature/pdf/chr2003/paper.pdf",
+  "sha256": "271a2cca7abc711c8c840c0d5b8c2a6407e4a4d635542f47f21722bc7f5c3b96"
+ },
+ "ando2003": {
+  "url": "https://arxiv.org/pdf/nucl-th/0206001",
+  "what": "Ando et al., heavy-baryon chiral perturbation theory (arXiv:nucl-th/0206001)",
+  "http": "200",
+  "date": "2026-12-29T17:37:48",
+  "bytes": 158262,
+  "file": "literature/pdf/ando2003/paper.pdf",
+  "sha256": "1f42d07f37ea28148acbeb6ec8e64b19a917d78815203bfe6629cdedfa7a04e4"
+ },
+ "mosconi2007": {
+  "url": "https://arxiv.org/pdf/nucl-th/0702073",
+  "what": "Mosconi, Ricci, Truhlik, Vogel, model dependence (arXiv:nucl-th/0702073)",
+  "http": "200",
+  "date": "2026-12-29T17:37:51",
+  "bytes": 178296,
+  "file": "literature/pdf/mosconi2007/paper.pdf",
+  "sha256": "2b5a42a47bea1c00d9a51a4369c6d6db379e2e80b54f73459e5bd0aba8969bb2"
+ },
+ "acharya2020": {
+  "url": "https://arxiv.org/pdf/1911.12659",
+  "what": "Acharya and Bacca, uncertainty quantification and new L1A constraints (arXiv:1911.12659)",
+  "http": "200",
+  "date": "2026-12-29T17:37:54",
+  "bytes": 544568,
+  "file": "literature/pdf/acharya2020/paper.pdf",
+  "sha256": "460647e737115868b1c2f10c92b580049111a30a3d70ca72bdba80d026548db8"
+ },
+ "shen2012": {
+  "url": "https://arxiv.org/pdf/1205.4337",
+  "what": "Shen et al., inclusive neutrino scattering off the deuteron (arXiv:1205.4337)",
+  "http": "200",
+  "date": "2026-12-29T17:38:06",
+  "bytes": 597972,
+  "file": "literature/pdf/shen2012/paper.pdf",
+  "sha256": "f214002bd12ce82efda15ca3e1ba35864c4cd590c382be89e045fba70e2a1bf2"
+ },
+ "kurylov2002": {
+  "url": "https://arxiv.org/pdf/nucl-th/0110051",
+  "what": "Kurylov et al., radiative corrections I (arXiv:nucl-th/0110051)",
+  "http": "200",
+  "date": "2026-12-29T17:38:10",
+  "bytes": 311996,
+  "file": "literature/pdf/kurylov2002/paper.pdf",
+  "sha256": "00cb32dc54c628203f8ec5723d47d2aeef666f346a1e0145f86e449016b6105d"
+ },
+ "savage2017": {
+  "url": "https://arxiv.org/pdf/1610.04545",
+  "what": "NPLQCD, proton-proton fusion from lattice QCD (arXiv:1610.04545)",
+  "http": "200",
+  "date": "2026-12-29T17:38:16",
+  "bytes": 884826,
+  "file": "literature/pdf/savage2017/paper.pdf",
+  "sha256": "76e44115651e21168c51707568f253d1477b86e87819f428d9e30b683f805121"
+ },
+ "winter2006": {
+  "url": "https://arxiv.org/pdf/nucl-ex/0406019",
+  "what": "Winter et al., boron-8 neutrino spectrum (arXiv:nucl-ex/0406019)",
+  "http": "200",
+  "date": "2026-12-29T17:38:20",
+  "bytes": 540947,
+  "file": "literature/pdf/winter2006/paper.pdf",
+  "sha256": "b9661d1cc3949d49a80160145b47458fa2391711aa51a34614481798d6e23855"
+ },
+ "ortiz2000": {
+  "url": "https://arxiv.org/pdf/nucl-ex/0003006",
+  "what": "Ortiz et al., boron-8 neutrino spectrum (arXiv:nucl-ex/0003006)",
+  "http": "200",
+  "date": "2026-12-29T17:38:23",
+  "bytes": 157625,
+  "file": "literature/pdf/ortiz2000/paper.pdf",
+  "sha256": "4bbf647b5fd91ae23bbacd380c1b851aa0b60fef77755a79620a9c1570e12153"
+ },
+ "bahcall1995": {
+  "url": "https://arxiv.org/pdf/astro-ph/9502003",
+  "what": "Bahcall, Kamionkowski, Sirlin, neutrino-electron scattering (arXiv:astro-ph/9502003)",
+  "http": "200",
+  "date": "2026-12-29T17:38:26",
+  "bytes": 307211,
+  "file": "literature/pdf/bahcall1995/paper.pdf",
+  "sha256": "a97d726e03f7d7dd833caf4032211c0840ebf59455160d537706dd5175720523"
+ },
+ "sk2001": {
+  "url": "https://arxiv.org/pdf/hep-ex/0103032",
+  "what": "Super-Kamiokande 2001, 1258 days (arXiv:hep-ex/0103032)",
+  "http": "200",
+  "date": "2026-12-29T17:38:30",
+  "bytes": 176196,
+  "file": "literature/pdf/sk2001/paper.pdf",
+  "sha256": "0510223b3005c1b231beab26c4cc829e7436c1f9d2067cfa803f3daa59280a0a"
+ },
+ "sk2006": {
+  "url": "https://arxiv.org/pdf/hep-ex/0508053",
+  "what": "Super-Kamiokande I full solar paper (arXiv:hep-ex/0508053)",
+  "http": "200",
+  "date": "2026-12-29T17:38:34",
+  "bytes": 3866642,
+  "file": "literature/pdf/sk2006/paper.pdf",
+  "sha256": "39e8cdf946bac1dd1e7b2e136727e1bcfbe4ebc76171bb9b993258577c7281b8"
+ },
+ "sk2016": {
+  "url": "https://arxiv.org/pdf/1606.07538",
+  "what": "Super-Kamiokande IV solar (arXiv:1606.07538)",
+  "http": "200",
+  "date": "2026-12-29T17:38:39",
+  "bytes": 1500130,
+  "file": "literature/pdf/sk2016/paper.pdf",
+  "sha256": "e6cce9f34e6ef393fe86b67f1984b441264f7803e24be26ae5c6dd027b543995"
+ },
+ "sk2024": {
+  "url": "https://arxiv.org/pdf/2312.12907",
+  "what": "Super-Kamiokande IV full solar data (arXiv:2312.12907)",
+  "http": "200",
+  "date": "2026-12-29T17:38:45",
+  "bytes": 7464727,
+  "file": "literature/pdf/sk2024/paper.pdf",
+  "sha256": "56434acfdeb1bf12786ee8dc9d98655145c0f444b8c029b2427d1b572e75f98e"
+ },
+ "coherent2021": {
+  "url": "https://arxiv.org/pdf/2104.09605",
+  "what": "COHERENT heavy-water detector design (arXiv:2104.09605)",
+  "http": "200",
+  "date": "2026-12-29T17:38:50",
+  "bytes": 1651084,
+  "file": "literature/pdf/coherent2021/paper.pdf",
+  "sha256": "1261ada482e3d936379f72dfb237821ab94628595df3697edaac6535e55b86b3"
+ },
+ "musun2010": {
+  "url": "https://arxiv.org/pdf/1004.1754",
+  "what": "MuSun, muon capture on the deuteron proposal (arXiv:1004.1754)",
+  "http": "200",
+  "date": "2026-12-29T17:38:55",
+  "bytes": 2840110,
+  "file": "literature/pdf/musun2010/paper.pdf",
+  "sha256": "3735094072b292be40cea26c7926b6b8a3567bae77e123121e6b01386e949d53"
+ },
+ "kozlov2000": {
+  "url": "https://arxiv.org/pdf/hep-ex/9912047",
+  "what": "Kozlov et al., antineutrino-deuteron experiment at Krasnoyarsk (arXiv:hep-ex/9912047)",
+  "http": "200",
+  "date": "2026-12-29T17:39:22",
+  "bytes": 77257,
+  "file": "literature/pdf/kozlov2000/paper.pdf",
+  "sha256": "572f851aac504ae8334682114b8987c329cb447c1f92cc5c887f83ac4eb57357"
+ },
+ "kozlov1999b": {
+  "url": "https://arxiv.org/pdf/hep-ex/9912046",
+  "what": "Kozlov et al., companion Krasnoyarsk paper (arXiv:hep-ex/9912046)",
+  "http": "200",
+  "date": "2026-12-29T17:39:25",
+  "bytes": 84365,
+  "file": "literature/pdf/kozlov1999b/paper.pdf",
+  "sha256": "9429de3e78778eef1b6eb5152c8fd0e25c2c93c7b31ae2414dd15ead2c2bc56d"
+ },
+ "kozlov1998": {
+  "url": "https://arxiv.org/pdf/hep-ex/9811020",
+  "what": "Kozlov et al. 1998, Krasnoyarsk first results (arXiv:hep-ex/9811020)",
+  "http": "200",
+  "date": "2026-12-29T17:39:28",
+  "bytes": 83916,
+  "file": "literature/pdf/kozlov1998/paper.pdf",
+  "sha256": "5922e62d9cd6d64b65600470e2ee482b690e79fbda6d6982b3e607ea01edc0b7"
+ },
+ "formaggio2012": {
+  "url": "https://arxiv.org/pdf/1305.7513",
+  "what": "Formaggio and Zeller, review of neutrino cross-sections (arXiv:1305.7513)",
+  "http": "200",
+  "date": "2026-12-29T17:39:33",
+  "bytes": 2884021,
+  "file": "literature/pdf/formaggio2012/paper.pdf",
+  "sha256": "3aacf2a21411b493219b92cfb0161c638cdcaddbb80a742fd7801adb17d2daf0"
+ },
+ "reactor2018": {
+  "url": "https://arxiv.org/pdf/1808.05516",
+  "what": "Deuteron disintegration by reactor antineutrinos (arXiv:1808.05516)",
+  "http": "200",
+  "date": "2026-12-29T17:39:36",
+  "bytes": 120256,
+  "file": "literature/pdf/reactor2018/paper.pdf",
+  "sha256": "7312f63e46927ebb9fb18957d24bd98cc12fb98107b5608cf6a23783f859ea90"
+ },
+ "lsnd2001c": {
+  "url": "https://arxiv.org/pdf/hep-ex/0105068",
+  "what": "LSND, electron neutrinos on carbon, cites the LAMPF deuterium result (arXiv:hep-ex/0105068)",
+  "http": "200",
+  "date": "2026-12-29T17:39:40",
+  "bytes": 292665,
+  "file": "literature/pdf/lsnd2001c/paper.pdf",
+  "sha256": "da3157716c57a0e52f04460e8aba133acf85f5b9da837b50d6997d8818deb3d2"
+ },
+ "willis1980": {
+  "url": "https://www.osti.gov/servlets/purl/1062096",
+  "what": "Willis et al. 1980, Phys. Rev. Lett. 44, 522, author manuscript at the U.S. Office of Scientific and Technical Information",
+  "http": "200",
+  "date": "2026-12-29T17:43:42",
+  "bytes": 1039253,
+  "file": "literature/pdf/willis1980/paper.pdf",
+  "sha256": "97e4471375cfb53eca993845dfcaff85879ca2060abcaf699118f7da805a1bc9"
+ },
+ "osti5086774": {
+  "url": "https://www.osti.gov/biblio/5086774",
+  "what": "OSTI record: weak neutral disintegration of the deuteron by reactor antineutrinos",
+  "http": "200",
+  "date": "2026-12-29T17:39:47",
+  "bytes": 61160,
+  "file": "literature/pdf/osti5086774/page.html",
+  "sha256": "08f905fd7106ed0d15a2b3f42ffa503ca795853bf624b84805fb416f8409fb63"
+ },
+ "osti5237446": {
+  "url": "https://www.osti.gov/biblio/5237446",
+  "what": "OSTI record found by search, deuteron and reactor antineutrinos",
+  "http": "200",
+  "date": "2026-12-29T17:39:50",
+  "bytes": 66342,
+  "file": "literature/pdf/osti5237446/page.html",
+  "sha256": "803204a8c3697a8fb34af68a08be03dd50eed71d1b7ce4cca66bbdad2cecd5a9"
+ },
+ "osti322019": {
+  "url": "https://www.osti.gov/biblio/322019",
+  "what": "OSTI record: Riley et al. journal version",
+  "http": "200",
+  "date": "2026-12-29T17:39:54",
+  "bytes": 50266,
+  "file": "literature/pdf/osti322019/page.html",
+  "sha256": "adc8f33305e9bbd843f022f3cab238de2521a506eabf241ff864a930376d3346"
+ },
+ "willisthesis": {
+  "url": "https://core.ac.uk/download/216516564.pdf",
+  "what": "S. E. Willis, Yale thesis 1979, Los Alamos report LA-8030-T",
+  "http": "403",
+  "date": "2026-12-29T17:42:09",
+  "bytes": 5155,
+  "error": "HTTP 403"
+ },
+ "baroni2017": {
+  "url": "https://arxiv.org/pdf/1704.02002",
+  "what": "Baroni and Schiavilla, chiral effective field theory (arXiv:1704.02002)",
+  "http": "200",
+  "date": "2026-12-29T17:42:30",
+  "bytes": 715770,
+  "file": "literature/pdf/baroni2017/paper.pdf",
+  "sha256": "1c4ded5b6e246dc486e366636455ab2c0c636b4e21c5027ef92afec4dac27ee8"
+ },
+ "beacom2001": {
+  "url": "https://arxiv.org/pdf/hep-ph/0106128",
+  "what": "Beacom and Parke, normalization of the neutrino-deuteron cross-section (arXiv:hep-ph/0106128)",
+  "http": "200",
+  "date": "2026-12-29T17:42:33",
+  "bytes": 108339,
+  "file": "literature/pdf/beacom2001/paper.pdf",
+  "sha256": "a25a51759411c543587d738049bd86d69f467a38f80c88458500ad67e7497397"
+ },
+ "ando2020": {
+  "url": "https://arxiv.org/pdf/1911.11307",
+  "what": "Ando et al., pionless theory with dibaryon fields (arXiv:1911.11307)",
+  "http": "200",
+  "date": "2026-12-29T17:42:36",
+  "bytes": 452368,
+  "file": "literature/pdf/ando2020/paper.pdf",
+  "sha256": "7de892485da34625fe858997d5e684d5d67f9710648304bb8557ea778562f90c"
+ },
+ "fukugita2005": {
+  "url": "https://arxiv.org/pdf/hep-ph/0509123",
+  "what": "Fukugita and Kubota, radiative corrections (arXiv:hep-ph/0509123)",
+  "http": "200",
+  "date": "2026-12-29T17:42:40",
+  "bytes": 112470,
+  "file": "literature/pdf/fukugita2005/paper.pdf",
+  "sha256": "7ec2d6446fd6b3d6fec2cf6b89146b90262fabdacde9862cc12b3c4be8cefcaa"
+ },
+ "willis1979": {
+  "url": "https://www.osti.gov/servlets/purl/5787679",
+  "what": "S. E. Willis, Yale thesis 1979, Los Alamos report LA-8030-T, copy of the U.S. Office of Scientific and Technical Information",
+  "http": "200",
+  "date": "2026-12-29T17:43:17",
+  "bytes": 2077026,
+  "file": "literature/pdf/willis1979/paper.pdf",
+  "sha256": "8b43e3264a4cf2a5835f09347986c9f66cc2449e5bba758566b71b8f7d885c1d"
+ },
+ "balantekin2003": {
+  "url": "https://arxiv.org/pdf/hep-ph/0307227",
+  "what": "Balantekin and Yuksel, axial two-body currents from solar neutrino data (arXiv:hep-ph/0307227)",
+  "http": "200",
+  "date": "2026-12-29T17:43:45",
+  "bytes": 297413,
+  "file": "literature/pdf/balantekin2003/paper.pdf",
+  "sha256": "8cad9224b8a03f4ea8015843cc3fc93d26a1ad026e164158531f1c81e6ca9ec9"
+ },
+ "vidyakin1989": {
+  "url": "http://jetpletters.ru/ps/1114/article_16855.pdf",
+  "what": "Vidyakin et al. 1989, JETP Lett. 49, 151, Krasnoyarsk, charged current on the deuteron, journal archive",
+  "http": "200",
+  "date": "2026-12-29T17:44:08",
+  "bytes": 185875,
+  "file": "literature/pdf/vidyakin1989/paper.pdf",
+  "sha256": "40b912b8292b377d70b34eb7dab0e853b3f092b4b279978c83961899a25a2c68"
+ },
+ "vershinskii1990": {
+  "url": "http://jetpletters.ru/ps/1136/article_17192.pdf",
+  "what": "Vershinskii et al. 1990, JETP Lett. 51, 94, Rovno, first observation, journal archive",
+  "http": "200",
+  "date": "2026-12-29T17:44:12",
+  "bytes": 235116,
+  "file": "literature/pdf/vershinskii1990/paper.pdf",
+  "sha256": "da4e70ed463146cadb300f1a76d0e7839f34f3c1a67ff440403f98d1989cb495"
+ },
+ "vidyakin1990": {
+  "url": "http://jetpletters.ru/ps/1139/article_17240.pdf",
+  "what": "Vidyakin et al. 1990, JETP Lett. 51, 279, Krasnoyarsk, neutral current on the deuteron, journal archive",
+  "http": "200",
+  "date": "2026-12-29T17:44:15",
+  "bytes": 122096,
+  "file": "literature/pdf/vidyakin1990/paper.pdf",
+  "sha256": "e6c1a87d78a61baeb65f4b86c28f383497d78eebe3ffccab69869e2a215f5ca2"
+ },
+ "vershinskii1991": {
+  "url": "http://jetpletters.ru/ps/1167/article_17633.pdf",
+  "what": "Vershinskii et al. 1991, JETP Lett. 53, 513, Rovno, cross-sections, journal archive",
+  "http": "200",
+  "date": "2026-12-29T17:44:19",
+  "bytes": 195679,
+  "file": "literature/pdf/vershinskii1991/paper.pdf",
+  "sha256": "e176bd1c40ef40a6b637cd8dc39bb4c5cb0f23a19ec39158ae9843f60e51a562"
+ },
+ "kopeikin2021": {
+  "url": "https://arxiv.org/pdf/2103.01684",
+  "what": "Kopeikin, Skorokhvatov, Titov, reactor antineutrino spectra re-evaluated (arXiv:2103.01684)",
+  "http": "200",
+  "date": "2026-12-29T17:44:22",
+  "bytes": 1080368,
+  "file": "literature/pdf/kopeikin2021/paper.pdf",
+  "sha256": "3ea4ec39603cecb3e2c7316f2ebf67cfe250a904fd8ea169e61af312b06c8fbc"
+ },
+ "giunti2022": {
+  "url": "https://arxiv.org/pdf/2110.06820",
+  "what": "Giunti et al., reactor antineutrino anomaly after flux refinements (arXiv:2110.06820)",
+  "http": "200",
+  "date": "2026-12-29T17:44:26",
+  "bytes": 862986,
+  "file": "literature/pdf/giunti2022/paper.pdf",
+  "sha256": "03fa3c4e9ab9a6aee405b85c5222630f190cec66b0f7b7020cb2676d5317b7a3"
+ },
+ "huber2011": {
+  "url": "https://arxiv.org/pdf/1106.0687",
+  "what": "Huber, reactor antineutrino spectra (arXiv:1106.0687)",
+  "http": "200",
+  "date": "2026-12-29T17:44:29",
+  "bytes": 629504,
+  "file": "literature/pdf/huber2011/paper.pdf",
+  "sha256": "9d83626572815dc9c3a2deb46e350a556e78e721cc091b6c1501296a6d212271"
+ },
+ "mueller2011": {
+  "url": "https://arxiv.org/pdf/1101.2663",
+  "what": "Mueller et al., reactor antineutrino spectra (arXiv:1101.2663)",
+  "http": "200",
+  "date": "2026-12-29T17:44:33",
+  "bytes": 396850,
+  "file": "literature/pdf/mueller2011/paper.pdf",
+  "sha256": "1421b06de707afa7d5bd6ec2a61b31a011bc069a6d7358e477a7a49695afa429"
+ },
+ "acharya_solarfusion3": {
+  "url": "https://arxiv.org/pdf/2405.06470",
+  "what": "Solar fusion III review (arXiv:2405.06470)",
+  "http": "200",
+  "date": "2026-12-29T17:44:39",
+  "bytes": 11414010,
+  "file": "literature/pdf/acharya_solarfusion3/paper.pdf",
+  "sha256": "e5f1960553e993ead1ec194ec8453e857537bd607b6c0eedeb0465e41c9a74db"
+ },
+ "karmen1996thesis": {
+  "url": "https://publikationen.bibliothek.kit.edu/270039416/3892257",
+  "what": "KARMEN thesis 1996, report FZKA 5782, neutral-current excitation of carbon-12 by 29.8 MeV muon neutrinos, KIT library",
+  "http": "200",
+  "date": "2026-12-29T17:52:27",
+  "bytes": 5469557,
+  "file": "literature/pdf/karmen1996thesis/paper.pdf",
+  "sha256": "031ab23c6f1dd9a6968ad85758775c9c2563a8d18e39eb56a85837a36138cda0"
+ },
+ "karmenreview": {
+  "url": "https://inspirehep.net/files/0581452e681526be8479ea0a496324a5",
+  "what": "KARMEN review of neutrino-nucleus results, copy at INSPIRE",
+  "http": "200",
+  "date": "2026-12-29T17:52:31",
+  "bytes": 2671696,
+  "file": "literature/pdf/karmenreview/paper.pdf",
+  "sha256": "9b32a3d2451612b7531dd767eef8594603caa5bb68a183791c26764826a54c6c"
+ },
+ "pdg2024z": {
+  "url": "https://pdg.lbl.gov/2024/listings/rpp2024-list-z-boson.pdf",
+  "what": "Particle Data Group 2024, Z boson listing, neutrino couplings",
+  "http": "200",
+  "date": "2026-12-29T17:52:36",
+  "bytes": 557624,
+  "file": "literature/pdf/pdg2024z/paper.pdf",
+  "sha256": "25c847cc515cef20010923ad3a8960a27ebb79556cb87f62ff97ed423a2d6758"
+ },
+ "coherent2026": {
+  "url": "https://arxiv.org/pdf/2602.15652",
+  "what": "COHERENT 2026 update, heavy-water detector taking data (arXiv:2602.15652)",
+  "http": "200",
+  "date": "2026-12-29T20:13:46",
+  "bytes": 1060887,
+  "file": "literature/pdf/coherent2026/paper.pdf",
+  "sha256": "37494a9586e4e01327063bb99d9df476f5c38efb588dd89339339dbfd989c978"
+ },
+ "lattice2026": {
+  "url": "https://arxiv.org/pdf/2603.09554",
+  "what": "Lattice QCD 2026, proton-proton fusion matrix element (arXiv:2603.09554)",
+  "http": "200",
+  "date": "2026-12-29T20:13:49",
+  "bytes": 438102,
+  "file": "literature/pdf/lattice2026/paper.pdf",
+  "sha256": "94a59d40685cc0c4a676369bd46e0a025fe5fe5b19047fbac795b0f3e353f14c"
+ },
+ "heeger2002": {
+  "url": "http://www.sno.phy.queensu.ca/sno/papers/Heeger_thesis.pdf",
+  "what": "K. M. Heeger, thesis, University of Washington 2002, model-independent neutral-current rate, SNO server",
+  "http": "403",
+  "date": "2026-12-29T20:13:59",
+  "bytes": 199,
+  "error": "HTTP 403"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "note": "Outside the survey range of the paper (below 100 MeV). Examples, not a systematic search. Read as abstracts in INSPIRE on 30 December 2026; the full texts are closed.",
+ "experiments": [
+  {"site": "Argonne, 12-foot bubble chamber", "reaction": "nu_mu d -> mu- p p", "events": 1737, "doi": "10.1103/PhysRevD.26.537", "inspire": 182176},
+  {"site": "Brookhaven, 7-foot bubble chamber", "reaction": "nu_mu n -> mu- p in deuterium", "events": 1138, "mean_energy_GeV": 1.6, "doi": "10.1103/PhysRevD.23.2499", "inspire": 170354},
+  {"site": "Brookhaven, 7-foot bubble chamber", "reaction": "nu_mu n -> nu_mu p pi- in deuterium, ratio to charged current", "energy_GeV": [0.4, 3.0], "doi": "10.1103/PhysRevD.28.2900", "inspire": 195141},
+  {"site": "Fermilab, 15-foot bubble chamber", "reaction": "nu_mu n -> mu- p in deuterium", "doi": "10.1103/PhysRevD.28.436", "inspire": 195139, "note": "not cited in the paper"},
+  {"site": "Brookhaven, 7-foot bubble chamber", "reaction": "nu_mu d -> mu- p p, later full sample", "events": 2538, "mean_energy_GeV": 1.6, "doi": "10.1103/PhysRevD.42.1331", "inspire": 304880, "note": "not cited in the paper"}
+ ]
+}

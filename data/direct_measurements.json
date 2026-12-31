@@ -1,0 +1,326 @@
+{
+ "note": "Values transcribed from the sources named; nothing here is calculated. 'read' says what was opened. sigma units as given.",
+ "measurements": [
+  {
+   "id": "SRP1979",
+   "experiment": "Savannah River",
+   "particle": "antineutrino_e",
+   "energy": "reactor",
+   "NC": [
+    3.8,
+    0.9
+   ],
+   "CC": [
+    1.5,
+    0.4
+   ],
+   "unit": "1e-45 cm2 per antineutrino",
+   "read": "NOT READ (closed: Phys. Rev. Lett. 43, 96). Values from Kozlov hep-ex/9912047 Table 1",
+   "converted": {
+    "NC": [
+     2.33,
+     0.55
+    ],
+    "CC": [
+     0.92,
+     0.25
+    ],
+    "unit": "1e-44 cm2/fission",
+    "source": "Vershinskii 1990 p. 98, factor 6.14 antineutrinos per fission"
+   },
+   "use": "listed, not averaged: later revised (Reines, Nucl. Phys. A396, 469c, closed), fuel composition unpublished (nucl-th/0206026 p. 5)",
+   "reaction": "NC, CC",
+   "source_pages": "hep-ex/9912047 p. 2 Table 1; conversion JETP Lett. 51, 94, p. 98 and footnote 1",
+   "theory_enters": "not known, paper not read; efficiencies 0.32 and 0.112 second hand (1808.05516 pp. 5-6)",
+   "open_access": false
+  },
+  {
+   "id": "KRA1989",
+   "experiment": "Krasnoyarsk",
+   "particle": "antineutrino_e",
+   "energy": "reactor",
+   "CC": [
+    1.1,
+    0.3
+   ],
+   "unit": "1e-44 cm2/fission",
+   "read": "full, JETP Lett. 49, 151, p. 154",
+   "use": "superseded",
+   "reaction": "CC",
+   "source_pages": "JETP Lett. 49, 151, p. 154",
+   "theory_enters": "reactor antineutrino spectrum not needed for a value per fission; none for the reaction",
+   "open_access": true
+  },
+  {
+   "id": "ROV1990",
+   "experiment": "Rovno",
+   "particle": "antineutrino_e",
+   "energy": "reactor",
+   "NC": [
+    3.2,
+    0.9,
+    0.3
+   ],
+   "CC": [
+    1.0,
+    0.4,
+    0.1
+   ],
+   "unit": "1e-44 cm2/fission",
+   "read": "pp. 97-98 of JETP Lett. 51, 94",
+   "use": "superseded by ROV1991",
+   "reaction": "NC, CC",
+   "source_pages": "JETP Lett. 51, 94, pp. 96-98, Table I",
+   "theory_enters": "none for the reaction: CC share removed with the measured CC rate; proton background partly calculated",
+   "open_access": true
+  },
+  {
+   "id": "KRA1990",
+   "experiment": "Krasnoyarsk",
+   "particle": "antineutrino_e",
+   "energy": "reactor",
+   "NC": [
+    3.0,
+    1.0
+   ],
+   "CC": [
+    1.1,
+    0.2
+   ],
+   "unit": "1e-44 cm2/fission",
+   "read": "full, JETP Lett. 51, 279",
+   "use": "superseded by KRA2000",
+   "reaction": "NC, CC",
+   "source_pages": "JETP Lett. 51, 279, pp. 280-281, Table I",
+   "theory_enters": "none stated for the reaction: CC share removed as 3.3 +/- 0.7 events, origin of that number not given",
+   "open_access": true
+  },
+  {
+   "id": "ROV1991",
+   "experiment": "Rovno",
+   "particle": "antineutrino_e",
+   "energy": "reactor",
+   "NC": [
+    2.71,
+    0.46,
+    0.11
+   ],
+   "CC": [
+    1.17,
+    0.14,
+    0.07
+   ],
+   "unit": "1e-44 cm2/fission",
+   "fuel": {
+    "U235": 0.599,
+    "Pu239": 0.281,
+    "U238": 0.074,
+    "Pu241": 0.046
+   },
+   "theory_quoted": {
+    "NC": [
+     2.96,
+     0.12
+    ],
+    "CC": [
+     1.08,
+     0.07
+    ]
+   },
+   "read": "full, JETP Lett. 53, 513, p. 516",
+   "use": "main",
+   "reaction": "NC, CC",
+   "source_pages": "JETP Lett. 53, 513, pp. 513-516, Table I, eqs. 3-7",
+   "theory_enters": "none for the reaction: CC share removed with the measured CC rate; proton background partly calculated",
+   "open_access": true
+  },
+  {
+   "id": "BUG1999",
+   "experiment": "Bugey",
+   "particle": "antineutrino_e",
+   "energy": "reactor",
+   "NC": [
+    6.08,
+    0.77
+   ],
+   "CC": [
+    9.83,
+    2.04
+   ],
+   "NC_with_theory_CC": [
+    5.98,
+    0.54
+   ],
+   "unit": "1e-45 cm2 per antineutrino above threshold",
+   "fissions_per_day_1e23": {
+    "U235": 41.7,
+    "U238": 5.61,
+    "Pu239": 21.0,
+    "Pu241": 3.46
+   },
+   "theory_quoted_rate_per_day": {
+    "NC": [
+     87.2,
+     4.4
+    ],
+    "CC": [
+     30.4,
+     1.5
+    ]
+   },
+   "measured_rate_per_day": {
+    "NC": [
+     88.1,
+     11.1,
+     1.2
+    ],
+    "CC": [
+     29.4,
+     6.1,
+     0.4
+    ]
+   },
+   "read": "full, hep-ex/9904001 pp. 15-19, Tables 3-8",
+   "use": "counts and rates; see BUG2001 for cross-sections",
+   "reaction": "NC, CC",
+   "source_pages": "hep-ex/9904001 pp. 14-19, Tables 3-8",
+   "theory_enters": "main value: none for the reaction. The value 5.98 +/- 0.54 uses the calculated CC rate. Mean neutron efficiency from simulation, checked with a californium source at the centre",
+   "open_access": true,
+   "warning": "the per-antineutrino values rest on antineutrino numbers about 4 times too high (results/reactor_checks.json); event rates and per-fission values are not affected"
+  },
+  {
+   "id": "BUG1999f",
+   "experiment": "Bugey, per fission, before erratum",
+   "NC": [
+    3.29,
+    0.42
+   ],
+   "CC": [
+    1.1,
+    0.23
+   ],
+   "unit": "1e-44 cm2/fission",
+   "read": "second hand, hep-ex/9912047 Table 1",
+   "use": "comparison only",
+   "reaction": "NC, CC",
+   "source_pages": "hep-ex/9912047 p. 2 Table 1; reproduced from the printed rates, results/reactor_checks.json",
+   "theory_enters": "none for the reaction",
+   "open_access": true
+  },
+  {
+   "id": "BUG2001",
+   "experiment": "Bugey, per fission, after unpublished erratum of 22 Oct 2001",
+   "particle": "antineutrino_e",
+   "energy": "reactor",
+   "NC": [
+    3.15,
+    0.4
+   ],
+   "CC": [
+    0.95,
+    0.2
+   ],
+   "unit": "1e-44 cm2/fission",
+   "read": "second hand, nucl-th/0206026 Table I; erratum itself not found",
+   "use": "main",
+   "reaction": "NC, CC",
+   "source_pages": "nucl-th/0206026 p. 6 Table I and ref. 35 p. 8",
+   "theory_enters": "conversion from per antineutrino to per fission used a calculated reactor spectrum (p. 5, eqs. 3, 4)",
+   "open_access": false
+  },
+  {
+   "id": "KRA2000",
+   "experiment": "Krasnoyarsk",
+   "particle": "antineutrino_e",
+   "energy": "reactor, U235 within 1%",
+   "NC": [
+    3.09,
+    0.3
+   ],
+   "CC": [
+    1.05,
+    0.12
+   ],
+   "proton_CC": [
+    63.9,
+    1.917
+   ],
+   "unit": "1e-44 cm2/fission of U235",
+   "theory_quoted": {
+    "NC": [
+     3.18,
+     0.17
+    ],
+    "CC": [
+     1.07,
+     0.07
+    ]
+   },
+   "read": "full, hep-ex/9912047 pp. 5-7, Tables 3, 4, 6",
+   "use": "main",
+   "reaction": "NC, CC",
+   "source_pages": "hep-ex/9912047 pp. 5-7, Tables 3, 4, 6",
+   "theory_enters": "none for the reaction: CC share removed with the measured CC rate; efficiency from simulation, checked with a californium source to 1% (pp. 3-4)",
+   "open_access": true
+  },
+  {
+   "id": "KRA2002a",
+   "experiment": "Krasnoyarsk, final",
+   "NC": [
+    3.35,
+    0.31
+   ],
+   "CC": [
+    1.08,
+    0.09
+   ],
+   "unit": "1e-44 cm2/fission of U235",
+   "read": "ABSTRACT ONLY (INSPIRE record of Phys. Atom. Nucl. 65 and Nucl. Phys. B Proc. Suppl. 110); full text closed",
+   "use": "variation only",
+   "reaction": "NC, CC",
+   "source_pages": "abstract only",
+   "theory_enters": "not known",
+   "open_access": false
+  },
+  {
+   "id": "KRA2002b",
+   "experiment": "Krasnoyarsk, final, other abstract",
+   "NC": [
+    3.27,
+    0.3
+   ],
+   "CC": [
+    1.12,
+    0.07
+   ],
+   "unit": "1e-44 cm2/fission of U235",
+   "read": "ABSTRACT ONLY, same INSPIRE record",
+   "use": "variation only",
+   "reaction": "NC, CC",
+   "source_pages": "abstract only",
+   "theory_enters": "not known",
+   "open_access": false
+  },
+  {
+   "id": "LAMPF1980",
+   "experiment": "Los Alamos, muon decay at rest",
+   "particle": "neutrino_e",
+   "energy": "up to 52.8 MeV, electrons above 25 MeV",
+   "CC": [
+    0.52,
+    0.18
+   ],
+   "unit": "1e-40 cm2, spectrum average",
+   "theory_quoted": {
+    "CC": 0.48
+   },
+   "flux_error": 0.1,
+   "read": "full, author manuscript OSTI 1062096 of Phys. Rev. Lett. 44, 522; thesis LA-8030-T (OSTI 5787679) read in part",
+   "use": "main, the only direct measurement with neutrinos",
+   "reaction": "CC",
+   "source_pages": "author manuscript pp. 5-8 of the file; flux error 10% p. 7",
+   "theory_enters": "shape only: the published value is the observed rate over the expected rate, 1.09 +/- 0.37, times the calculated 0.48e-40; the calculated spectrum also corrects for the 31% of events below 25 MeV",
+   "open_access": true
+  }
+ ]
+}

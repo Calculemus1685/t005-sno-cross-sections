@@ -1,0 +1,10 @@
+value,origin,used_by_SNO,derived_from_SNO_data,source
+5.6,fit to nucl-th/0009012,"yes, then rescaled to nucl-th/0201062",no,"nucl-ex/0502021 p. 27; nucl-ex/0610020 pp. 6, 68"
+4.0,equivalent of nucl-th/0201062,equivalent,no,nucl-th/0210073 p. 9
+4.2 +/- 3.7 (4.2 +/- 0.1 without theory error),tritium decay,no,no,nucl-th/0206026 p. 4; nucl-th/0210073 p. 9
+3.6 +/- 5.5,reactor measurements,no,no,nucl-th/0206026 p. 6
+4.8 +/- 6.7,"oscillations of the Sun, with a solar model",no,no,nucl-th/0206026 p. 4
+4.0 +/- 6.3,SNO and Super-Kamiokande,no,YES,nucl-th/0210073 p. 9
+4.5 +18 -12,solar neutrino data with SNO,no,YES,hep-ph/0307227 p. 1
+4.9 +1.9 -1.5,"chiral theory, constants from scattering, nuclear properties and tritium decay","no, 2020",no,"arXiv:1911.12659 pp. 6, 9"
+3.9 (0.2)(1.0)(0.4)(0.9),lattice calculation,"no, 2017",no,arXiv:1610.04545 p. 1

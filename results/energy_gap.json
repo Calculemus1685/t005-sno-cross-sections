@@ -1,0 +1,71 @@
+{
+ "reactor NC, U235 (Krasnoyarsk)": {
+  "MeV_5_50_95": [
+   3.31,
+   5.02,
+   7.13
+  ],
+  "percent_change_per_unit_L1A": 1.18,
+  "share_above_8MeV": 0.0
+ },
+ "reactor NC, Bugey fuel": {
+  "MeV_5_50_95": [
+   3.3,
+   4.99,
+   7.11
+  ],
+  "percent_change_per_unit_L1A": 1.18,
+  "share_above_8MeV": 0.0
+ },
+ "reactor CC, U235 (Krasnoyarsk)": {
+  "MeV_5_50_95": [
+   4.71,
+   6.05,
+   7.54
+  ],
+  "percent_change_per_unit_L1A": 1.17,
+  "share_above_8MeV": 0.0
+ },
+ "reactor CC, Bugey fuel": {
+  "MeV_5_50_95": [
+   4.7,
+   6.03,
+   7.54
+  ],
+  "percent_change_per_unit_L1A": 1.17,
+  "share_above_8MeV": 0.0
+ },
+ "boron-8 NC, all energies (SNO)": {
+  "MeV_5_50_95": [
+   5.92,
+   9.6,
+   12.77
+  ],
+  "percent_change_per_unit_L1A": 1.29,
+  "share_above_8MeV": 0.757
+ },
+ "boron-8 CC, all energies": {
+  "MeV_5_50_95": [
+   5.51,
+   9.39,
+   12.69
+  ],
+  "percent_change_per_unit_L1A": 1.19,
+  "share_above_8MeV": 0.718
+ },
+ "neutrino_over_antineutrino_NC": {
+  "4": 1.017,
+  "5": 1.022,
+  "6": 1.031,
+  "8": 1.046,
+  "10": 1.055,
+  "12": 1.063,
+  "15": 1.082
+ },
+ "tau_neutrino_coupling_if_nothing_else_is_invisible": {
+  "g": 0.4706312067851004,
+  "error": 0.09710031116544622,
+  "NC_rate_relative_to_expected": 0.8859749311999998,
+  "rate_error": 0.3655874929840217
+ }
+}

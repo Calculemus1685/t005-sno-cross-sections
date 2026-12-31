@@ -1,0 +1,459 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{0.35em}
+\emergencystretch=1.5em
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+
+\title{Were the reaction rates behind the SNO result ever measured?\\
+A test with measured cross-sections in place of calculated ones}
+\author{<<author>>}
+\date{30 December 2026}
+
+\begin{document}
+\maketitle
+
+\section*{In plain words}
+The Sudbury Neutrino Observatory (SNO) counted neutrinos from the Sun in a tank of heavy water and concluded in 2002 that many of them change their type on the way to Earth.
+To turn counts into numbers of neutrinos, one must know how readily a neutrino breaks up a heavy-hydrogen nucleus. SNO took this from a calculation. We asked whether anybody has measured it, and whether
+SNO's conclusion holds with measured rates. Nobody we know of has measured it independently for neutrinos of the Sun's energies. What has been measured, at nuclear reactors and to about ten per cent, is how readily antineutrinos, the antiparticles of neutrinos, break up the same nucleus at about half the energy. Those rates agree with the calculation.
+SNO's conclusion holds on one condition: this agreement must carry over from antineutrinos to neutrinos, and from the lower to the higher energies. That step rests on theory. With it, and with the average of three reactor experiments in place of the calculation, the idea that nothing but ordinary electron neutrinos arrives is still clearly rejected. For the effect to go away, the true reaction rate for the Sun's neutrinos would have to be three times the calculated one. The reactor experiments
+found no such excess for antineutrinos at their energies; they cannot exclude one that begins only above them. One of the three experiments, Bugey, does not carry the result safely when used alone. We found no measurement of
+this break-up with the other two types of neutrino at such low energies, so what the additional neutrinos are is not shown by these measurements.
+
+\begin{abstract}
+\noindent
+SNO's evidence for a change of neutrino type rests on calculated cross-sections for reactions on deuterium, with a quoted error of 1.3\% for the neutral current. We found no independent measurement of either reaction with neutrinos at SNO's energies near 10~MeV. Related reactions were measured: three reactor experiments with electron antineutrinos near 5~MeV, and one accelerator experiment, for the charged current only, with electron neutrinos at higher energies. We audit these measurements and repeat SNO's comparison with them.
+The reactors give a neutral-current rate of $<<b1_kNC>>\pm<<b1_kNC_err>>$ times the calculated one. If the ratio of measured to calculated rate carries over from reactor antineutrinos to solar neutrinos, across both the kind of particle and the energy, within an adopted error of 3\%, which rests on theory,
+``only electron neutrinos arrive'' is rejected at a nominal $<<b1_Z>>$ standard deviations on SNO's 2002 data (published: 5.3; our limit, fixed beforehand: 3). The error of this step could be <<lim_b1_extr>>\% before the result falls to 3. To remove the effect, the true neutral-current rate for solar neutrinos would have to be $<<F0>>$ times the calculated one; the reactor data alone cannot exclude
+a deviation that begins above 8~MeV. Single changes of errors, correlations and data move the result between $<<range_b1_low>>$ and $<<range_b1_high>>$. Four unfavourable choices at once give $<<v_b1_worst>>$, or $<<v_b1_worst_drift>>$ with a larger error for the step to solar neutrinos; they include an assumed correction to the Bugey experiment, and without Bugey the values are $<<v_noBug_worst>>$ and $<<v_noBug_worst_drift>>$.
+Bugey alone gives $<<b2_Z>>$ and is fragile: no variation fixed beforehand brings it below 3, but five later ones do, down to $<<v_b2_rovno>>$. SNO's cross-section error uses none of SNO's own neutrino data. The Bugey paper prints antineutrino numbers about four times too high, so its two cross-sections per antineutrino are about four times too low; its event rates are not affected.
+We test a difference from unchanged electron neutrinos, not oscillation. Chen, Heeger and Robertson had already shown that the conclusion does not depend on the calculated short-distance nuclear physics.
+\end{abstract}
+
+\section{The number between the counts and the claim}
+\label{sec:intro}
+
+In 2002 the Sudbury Neutrino Observatory reported ``direct evidence for neutrino flavor transformation'' \cite{sno02}. Its detector held heavy water, in which the hydrogen nuclei are deuterons, each made of one proton and one neutron. Solar neutrinos from the decay of boron-8 react there in three ways:
+\begin{align*}
+\nu_e + d &\to p + p + e^- && \text{charged current (CC), electron neutrinos only,}\\
+\nu_x + d &\to p + n + \nu_x && \text{neutral current (NC), all types $x=e,\mu,\tau$,}\\
+\nu_x + e^- &\to \nu_x + e^- && \text{electron scattering (ES), mostly electron neutrinos.}
+\end{align*}
+SNO converted each count into the neutrino flux that would produce it. In units of $10^6$ per cm$^2$ and second the results were $1.76$ (CC), $2.39$ (ES) and $5.09$ (NC). If only electron neutrinos arrived, the three numbers would agree. SNO stated the excess as a flux of
+$3.41$ of other types, $5.3$ standard deviations above zero.
+
+A count becomes a flux only after division by a cross-section, the probability of the reaction for a given flux. The two cross-sections on deuterium came from calculations, with errors of 1.3\% (NC) and 1.8\% (CC) \cite{sno02}. A book by the researcher responsible for this work objects to the word ``direct'': it asks how one knows how readily muon and tau neutrinos react with
+deuterium ``if there is no independent experiment on it'' \cite{book}. We treat this as a claim to be tested. The questions are: what has been measured, how precisely, at which energies, and does the conclusion survive if the measured errors replace the calculated ones?
+
+\paragraph{What was already known.} The question whether SNO needs the calculated cross-section was answered in part in 2002. Butler, Chen and Vogel \cite{bcv} derived the least certain constant of the calculation from reactor data. Chen, Heeger and Robertson \cite{chr} then left this constant free and found that
+unchanged neutrinos fail at $4.3$ standard deviations, or at $5.1$ with the constant taken from reactors. They concluded that the hypothesis is excluded ``even if SNO were to place no reliance at all on the theoretical calculations of short-distance physics''. The idea of the test is theirs. In their work, nuclear theory still supplies
+the energy dependence and the relation between the two reactions.
+
+\paragraph{What this paper adds.} (i) Cross-sections measured with reactor antineutrinos are used with their errors, without the theory that links the neutral to the charged current. Theory still supplies the step to solar neutrinos: the dependence on energy and the difference between antineutrinos and neutrinos. (ii) The question is inverted: by which factor would the rate have to be wrong? (iii) The measurements themselves are audited. (iv) The origin of SNO's cross-section error is traced, including whether any part of it
+comes from SNO's own data. (v) SNO's later data are included. We searched for newer measurements up to 29 December 2026 and found none. A heavy-water detector of the COHERENT collaboration has been taking data at a neutrino source since 2023; its 2026 report gives no cross-section yet \cite{coherent}.
+
+\section{From light flashes to neutrino types}
+\label{sec:chain}
+
+Table~\ref{tab:chain} in the appendix follows the analysis in ten steps and states where a model enters. Up to the selection of 2928 events out of 450,188,649 triggers \cite{sno07} no neutrino theory is involved: triggering is a matter of the number of phototubes hit, and energy scale and neutron efficiency are set with radioactive sources and particle-transport codes.
+Neutrino theory enters at three places.
+
+First, the 2928 events are separated into three reactions by a fit to their distributions in energy, direction and position. In the main result the energy distributions assume the undistorted boron-8 spectrum. Without that assumption the NC flux becomes $6.42\pm1.57$ (statistical) $^{+0.55}_{-0.58}$ (systematic) \cite{sno02}. Under the hypothesis tested here, unchanged electron neutrinos, the assumption is correct by construction.
+Second, events become fluxes through the two calculated cross-sections. Third, the excess is called muon and tau neutrinos because the neutral-current rate is taken to be the same for all three types.
+
+This paper is about the second place. Section~\ref{sec:types} returns to the third.
+
+\section{Where the error of one per cent comes from}
+\label{sec:origin}
+
+\begin{table}[t]
+\centering
+\caption{Every term of the cross-section error quoted by SNO, in per cent \cite{sno02,sno05}, and its origin. None uses SNO's neutrino data. A dash means that the paper does not list the term. The 2002 terms for CC add up to <<quad_cc>>\% in quadrature, while SNO prints 1.8\%; the difference is not explained in the paper, and we use the larger printed value.}
+\label{tab:origin}
+\small
+\begin{tabular}{lcccc>{\raggedright\arraybackslash}p{6.3cm}}
+\toprule
+ & \multicolumn{2}{c}{2002} & \multicolumn{2}{c}{2005} & \\
+term & NC & CC & NC & CC & origin \\
+\midrule
+<<t_origin>>
+\bottomrule
+\end{tabular}
+\end{table}
+
+A circle would arise if the error assigned to the calculation relied on SNO's own neutrino counts. It does not (Table~\ref{tab:origin}). The nuclear part, the largest term, is fixed by the half-life of tritium \cite{nsa}. Its size of 1\% is a judgment of the authors of the calculation: what they computed is 0.2\% for the energy dependence and
+0.5\% from the tritium half-life. Values of the uncertain constant that do rest on solar neutrino data were published \cite{chr,balantekin}, but SNO did not use them. Later work gives independent support to the calculation: a determination from chiral nuclear theory \cite{acharya} and one from lattice computation \cite{savage} agree with it. On the other hand, Mosconi et al.\ \cite{mosconi}
+put the spread between calculations at 2.3\% (NC), 3.3\% (CC) and 2\% (ratio), about twice SNO's error.
+
+SNO's combined analysis of 2011 \cite{sno11} names no error for the deuterium cross-sections, neither in the text nor in its tables of systematic errors. Whether it was left out or not mentioned cannot be decided from the paper. Where we use that analysis with calculated cross-sections, we add the 2005 values.
+
+\section{What has been measured}
+\label{sec:measured}
+
+\begin{table}[t]
+\centering
+\caption{All direct measurements we found of the break-up of deuterium by neutrinos or antineutrinos below 100~MeV. Reactor values are in $10^{-44}$~cm$^2$ per fission of the reactor fuel; the ratio compares with the calculation SNO used, folded with one reactor spectrum. Bold: used in the main analysis. The reactor experiments used electron antineutrinos, whose charged-current reaction is $\bar\nu_e+d\to n+n+e^+$; Los Alamos used electron neutrinos. No measurement with muon or tau neutrinos was found in this range.
+$^{\mathrm a}$~Closed source, not read; values second hand from \cite{vershinskii90,kozlov}; the experimenters revised them later. The ratio assumes pure uranium-235, because the fuel composition is not published. $^{\mathrm b}$~After an unpublished erratum; second hand from \cite{bcv}. $^{\mathrm c}$~From abstracts only; two abstracts of the same work differ. $^{\mathrm d}$~In $10^{-40}$~cm$^2$, averaged over the spectrum of muon decay.}
+\label{tab:meas}
+\small
+\begin{tabular}{l@{\hspace{7pt}}c@{\hspace{7pt}}c@{\hspace{7pt}}c@{\hspace{7pt}}c@{\hspace{7pt}}l}
+\toprule
+ & \multicolumn{2}{c}{neutral current} & \multicolumn{2}{c}{charged current} & \\
+experiment & value & ratio & value & ratio & source \\
+\midrule
+<<t_meas>>
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{What the survey covers.} We looked for measurements of how often neutrinos or antineutrinos break up the deuteron, by the neutral or the charged current, at energies below about 100~MeV. We call them independent if they do not rest on SNO's own counts. Solar, reactor and stopped-muon neutrinos all lie there, and a muon neutrino cannot yet produce a muon on deuterium; that takes <<muthr>>~MeV. Experiments at higher energies are left out. They exist: bubble chambers filled with deuterium recorded muon neutrinos at Argonne ($1737$ events of $\nu_\mu+d\to\mu^-+p+p$ \cite{miller}) and at Brookhaven ($1138$ events at a mean energy of 1.6~GeV \cite{baker81}), and Brookhaven also measured a neutral-current reaction that produces a pion \cite{baker83}; Ref.~\cite{fz} reviews this work. We read these three papers as abstracts only. They concern other reactions, at energies of the order of 1~GeV, and do not test the neutral-current break-up into a proton and a neutron near 10~MeV.
+
+\paragraph{Which of SNO's inputs were measured.} Within this range the answer is different for each reaction.
+\begin{itemize}
+\setlength{\itemsep}{0.1em}
+\item \emph{Neutral current with neutrinos}, the reaction SNO used: no independent measurement found, for any of the three types.
+\item \emph{Neutral current with electron antineutrinos}: measured at reactors, between <<react_low>> and <<react_high>>~MeV.
+\item \emph{Charged current with electron neutrinos}, the reaction SNO used: measured once, at Los Alamos, to 35\% and at higher energies (median <<cc_high>>~MeV). Near 10~MeV no independent measurement was found.
+\item \emph{Charged current with electron antineutrinos}: measured at reactors (median <<cc_low>>~MeV). The products are two neutrons and a positron instead of two protons and an electron.
+\end{itemize}
+
+The reactor measurements come from four sites (Table~\ref{tab:meas}). In every experiment we could read, the value was obtained without the calculated cross-section of the reaction being measured, with one exception: Los Alamos \cite{willis} scaled a calculated spectrum to its counts. For the superseded Krasnoyarsk result of 1990 the origin of the subtracted charged-current share is not stated.
+
+At a reactor, both reactions are recognised by free neutrons: one in the neutral reaction, two in the charged one. When one of two neutrons is missed, a charged-current event looks like a neutral-current event. All three experiments we use subtract this share with their own measured charged-current rate. This makes the two results of one experiment anticorrelated, and we keep that correlation.
+
+Four findings of the audit matter for what follows.
+
+\paragraph{The Bugey paper prints too many antineutrinos.} Riley et al.\ \cite{riley} give a flux table that amounts to <<bug_perfission>> antineutrinos per fission between 2 and 8~MeV. At all energies together a fission yields only about $6.1$ \cite{vershinskii90}. Against the reactor spectra of Huber and Mueller et al.\ \cite{huber,mueller} the printed numbers are too high by a factor of
+$<<bug_factor>>$ above the NC threshold and $<<bug_factor_cc>>$ above the CC threshold. The headline values of $6.08\times10^{-45}$ and $9.83\times10^{-45}$~cm$^2$ per antineutrino are therefore too low by these factors; about $<<bug_sig_nc>>\times10^{-44}$ and $<<bug_sig_cc>>\times10^{-44}$ would follow. The event rates and the expected rates in the same paper are consistent with the lower flux: with the printed flux table one would expect <<bug_fold_nc>>
+neutral-current events per day, while the paper expects $87.2$ and observes $88.1$. Values per fission are not affected, and only those enter our analysis. The table has a bin width of 0.25~MeV, so a missing factor of one quarter is a likely cause, but we could not verify it. The unpublished erratum mentioned next may address this point; we did not contact the authors.
+
+\paragraph{The corrected Bugey values cannot be traced.} Butler et al.\ \cite{bcv} cite an unpublished erratum of October 2001 and list $3.15$ (NC) and $0.95$ (CC). The printed rates give $3.29$ and $1.10$. We could not find the erratum. We use the corrected pair, as fixed beforehand, and report the traceable pair beside it.
+
+\paragraph{Bugey treated neutron pairs too simply.} Let $p$ be the probability of detecting a neutron set free at a given place in the target, and $\langle p\rangle=0.29$ its average over the target. If the two neutrons of a charged-current event are captured independently of each other, both are seen with probability $\langle p^2\rangle$ and exactly one with
+$2(\langle p\rangle-\langle p^2\rangle)$. The paper uses $\langle p\rangle^2$ and $2\langle p\rangle(1-\langle p\rangle)$ \cite{riley}, which is correct only if $p$ is the same everywhere. It is not: a source at the centre gave $0.41$. With $f=\langle p^2\rangle/\langle p\rangle^2>1$ the true charged-current rate is lower by the factor $f$; fewer lost neutrons are then subtracted, and the neutral-current rate is higher.
+The paper does not give the distribution of $p$, so $f$ is unknown. We test two assumed values. If $p$ is $0.41$ in one part of the target and zero in the rest, $f=<<f_41>>$; the neutral-current rate rises by <<bug_pair_nc>>\% and the charged-current rate falls by <<bug_pair_cc>>\%. This is not an upper limit, because a calibration at the centre does not show that $p$ is nowhere larger.
+At Rovno the pair efficiency was $0.236$ \cite{vershinskii90,vershinskii91} and, on our reading of the printed efficiencies, the single one $<<rovno_E>>$ before a pulse-height cut, which gives $f=<<f_rovno>>$. The same spread at Bugey would mean changes of <<rovno_nc>>\% and <<rovno_cc>>\%.
+
+\paragraph{A review prints a wrong unit.} Formaggio and Zeller \cite{fz} list the Savannah River values per fission, but the numbers are those per antineutrino.
+
+\paragraph{Is the objection in the book correct?} Read broadly, as saying that no independent experiment on neutrino break-up of deuterium exists, it is wrong: Rovno, Krasnoyarsk and Bugey measured the neutral reaction with antineutrinos, without using its calculated rate, and Los Alamos the charged one with neutrinos. The sentence itself speaks of muon and tau neutrinos and names no energy. Without such a limit it is wrong for muon neutrinos too, because of the bubble-chamber experiments. For the neutral-current break-up at the energies of solar neutrinos, on which SNO's reading rests, it holds as far as our search goes.
+
+\section{How the test was done}
+\label{sec:method}
+
+\paragraph{The hypothesis.} Only electron neutrinos arrive, with the undistorted boron-8 spectrum. The fluxes from all three reactions must then agree. Rejecting this hypothesis shows a difference between the reactions. It does not show that neutrinos oscillate, or into what.
+
+\paragraph{Measured cross-sections.} Let $k_{\mathrm{NC}}$ and $k_{\mathrm{CC}}$ be the true cross-sections divided by the calculated ones that SNO used. For SNO they are $1$ with errors of 1.3\% and 1.8\%. We replace them by measured over calculated values. For each experiment we fold the calculation \cite{nsgk,nsa}, with SNO's radiative corrections, with one set of reactor spectra \cite{huber,mueller}. Two errors are added:
+5\% for the flux of reactor antineutrinos, common to both reactions, and 3\% for each reaction for the step from reactor antineutrinos to boron-8 neutrinos. This step transfers the ratio of measured to calculated rate from one kind of particle to the other and from one energy spectrum to the other at the same time. The 3\% is a scenario that we adopt, not a derived error. Butler et al.\ \cite{bck} expect the terms left out of their calculation to contribute less than 3\%. That is a statement about one calculation; it is not an error of the ratio between averages over two spectra and two kinds of particle, and it is not a Gaussian width. Section~\ref{sec:energy} therefore asks how large this error may become.
+
+\paragraph{What is measured and what is not.} The reactor experiments fix the size of the rate for electron antineutrinos, averaged over reactor energies. Two things remain theory. One is the dependence on energy: the calculated shape and the radiative corrections enter the denominator of measured over calculated, and they carry the ratio to SNO's energies. The other is the difference between antineutrinos and neutrinos, which would be needed even if both had the same energy: in the calculation the neutral-current rates differ by 5.5\% at 10~MeV, and the charged-current reactions have different products. All results below called ``measured'' hold on the condition that the ratio of measured to calculated rate is the same for reactor antineutrinos and for solar neutrinos, within the adopted error.
+
+\paragraph{The statistic.} We fit SNO's three fluxes with and without neutrinos of other types, with their published correlations and with $k_{\mathrm{NC}}$ and $k_{\mathrm{CC}}$ allowed to move within their errors. The square root of the difference in $\chi^2$ is the number of standard deviations, called $Z$ below. It is a nominal significance, against one particular alternative: a second flux whose neutrinos react by the neutral current as electron neutrinos do. It is computed with errors on $k$ and with errors on $\ln k$; the smaller value counts. Appendix~\ref{app:fit} writes out the fit with all matrices.
+
+\paragraph{Cases.} The \emph{reactor mean} combines Rovno 1991, Krasnoyarsk 2000 and Bugey: $k_{\mathrm{NC}}=<<b1_kNC>>\pm<<b1_kNC_err>>$ and $k_{\mathrm{CC}}=<<b1_kCC>>\pm<<b1_kCC_err>>$. The three agree with each other ($\chi^2=<<chi2_nc>>$ and $<<chi2_cc>>$ for 2 degrees of freedom). \emph{Bugey alone} gives $<<b2_kNC>>\pm<<b2_kNC_err>>$ and $<<b2_kCC>>\pm<<b2_kCC_err>>$.
+In a third case the charged-current value comes only from Los Alamos, $<<b3_kCC>>\pm<<b3_kCC_err>>$, the one measurement with neutrinos instead of antineutrinos.
+
+\paragraph{Rules fixed beforehand.} Before any computation of our own we wrote down what would count for and against SNO. For SNO: $Z\ge3$ both for the reactor mean and for Bugey alone on the 2002 data, and a neutral-current factor needed to bring $Z$ down to 2 that lies at least 3 standard errors above the reactor mean and above the upper 95\% limit of every single measurement. Against SNO: $Z<3$ for the reactor mean, or a cross-section error that rests on SNO's own data.
+We knew the published results when we chose these limits, so they are not blind. A limit of 5 would have been missed by both cases.
+
+\paragraph{Two checks of the code.} With SNO's own errors we obtain a flux of other types of $<<gate_phi>>$ and $Z=<<gate_Z>>$; SNO printed $3.41$ and $5.3$. The second check failed in one of four values. Our calculated reactor cross-sections were to agree within 8\% with those printed by Krasnoyarsk and Rovno. The ratios are $<<gateb_kra_nc>>$, $<<gateb_rov_nc>>$ (NC) and $<<gateb_kra_cc>>$, $<<gateb_rov_cc>>$ (CC), so the
+Krasnoyarsk charged-current value lies outside. Newer constants and a newer reactor spectrum explain it, and either one alone brings all four values inside; the results of the test were already on the screen when we found this. Undoing either change moves the reactor mean by at most $0.05$ and Bugey alone down to $<<b2_kop>>$.
+
+\paragraph{The calculation itself.} We read the cross-sections of Nakamura et al.\ \cite{nsgk} in the arXiv version. The journal printed an erratum in 2006 \cite{nsgkerr} that was not accessible to us. Two calculations made after it \cite{shen,ando} agree with the numbers we use within <<calc_diff_nc>>\% (NC) and <<calc_diff_cc>>\% (CC) between 5 and 20~MeV.
+
+\section{The difference survives reactor rates, if they carry over to solar neutrinos}
+\label{sec:result}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.93\textwidth]{figures/two_cases.pdf}
+\caption{Two concrete cases. Left: SNO's three fluxes of 2002, as SNO calculated them from its counts, with total errors. A mixture of neutrino types (solid) fits all three. Electron neutrinos alone fail on the neutral current, with calculated rates (dotted) and also when the rates may move within the errors of the reactor mean, carried over from antineutrinos to solar neutrinos with an error of 3\% (dashed). Right: single neutrons per day at the Bugey reactor, from antineutrinos: rate with the reactor on minus rate with it off, corrected for events lost in the software cuts.
+The measured rate agrees with the calculated one. SNO's effect would need a neutral-current rate <<F0>> times larger for solar neutrinos; if the same factor held for antineutrinos at reactor energies, Bugey should have found <<bug_F0>> per day (dotted). The panel does not test a factor that begins only at higher energies.}
+\label{fig:cases}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\caption{Nominal standard deviations at which ``only electron neutrinos arrive'' is rejected, for three SNO data sets. Rows marked ``measured'' assume that measured over calculated is the same for reactor antineutrinos and for solar neutrinos, within an adopted error of 3\%. The verdict rests on the 2002 column, as fixed beforehand. The 2005 column was added after the results were known and uses the fluxes obtained without assuming the energy spectrum. The 2011 column is an approximation that uses only the ratio of charged to neutral current and leaves out electron scattering; this is why Bugey alone gives less there
+than in 2002. With the Super-Kamiokande scattering rate added it gives <<b2_2011_SK>>. A dash means not computed.}
+\label{tab:main}
+\small
+\begin{tabular}{lccc}
+\toprule
+cross-sections on deuterium & 2002 \cite{sno02} & 2005 \cite{sno05} & 2011 \cite{sno11} \\
+\midrule
+<<t_main>>
+\bottomrule
+\end{tabular}
+\end{table}
+
+With the reactor mean the hypothesis is rejected at $Z=<<b1_Z>>$, with Bugey alone at $<<b2_Z>>$ (Table~\ref{tab:main}). Both exceed the limit of 3. By our rule SNO's difference stands on the measured rates, on the condition of Section~\ref{sec:method} that they carry over from reactor antineutrinos to solar neutrinos. As expected, it is weaker than the published $5.3$. The left panel of Fig.~\ref{fig:cases} shows why it survives. The best that electron neutrinos alone can do with the reactor rates
+is a flux of $<<fit_meas_e>>$, with $k_{\mathrm{CC}}$ pulled down to $<<fit_meas_kCC>>$; this predicts $<<fit_meas_NC>>$ for the neutral current, where SNO found $5.09^{+0.64}_{-0.61}$.
+
+The result rests mainly on the neutral current against electron scattering. Without the charged current the reactor mean still gives $<<pair_b1_noCC>>$. For Bugey alone, electron scattering is indispensable: without it, $<<pair_b2_noES>>$ remains. The scattering cross-section on electrons is calculated too, but it involves no nucleus.
+
+If the least certain nuclear constant is left free, as in \cite{chr}, we find $<<c1_low>>$ to $<<c1_high>>$; if a common factor of both cross-sections is left free and only their ratio is taken from theory with an error of 2\%, $<<c2>>$. We could not reproduce the $4.3$ of \cite{chr}. For their main analysis they choose the neutral-current count obtained without the spectrum assumption, $727\pm190$ events (their Eq.~25). With it we find $<<chen_free_unc>>$ for the free constant and $<<chen_reactor_unc>>$ with the constant from reactors, where they print $4.3$ and $5.1$.
+With the other count in their table, $576.5\pm49.5$, we find $<<chen_free>>$ and $<<chen_reactor>>$, which reproduces the $5.1$ but not the $4.3$. The later paragraph that reports the two numbers does not say whether the count was changed.
+If both cross-sections are left free independently, comparing the two reactions says nothing, by construction.
+
+\section{How wrong would the rate have to be?}
+\label{sec:inverse}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{figures/cross_section.pdf}
+\caption{Neutral-current break-up of the deuteron: no measurement comes near the rate that would remove SNO's effect, but all were made with antineutrinos at lower energies and do not test a deviation that begins above them. Top: calculated cross-section with the 1.3\% error claimed by SNO (the band is hardly wider than the line) and the three measurements of the main analysis. ``Effect gone'' means that the fitted flux of other types is zero, with the other two rates as calculated. The points are not measurements at one energy: each is the ratio from the lower panel multiplied by the calculated antineutrino cross-section at the energy where the point is drawn. Bottom: all neutral-current measurements divided by the calculation.
+Reactor experiments average over energies from <<react_low>> to <<react_high>>~MeV (bar at the bottom, median marked). The points show this average as a ratio to the calculation; they are drawn side by side near the median of 5.0~MeV only to keep them apart, and their horizontal positions carry no information. Shaded: energies from which the middle 90\% of SNO's neutral-current rate comes, with the median. SR: Savannah River 1979; R90, R91: Rovno; K90, K00, K02: Krasnoyarsk (K02 from the first of two abstracts); B: Bugey. Filled: main analysis.}
+\label{fig:xs}
+\end{figure}
+
+With the charged-current and scattering rates as calculated, SNO's flux of other neutrinos vanishes if the true neutral-current rate is $<<F0>>$ times the calculated one. At $<<F2>>$ times, 2 standard deviations would still be left, and at $<<F3>>$ times, 3 (Fig.~\ref{fig:xs}). ``Vanishes'' means that the fitted flux of other types is zero. It does not mean that all three reactions then agree: charged current and electron scattering still differ, and $\chi^2=<<F0_chi2>>$ remains for 2 degrees of freedom. Since the factor is chosen from the same data, this number is no test of it. The reactor mean is $<<b1_kNC>>\pm<<b1_kNC_err>>$. The highest upper limit (95\%) of any single measurement is $<<largest95>>$, from the superseded first result of Rovno, and 3 standard errors above the mean lie at $<<mean_plus_3>>$. Both are well below $<<F2>>$, so the second condition for SNO is met.
+For the charged current the rate would have to be $<<F2_CC>>$ times the calculated one to bring the rejection down to 2 standard deviations; the reactor mean is $<<b1_kCC>>\pm<<b1_kCC_err>>$.
+
+The right panel of Fig.~\ref{fig:cases} makes the same point with the neutron rate itself. Bugey found $37.7\pm2.0$ single neutrons per day, as the difference between reactor on and off and after correction for events lost in the software cuts. The calculated rate predicts <<bug_exp>>; a rate <<F0>> times larger at reactor energies would give <<bug_F0>>.
+
+\section{The step from reactor antineutrinos to solar neutrinos}
+\label{sec:energy}
+
+This is the strongest objection to our result. Reactors tested the neutral current between <<react_low>> and <<react_high>>~MeV, with a median of <<nc_react>>~MeV. SNO used it between <<sno_low>> and <<sno_high>>~MeV, with a median of <<nc_b8>>~MeV, and <<above8>>\% of its rate comes from above 8~MeV, where the reactor spectra used here end. The reactors sent antineutrinos, the Sun sends neutrinos; in the calculation
+the two rates differ by 5.5\% at 10~MeV. The bridge is theory, and the 3\% we gave it is an adopted value.
+
+How much does this matter? For the reactor mean the error of the step could be <<lim_b1_extr>>\% before $Z$ falls to 3; for Bugey alone, <<lim_b2_extr>>\%. Put differently, the ratio of true to calculated rate would have to grow by a factor of $<<grow_0>>$ between reactor antineutrinos and solar neutrinos to remove the effect, whether through the energy or through the kind of particle, and by $<<grow_3>>$ to bring the reactor mean down to 3. For Bugey alone, a growth by $<<grow_3_b2>>$ is enough for that.
+
+\paragraph{A deviation that begins above the reactor energies.} The reactor data by themselves say nothing about the rate above 8~MeV. If the calculated rate were right below 8~MeV and too low by a constant factor above, a factor of $<<above_F0>>$ there would remove SNO's effect, and the reactor results would hardly change: extrapolated, only <<tail_nc>>\% of the reactor neutral-current rate lies above 8~MeV. In the main analysis a factor of $<<above_Z3>>$ above 8~MeV brings the reactor mean down to 3, and $<<above_Z3_b2>>$ is enough for Bugey alone.
+We know of no physical reason for such a step; in the calculations the rate is a smooth function of energy. But it is these calculations, not the reactor counts, that speak against it. For the charged current Los Alamos gives $<<b3_kCC>>\pm<<b3_kCC_err>>$ of the calculated rate at much higher energy. For the neutral current we found no such measurement.
+
+\paragraph{A smooth drift.} For the charged current such a drift can be measured. The comparison goes from antineutrinos to neutrinos as well as from low to high energy, so it tests both parts of the step together, though only to about 35\%. The reactor mean at <<cc_low>>~MeV and Los Alamos at <<cc_high>>~MeV (medians) agree with a constant ratio: written as a power of the energy, the drift is $<<cc_pow>>^{+<<cc_pow_up>>}_{-<<cc_pow_dn>>}$. We made this test after the results were known. If its error replaces the assumed 3\% for both reactions, it amounts to <<ext_nc>>\% (NC) and <<ext_cc>>\% (CC). The reactor mean then gives $<<v_b1_drift>>$ or $<<v_b1_drift0>>$, depending on whether the drifts of the
+two reactions are taken as common or independent. Bugey alone falls to $<<v_b2_drift>>$ or $<<v_b2_drift0>>$. That the neutral current drifts no more than the charged one, and that the drift follows a power law, are assumptions.
+
+\section{What else could change the result}
+\label{sec:variations}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/variations.pdf}
+\caption{The reactor mean stays above the limit under every single change tested; Bugey alone does not, and neither does the mean when four unfavourable choices are combined. Each row changes the main analysis of the 2002 data in the way stated. Rows with one symbol concern only that case. The upper group was fixed before any computation, the lower one was added later. The four unfavourable choices are the Rovno-like spread for Bugey's neutron pairs, both added errors doubled, and SNO's systematic errors taken as opposite in the two reactions. The last two rows leave out Bugey and keep the other three. Where the measured energy drift is named, it replaces the 6\%. Values: Table~\ref{tab:var}.}
+\label{fig:var}
+\end{figure}
+
+\paragraph{The reactor mean survives every single change.} Single changes move it between $<<range_b1_low>>$ and $<<range_b1_high>>$ (Fig.~\ref{fig:var}). Leaving out any one experiment gives $<<v_noRov>>$ to $<<v_noBug>>$. If the errors of the three experiments were fully correlated, so that averaging gains nothing, $<<v_b1_reac>>$ remains. The lowest value comes from the assumed Rovno-like spread for Bugey's neutron pairs; with detection probabilities of 0 or $0.41$ it is $<<v_b1_D11>>$. The mean falls to 3 at $f=<<f3_b1>>$. Four unfavourable choices at once give $<<v_b1_worst>>$, and with the measured energy drift instead of the doubled 3\%, $<<v_b1_worst_drift>>$, both below the limit.
+Since the size of the pair correction is unknown, the safer statement is the one without Bugey. The other two experiments should not need this correction, because they give an efficiency for seeing both neutrons of a pair: $0.236$ at Rovno \cite{vershinskii90}, and $0.416$ at Krasnoyarsk, from a simulation of the whole detector (Table~2 of \cite{kozlov}). The Krasnoyarsk paper does not print the step from this value to its charged-current result. The values are $<<v_noBug>>$ from these two, and $<<v_noBug_worst>>$ and $<<v_noBug_worst_drift>>$ with the other three unfavourable choices. An error in the reactor flux, however large, does not bring the reactor mean below 3, because it shifts both reactions together. Krasnoyarsk also measured the well-known reaction on protons in the same detector. Dividing by it removes the flux altogether and gives $k_{\mathrm{NC}}=<<kra_p_nc>>\pm<<kra_p_nc_e>>$ and, for that experiment alone, $Z=<<v_KraP>>$.
+
+\paragraph{Bugey alone is fragile.} No change fixed beforehand brings it below 3; the lowest value is $<<v_b2_both>>$. Five later ones do: $<<v_b2_drift>>$ and $<<v_b2_drift0>>$ with the measured energy drift, $<<b2_edge>>$ with the printed Bugey rates and the reactor spectrum of Kopeikin et al.\ \cite{kopeikin} together, and $<<v_b2_D11>>$ and $<<v_b2_rovno>>$ with the two assumed corrections for neutron pairs.
+These two are stress tests, not estimates. But little is needed: Bugey alone falls to 3 already at $f=<<f3_b2>>$. Bugey alone therefore does not carry SNO's 2002 result safely. This is a statement about Bugey: Rovno alone gives $<<v_Rov>>$ and Krasnoyarsk alone $<<v_Kra>>$. We tested these two with the main inputs only.
+
+\paragraph{Later SNO data strengthen the result.} SNO's 2005 data \cite{sno05}, without assuming the energy spectrum, give $<<s05_b1>>$ for the reactor mean and $<<s05_b2>>$ for Bugey alone. Of the five changes above only the Rovno-like pair correction still brings Bugey below 3, to $<<s05_b2_rovno>>$. For 2011 our approximation gives $<<b1_2011>>$ and $<<b2_2011>>$; the second number is low because electron scattering, on which Bugey alone depends, is left out there.
+
+\paragraph{Three standard deviations mean three.} With errors of 14 and 20\% the usual formula could fail. We therefore simulated <<cov_b2_T>> experiments in which only electron neutrinos arrive. The true values were those that fit SNO's data and Bugey's rates best under this hypothesis: $k_{\mathrm{NC}}=<<cov_kNC>>$, $k_{\mathrm{CC}}=<<cov_kCC>>$ and a flux of $<<cov_phi>>$. Each simulated experiment draws SNO's three fluxes and the two reactor values anew within their errors, and both fits are repeated, with errors on $k$ and on $\ln k$. $Z$ carries no sign, so we count only cases in which the fitted flux of other types is positive. Such an excess above $<<b2_Z>>$ occurred <<cov_b2_n>> times; the one-sided formula predicts <<cov_b2_expected>>. With both signs it was <<cov_b2_n2>> against <<cov_b2_exp2>>. For four other sets of true values, two of them with the errors of the reactor mean, a nominal $3.21$ is worth at least $<<cov_worst>>$. The simulation is too small to test the formula at the $<<b1_Z>>$ of the reactor mean, and it tests the formula, not the assumed errors.
+
+\section{What the additional neutrinos are}
+\label{sec:types}
+
+The hypothesis ``only electron neutrinos'' contains no other type, so whether it fits the data can be judged without knowing how others react. On the condition of Section~\ref{sec:method} it fits badly with the reactor mean: $\chi^2=<<gof_b1_chi>>$ for 2 degrees of freedom, as rare as $<<gof_b1>>$ standard deviations. With Bugey alone it is $<<gof_b2_chi>>$, or $<<gof_b2>>$. The values of $Z$ above are larger because they
+compare with a particular alternative, and that alternative does assume how the other types react. Naming the excess needs this assumption too. SNO assumes that muon and tau neutrinos break up deuterium by the neutral current exactly as electron neutrinos do. On deuterium we found no measurement of this below 100~MeV; the experiments with muon neutrinos at about 1~GeV (Section~\ref{sec:measured}) concern other reactions. Outside SNO the assumption is supported as follows. The couplings of electron and muon neutrinos to the
+Z boson, compared in scattering on electrons, have a ratio of $1.05^{+0.15}_{-0.18}$ \cite{pdg}. Muon neutrinos of 29.8~MeV excite carbon-12 at the calculated rate, $2.75\pm0.67\pm0.40$ against $2.6\times10^{-42}$~cm$^2$ \cite{karmen}. For tau neutrinos we know only the decays of the Z boson; if nothing else invisible is produced there, their coupling is
+$<<tau_g>>\pm<<tau_ge>>$, where $0.5$ is expected (our arithmetic from \cite{pdg}).
+
+\section{What is left without deuterium cross-sections}
+\label{sec:es}
+
+Scattering on electrons involves no nucleus. Super-Kamiokande measured its rate in ordinary water most precisely: as electron neutrinos, a flux of $2.336\pm0.011\pm0.043$ \cite{sk24}. By itself this number says nothing about types. Against three solar models \cite{sno02,sno11} it amounts to <<pc:sk_rat_lo>> to <<pc:sk_rat_hi>>\% of the expected flux, a deficit of $<<sk_def_lo>>$ to $<<sk_def_hi>>$ standard deviations.
+That is a deficit against a solar model, and the errors are those of the models. The deuterium reactions are what frees the comparison from the solar model.
+
+\section{Limits of this work}
+\label{sec:limits}
+
+\begin{itemize}
+\setlength{\itemsep}{0.1em}
+\item We test a difference between reactions. Oscillation, its parameters and its energy dependence are not tested.
+\item The step in energy and from antineutrinos to neutrinos rests on theory, and its error of 3\% is adopted. The reactor data alone do not exclude a deviation above 8~MeV. We found no independent measurement of the neutral-current break-up with neutrinos of any type, and none of the charged-current reaction with neutrinos near 10~MeV.
+\item The survey of measurements ends at 100~MeV. Work at higher energies is named as an example and was not searched systematically.
+\item The measurements test the calculated rate to about 10\%, for antineutrinos and at half the energy. They do not show that it is right to 1\%.
+\item The spread of the neutron efficiency inside the Bugey detector is not published. Our two corrections are assumptions and set no upper limit.
+\item We use SNO's published fluxes, correlations and errors, not its events. The separation of the three reactions is taken over.
+\item The Bugey values of the main analysis are second hand. The Savannah River paper and the final Krasnoyarsk papers are closed and were not read; they enter as variations only. Heeger's thesis on a model-independent neutral-current rate \cite{heeger} could not be retrieved.
+\item The 2005 comparison, the measured energy drift, the check with protons, the combined unfavourable choices, the tests of the pair correction, the test of a deviation above 8~MeV and the goodness of fit were added after the main result. They do not enter the verdict.
+\item Four published numbers could not be traced from open sources: the corrected Bugey values, SNO's 1.8\% for the charged current in 2002, the cross-section error of SNO's 2011 analysis, and the $4.3$ of \cite{chr}.
+\end{itemize}
+
+An SNO physicist may object that we replace a calculation good to 1\% by measurements good to 10\%. This is true, and it is no criticism of SNO: the test asks what remains for a reader who accepts the rates measured with antineutrinos and takes from theory only the step to solar neutrinos. A sceptic may object that theory returns through this step. This is true as well; Section~\ref{sec:energy} states how large the error of that step may be.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+The two reaction rates behind the SNO result were not measured independently for neutrinos of the energies SNO used, as far as we found. Related rates were: reactors measured both currents with electron antineutrinos, at lower energies and less precisely than they were calculated, and Los Alamos measured the charged current with electron neutrinos, at higher energies and to 35\%. Those we use agree with the calculation within their errors. If the agreement found at reactors carries over to solar neutrinos, SNO's difference between the reactions stands on these measurements. The reactor data alone do not show that it carries over, neither in energy nor from antineutrinos to neutrinos; that remains the task of theory. Table~\ref{tab:labels} lists the findings with our confidence in each.
+
+\begin{table}[H]
+\centering
+\caption{Findings and confidence labels. ``Demonstrated'': follows from arithmetic or published data. ``Holds up'': the claim survived our attempts to break it. ``Indicated'': supported, but other readings are possible. ``Not reproducible'': cannot be traced from open sources.}
+\label{tab:labels}
+\small
+\begin{tabular}{p{11.9cm}l}
+\toprule
+finding & label \\
+\midrule
+If measured over calculated is the same for reactor antineutrinos and solar neutrinos within 3\%, ``only electron neutrinos arrive'' is rejected at a nominal $<<b1_Z>>$ standard deviations with the mean of three reactor experiments (SNO 2002). & holds up \\
+To remove the effect, the neutral-current rate for solar neutrinos would have to be $<<F0>>$ times the calculated one, the other rates being as calculated; reactors give $<<b1_kNC>>\pm<<b1_kNC_err>>$ for antineutrinos at lower energies. & demonstrated \\
+Bugey alone does not carry the 2002 result safely ($<<b2_Z>>$; down to $<<v_b2_rovno>>$ in the tests made). & demonstrated \\
+Reactors tested the neutral current with antineutrinos near 5~MeV, SNO used it with neutrinos near 10~MeV; the step rests on theory, and the reactor data alone do not exclude a deviation above 8~MeV. & demonstrated \\
+SNO's cross-section error uses none of SNO's neutrino data. & holds up \\
+The Bugey paper prints antineutrino numbers about four times too high. & demonstrated \\
+Below 100~MeV no independent measurement of the neutral-current break-up of deuterium with muon, tau or electron neutrinos exists, as far as our search goes; the reactors used antineutrinos. & indicated \\
+Four published numbers (Section~\ref{sec:limits}). & not reproducible \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+What would help most is a neutral-current measurement on deuterium at 10 to 30~MeV with a neutrino flux known independently.
+
+\section*{Data and code availability}
+All code, results, input values and working files (METHOD.md with the rules fixed in advance, ASSUMPTIONS.md, DISCREPANCIES.md, OBJECTIONS.md) are at
+\url{https://github.com/Calculemus1685/t005-sno-cross-sections}. README.md lists the commands that reproduce every number; code/check\_numbers.py compares the computed numbers printed here with the result files. The papers used are not redistributed; code/fetch\_literature.py downloads the open ones, and data/download\_log.json holds address, date and SHA-256 checksum of each.
+Computed with Python 3.12.13, numpy 2.5.2, scipy 1.18.0 and matplotlib 3.11.1.
+
+\appendix
+\section{The analysis chain of SNO}
+
+\begin{table}[H]
+\centering
+\caption{From light to neutrino types. Tier: E1, instrument response; E2, needs accepted theory other than the claim itself; E3, exists only as a parameter of the model being fitted. Page numbers refer to the arXiv versions.}
+\label{tab:chain}
+\footnotesize
+\begin{tabular}{>{\raggedright}p{2.4cm}>{\raggedright}p{3.9cm}l>{\raggedright}p{4.4cm}>{\raggedright\arraybackslash}p{2.6cm}}
+\toprule
+step & what & tier & where a model enters & source \\
+\midrule
+<<t_chain>>
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{The fit written out}
+\label{app:fit}
+
+\paragraph{Prediction.} Let $\phi_e$ be the flux of electron neutrinos and $\phi_x$ that of the other types. The fluxes that SNO would derive with its calculated cross-sections are, in the order CC, NC, ES,
+\[
+\mu=\bigl(k_{\mathrm{CC}}\,\phi_e,\quad k_{\mathrm{NC}}\,(\phi_e+\phi_x),\quad \phi_e+<<eps>>\,\phi_x\bigr),\qquad y=(1.76,\;5.09,\;2.39).
+\]
+The factor $<<eps>>$ is the ratio of the electron-scattering rates of the other types and of electron neutrinos \cite{sno07}. The other types are given the same neutral-current rate as electron neutrinos and no charged-current reaction. Under the hypothesis tested, $\phi_x=0$.
+
+\paragraph{Statistic.} We minimise
+\[
+\chi^2=(y-\mu)^{\mathsf T}C^{-1}(y-\mu)+(q-q_0)^{\mathsf T}Q^{-1}(q-q_0)
+\]
+over $\phi_e$, $\phi_x$ and $q$. In one version $q=(k_{\mathrm{NC}},k_{\mathrm{CC}})$ and $Q=K$; in the other $q=(\ln k_{\mathrm{NC}},\ln k_{\mathrm{CC}})$ and $Q_{ij}=K_{ij}/(k_ik_j)$, with $q_0=\ln k$. There are no other nuisance parameters. $\phi_x$ may take either sign, so no boundary enters; every fit gives $\phi_x>0$. $Z$ is the square root of $\chi^2(\phi_x=0)-\chi^2(\phi_x\ \text{free})$, and the smaller of the two versions counts.
+
+\paragraph{Errors of SNO.} $C$ is the sum of a statistical and a systematic part. The statistical errors are those on the side facing the hypothesis, $0.06$ (CC), $0.43$ (NC) and $0.23$ (ES), with the printed correlations $-0.520$ (CC, NC), $-0.162$ (CC, ES) and $-0.105$ (NC, ES). Each of the 14 systematic sources in Table~XXIV of \cite{sno07} shifts the three fluxes together, with the printed signs, in the direction that lowers NC; the products of these shifts are added.
+These sources do not include the cross-sections, for which SNO prints a separate line \cite{sno02}. The cross-section error therefore enters only through $K$ and is not counted twice. In units of $(10^6\,\mathrm{cm}^{-2}\,\mathrm{s}^{-1})^2$, order CC, NC, ES:
+\[
+C=\begin{pmatrix}
+<<m_C>>
+\end{pmatrix}.
+\]
+
+\paragraph{Errors of the cross-sections.} For the reactors
+\[
+K=V+0.05^2\,k\,k^{\mathsf T}+0.03^2\,\mathrm{diag}(k_{\mathrm{NC}}^2,k_{\mathrm{CC}}^2).
+\]
+$V$ holds the errors of the mean, weighted with the inverse squares of the single errors, separately for NC and CC. Had the three experiments disagreed ($\chi^2$ above 1 per degree of freedom), these errors would have been scaled up. Its off-diagonal element comes from the subtraction of charged-current events in each experiment, with correlations between NC and CC of $<<rho_rov>>$ (Rovno), $<<rho_kra>>$ (Krasnoyarsk) and $<<rho_bug>>$ (Bugey), derived from the printed efficiencies and rates.
+For Los Alamos the 35\% error of the measurement and the 3\% are added, without correlation with NC. For SNO's own errors the terms common to both reactions in Table~\ref{tab:origin} give the off-diagonal element. Table~\ref{tab:fit} lists the numbers.
+
+\begin{table}[H]
+\centering
+\caption{Cross-section factors, their covariance $K$ in units of $10^{-4}$, and the results of the fit to SNO's 2002 fluxes. The version (errors on $k$ or on $\ln k$) is the one with the smaller $Z$. Last column: how badly the hypothesis itself fits, as $\chi^2$ with 2 degrees of freedom converted to two-sided standard deviations; no property of other neutrino types enters there.}
+\label{tab:fit}
+\footnotesize
+\setlength{\tabcolsep}{3.4pt}
+\begin{tabular}{lcccccccccc}
+\toprule
+ & $k_{\mathrm{NC}}$ & $k_{\mathrm{CC}}$ & $K_{\mathrm{NC,NC}}$ & $K_{\mathrm{CC,CC}}$ & $K_{\mathrm{NC,CC}}$ & version & $\chi^2(\phi_x{=}0)$ & $\chi^2(\text{free})$ & $Z$ & fit alone \\
+\midrule
+<<t_fit>>
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Dependence on the alternative.} If the other types did not scatter on electrons at all, $Z$ would be $<<eps0_b1>>$ for the reactor mean and $<<eps0_b2>>$ for Bugey alone; if they scattered twice as strongly as calculated, $<<eps2_b1>>$ and $<<eps2_b2>>$.
+
+\section{All variations}
+
+\begin{table}[H]
+\centering
+\caption{The values of Fig.~\ref{fig:var}: standard deviations against ``only electron neutrinos arrive'', SNO 2002. A dash means that the variation does not apply to that case. Rows below the line were added after the main result. The repository lists further variations, among them all those for 2005 and 2011.}
+\label{tab:var}
+\footnotesize
+\begin{tabular}{lcc}
+\toprule
+variation & reactor mean & Bugey alone \\
+\midrule
+<<t_var>>
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Closing note}
+Results in science are never final. The findings reported here depend on the data,
+methods and sources available at the date of this paper. Further investigation,
+independent repetition and criticism are welcome.
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{0.1em}
+\bibitem{sno02} Q. R. Ahmad et al.\ (SNO), \emph{Direct evidence for neutrino flavor transformation from neutral-current interactions in the Sudbury Neutrino Observatory}, Phys.\ Rev.\ Lett.\ \textbf{89} (2002) 011301. \texttt{arXiv:nucl-ex/0204008}.
+\bibitem{book} A. Unzicker, \emph{Auf dem Holzweg durchs Universum}, ISBN 978-1-793-95233-2, ch.\ 18, p.\ 179 (first edition Hanser, Munich 2012; quoted passage translated from German).
+\bibitem{bcv} M. Butler, J.-W. Chen, P. Vogel, \emph{Constraints on two-body axial currents from reactor antineutrino-deuteron breakup reactions}, Phys.\ Lett.\ B \textbf{549} (2002) 26. \texttt{arXiv:nucl-th/0206026}.
+\bibitem{chr} J.-W. Chen, K. M. Heeger, R. G. H. Robertson, \emph{Constraining the leading weak axial two-body current by SNO and Super-K}, Phys.\ Rev.\ C \textbf{67} (2003) 025801. \texttt{arXiv:nucl-th/0210073}.
+\bibitem{coherent} M. Adhikari et al.\ (COHERENT), \emph{The COHERENT experiment: 2026 update}. \texttt{arXiv:2602.15652}.
+\bibitem{sno07} B. Aharmim et al.\ (SNO), \emph{Determination of the $\nu_e$ and total $^8$B solar neutrino fluxes with the Sudbury Neutrino Observatory phase I data set}, Phys.\ Rev.\ C \textbf{75} (2007) 045502. \texttt{arXiv:nucl-ex/0610020}.
+\bibitem{leta} B. Aharmim et al.\ (SNO), \emph{Low-energy-threshold analysis of the phase I and phase II data sets of the Sudbury Neutrino Observatory}, Phys.\ Rev.\ C \textbf{81} (2010) 055504. \texttt{arXiv:0910.2984}.
+\bibitem{sno05} B. Aharmim et al.\ (SNO), \emph{Electron energy spectra, fluxes, and day-night asymmetries of $^8$B solar neutrinos from measurements with NaCl dissolved in the heavy-water detector}, Phys.\ Rev.\ C \textbf{72} (2005) 055502. \texttt{arXiv:nucl-ex/0502021}.
+\bibitem{nsa} S. Nakamura et al., \emph{Neutrino-deuteron reactions at solar neutrino energies}, Nucl.\ Phys.\ A \textbf{707} (2002) 561. \texttt{arXiv:nucl-th/0201062}.
+\bibitem{balantekin} A. B. Balantekin, H. Y\"uksel, \emph{Constraints on axial two-body currents from solar neutrino data}, Phys.\ Rev.\ C \textbf{68} (2003) 055801. \texttt{arXiv:hep-ph/0307227}.
+\bibitem{acharya} B. Acharya, S. Bacca, \emph{Neutrino-deuteron scattering: uncertainty quantification and new $L_{1,A}$ constraints}, Phys.\ Rev.\ C \textbf{101} (2020) 015505. \texttt{arXiv:1911.12659}.
+\bibitem{savage} M. J. Savage et al., \emph{Proton-proton fusion and tritium $\beta$ decay from lattice quantum chromodynamics}, Phys.\ Rev.\ Lett.\ \textbf{119} (2017) 062002. \texttt{arXiv:1610.04545}.
+\bibitem{mosconi} B. Mosconi, P. Ricci, E. Truhl\'ik, P. Vogel, \emph{Model dependence of the neutrino-deuteron disintegration cross sections at low energies}, Phys.\ Rev.\ C \textbf{75} (2007) 044610. \texttt{arXiv:nucl-th/0702073}.
+\bibitem{sno11} B. Aharmim et al.\ (SNO), \emph{Combined analysis of all three phases of solar neutrino data from the Sudbury Neutrino Observatory}, Phys.\ Rev.\ C \textbf{88} (2013) 025501. \texttt{arXiv:1109.0763} (2011).
+\bibitem{miller} K. L. Miller et al., \emph{Study of the reaction $\nu_\mu d\to\mu^-pp_s$}, Phys.\ Rev.\ D \textbf{26} (1982) 537. \texttt{doi:10.1103/PhysRevD.26.537}. Argonne. Not openly accessible; abstract read, full text [not retrieved].
+\bibitem{baker81} N. J. Baker et al., \emph{Quasielastic neutrino scattering: a measurement of the weak nucleon axial-vector form factor}, Phys.\ Rev.\ D \textbf{23} (1981) 2499. \texttt{doi:10.1103/PhysRevD.23.2499}. Brookhaven. Not openly accessible; abstract read, full text [not retrieved].
+\bibitem{baker83} N. J. Baker et al., \emph{The exclusive neutral-current reaction $\nu_\mu n\to\nu_\mu p\pi^-$ in the BNL 7-ft deuterium bubble chamber}, Phys.\ Rev.\ D \textbf{28} (1983) 2900. \texttt{doi:10.1103/PhysRevD.28.2900}. Not openly accessible; abstract read, full text [not retrieved].
+\bibitem{vershinskii90} A. G. Vershinskii et al., \emph{Observation of the interaction of reactor antineutrinos with deuterons in neutral and charged current channels at the Rovno nuclear power station}, JETP Lett.\ \textbf{51} (1990) 94. \url{http://jetpletters.ru/ps/1136/article_17192.pdf}, INSPIRE record 304878. Rovno, first result.
+\bibitem{kozlov} Yu.\ V. Kozlov et al., \emph{Antineutrino-deuteron experiment at Krasnoyarsk}, Phys.\ Atom.\ Nucl.\ \textbf{63} (2000) 1016. \texttt{arXiv:hep-ex/9912047}.
+\bibitem{vershinskii91} A. G. Vershinskii et al., \emph{Measurement of the cross-sections for the interaction of fission antineutrinos with deuterons at the Rovno atomic power plant}, JETP Lett.\ \textbf{53} (1991) 513. \url{http://jetpletters.ru/ps/1167/article_17633.pdf}, INSPIRE record 324778. Rovno, final result.
+\bibitem{vidyakin89} G. S. Vidyakin et al., \emph{Observation of a weak charged current in the interaction of reactor antineutrinos with a deuteron}, JETP Lett.\ \textbf{49} (1989) 151. \url{http://jetpletters.ru/ps/1114/article_16855.pdf}, INSPIRE record 285794. Krasnoyarsk, charged current.
+\bibitem{vidyakin90} G. S. Vidyakin et al., \emph{Observation of weak neutral current in interaction of fission antineutrinos with deuterons}, JETP Lett.\ \textbf{51} (1990) 279. \url{http://jetpletters.ru/ps/1139/article_17240.pdf}, INSPIRE record 306221. Krasnoyarsk, neutral current.
+\bibitem{riley} S. P. Riley et al., \emph{Neutrino-induced deuteron disintegration experiment}, Phys.\ Rev.\ C \textbf{59} (1999) 1780. \texttt{arXiv:hep-ex/9904001}. Bugey. Erratum of 22 October 2001, unpublished, cited after \cite{bcv} [not retrieved].
+\bibitem{willis} S. E. Willis et al., Phys.\ Rev.\ Lett.\ \textbf{44} (1980) 522, \texttt{doi:10.1103/PhysRevLett.44.522}, read as author manuscript, \url{https://www.osti.gov/servlets/purl/1062096}. Los Alamos.
+\bibitem{pasierb} E. Pasierb et al., \emph{Detection of weak neutral current using fission $\bar\nu_e$ on deuterons}, Phys.\ Rev.\ Lett.\ \textbf{43} (1979) 96. \texttt{doi:10.1103/PhysRevLett.43.96}. Savannah River. Not openly accessible, not read [not retrieved]; revised in F. Reines, Nucl.\ Phys.\ A \textbf{396} (1983) 469c, also not read [not retrieved].
+\bibitem{kozlov02} Yu.\ V. Kozlov et al., \emph{Antineutrino-induced deuteron disintegration experiment at the Krasnoyarsk nuclear reactor}, first abstract: Phys.\ Atom.\ Nucl.\ \textbf{65} (2002) 1219, \texttt{doi:10.1134/1.1495020}; second abstract: Nucl.\ Phys.\ B (Proc.\ Suppl.) \textbf{110} (2002) 414, \texttt{doi:10.1016/S0920-5632(02)01526-8}. Both abstracts as given in INSPIRE record 592409, \url{https://inspirehep.net/literature/592409}; full texts not openly accessible, not read [not retrieved].
+\bibitem{huber} P. Huber, \emph{On the determination of antineutrino spectra from nuclear reactors}, Phys.\ Rev.\ C \textbf{84} (2011) 024617. \texttt{arXiv:1106.0687}.
+\bibitem{mueller} Th.\ A. Mueller et al., \emph{Improved predictions of reactor antineutrino spectra}, Phys.\ Rev.\ C \textbf{83} (2011) 054615. \texttt{arXiv:1101.2663}.
+\bibitem{fz} J. A. Formaggio, G. P. Zeller, \emph{From eV to EeV: neutrino cross sections across energy scales}, Rev.\ Mod.\ Phys.\ \textbf{84} (2012) 1307. \texttt{arXiv:1305.7513}.
+\bibitem{nsgk} S. Nakamura, T. Sato, V. Gudkov, K. Kubodera, \emph{Neutrino reactions on the deuteron}, Phys.\ Rev.\ C \textbf{63} (2001) 034617. \texttt{arXiv:nucl-th/0009012}, version 2.
+\bibitem{nsgkerr} Erratum to \cite{nsgk}, Phys.\ Rev.\ C \textbf{73} (2006) 049904. \texttt{doi:10.1103/PhysRevC.73.049904}. Not openly accessible, not read [not retrieved].
+\bibitem{bck} M. Butler, J.-W. Chen, X. Kong, \emph{Neutrino-deuteron scattering in effective field theory at next-to-next-to-leading order}, Phys.\ Rev.\ C \textbf{63} (2001) 035501. \texttt{arXiv:nucl-th/0008032}.
+\bibitem{shen} G. Shen et al., \emph{Inclusive neutrino scattering off the deuteron}. \texttt{arXiv:1205.4337}.
+\bibitem{ando} S.-I. Ando et al., \emph{Neutrino-deuteron reactions at solar neutrino energies in pionless effective field theory with dibaryon fields}. \texttt{arXiv:1911.11307}.
+\bibitem{kopeikin} V. Kopeikin, M. Skorokhvatov, O. Titov, \emph{Reevaluating reactor antineutrino spectra}, Phys.\ Rev.\ D \textbf{104} (2021) L071301. \texttt{arXiv:2103.01684}.
+\bibitem{pdg} Particle Data Group, \emph{Review of particle physics}, Phys.\ Rev.\ D \textbf{110} (2024) 030001, \texttt{doi:10.1103/PhysRevD.110.030001}; Z boson listing, p.\ 43. \url{https://pdg.lbl.gov/2024/listings/rpp2024-list-z-boson.pdf}. The coupling ratio is quoted there from P. Vilain et al.\ (1994), not read.
+\bibitem{karmen} M. Steidl, \emph{Analyse der schwachen neutralen Stromreaktion $^{12}$C($\nu_\mu,\nu_\mu'$)$^{12}$C$^*$($1^+1$; 15.1 MeV) im KARMEN Experiment}, diploma thesis, report FZKA 5782 (Karlsruhe 1996), ISSN 0947-8620. \url{https://publikationen.bibliothek.kit.edu/270039416}.
+\bibitem{sk24} K. Abe et al.\ (Super-Kamiokande), \emph{Solar neutrino measurements using the full data period of Super-Kamiokande-IV}, Phys.\ Rev.\ D \textbf{109} (2024) 092001. \texttt{arXiv:2312.12907}.
+\bibitem{heeger} K. M. Heeger, \emph{Model-independent measurement of the neutral-current interaction rate of solar $^8$B neutrinos with deuterium in the Sudbury Neutrino Observatory}, thesis (2002), INSPIRE record 610117. The server refused the download on 29 December 2026; not read [not retrieved]. No number rests on it.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,71 @@
+# paper key | regular expression in the text of the paper | what the number is
+sno2007d2o | 450188649 | SNO, first phase, number of triggers
+sno2002nc | 2928 | SNO 2002, selected events
+sno2002nc | 3\.41 | SNO 2002, phi_mutau
+sno2002nc | 5\.3 ?σ | SNO 2002, significance
+sno2002nc | 5\.5 ?σ | the same with Super-Kamiokande
+sno2002nc | 5\.05 | solar model BP2000
+sno2002nc | 6\.42 | SNO 2002, NC without spectrum constraint
+sno2005salt | 1\.0154 | radiative correction NC
+sno2005salt | 1\.0318 | radiative correction CC
+sno2005salt | 0\.358 | SNO 2005, CC/NC
+sno2011comb | 5\.25 | SNO 2011, total flux
+sno2011comb | 0\.317 | SNO 2011, survival probability
+sno2011comb | -0\.723 | SNO 2011, correlation
+sno2011comb | 5\.88 | solar model, high metals
+sno2011comb | 4\.85 | solar model, low metals
+sno2007d2o | 0\.1559 | electron scattering, ratio of the other types to electron neutrinos
+kozlov2000 | 3\.09 ± 0\.30 | Krasnoyarsk NC
+kozlov2000 | 1\.05 ± 0\.12 | Krasnoyarsk CC
+kozlov2000 | 3\.18 ± 0\.17 | Krasnoyarsk, theory NC
+kozlov2000 | 1\.07 ± 0\.07 | Krasnoyarsk, theory CC
+kozlov2000 | 6\.39 | Krasnoyarsk, proton reaction
+kozlov2000 | 3\.29 ± 0\.42 | Bugey NC per fission before the erratum
+riley1999 | 88\.1 | Bugey, NC rate per day
+riley1999 | 29\.4 | Bugey, CC rate per day
+riley1999 | 87\.2 | Bugey, expected NC rate
+riley1999 | 6\.08 | Bugey, NC per antineutrino
+bcv2002 | 3\.15 ?± ?0\.40 | Bugey NC after erratum
+bcv2002 | 0\.95 ?± ?0\.20 | Bugey CC after erratum
+bcv2002 | 3\.6 ?± ?5\.5 | L1,A from reactors
+giunti2022 | HM 6\.69 ± 0\.14 | proton reaction, U235, Huber-Mueller
+kopeikin2021 | 6\.27 ± 0\.13 | proton reaction, U235, Kopeikin
+chr2003 | inconsistent at 4\.3 | Chen et al., L1,A free
+chr2003 | 5\.1 ?σ \(SNO only\) or 5\.3 | Chen et al., L1,A from reactors
+chr2003 | 727 ± 190 | Chen et al., NC events
+sk2001 | 2\.32 | Super-Kamiokande 2001
+sk2024 | 2\.336 | Super-Kamiokande 2024
+sk2024 | 0\.0286 | Super-Kamiokande, day against night
+pdg2024z | 0\.50076 | coupling of all neutrinos to the Z
+pdg2024z | 0\.15 \. 1\.05 . 0\.18 | coupling ratio nu_e/nu_mu
+karmen1996thesis | 2[.,]75 | KARMEN, muon neutrinos on carbon-12
+willis1980 | 0?\.52 | Los Alamos CC
+willis1980 | 0?\.48 | Los Alamos, calculated value of its time
+mosconi2007 | 2\.3 ?% | spread between calculations, NC
+mosconi2007 | 3\.3 ?% | spread between calculations, CC
+nsa2002 | assign 0\.2% uncertainty | computed part of the error, energy dependence
+nsa2002 | dominated by the 0\.5% error | computed part of the error, tritium
+nsa2002 | 1% .{0,80}uncertain|uncertain.{0,80} 1% | error of the calculation, a judgment
+bck2001 | formal theoretical uncertainty of 3% | error of the effective theory
+acharya2020 | 4\.9 | L1,A, chiral theory
+savage2017 | 3\.9 | L1,A, lattice
+vershinskii1991 | IMAGE | Rovno 1991: 2.71 +/- 0.46 +/- 0.11, 1.17 +/- 0.14 +/- 0.07, p. 516
+vershinskii1990 | IMAGE | Rovno 1990: 3.2 +/- 0.9 +/- 0.3, p. 98
+vidyakin1990 | IMAGE | Krasnoyarsk 1990: 3.0 +/- 1.0, p. 280
+sno2007d2o | IMAGE | Table XXIV, systematic errors, p. 60
+shen2012 | 1\.104\(.42\) 1\.053\(.42\) 2\.680\(.42\) 1\.242\(.42\) | Shen et al. Table II, 10 MeV
+ando2020 | 10 +1\.102 +1\.048 +1\.242 +2\.705 | Ando et al. Table I, 10 MeV (columns NC nu, NC anti, CC anti, CC nu)
+coherent2026 | currently collecting | COHERENT heavy water, data taking, no cross-section
+chr2003 | no reliance at all on the theoretical calculations of short-distance physics | quotation in the introduction
+riley1999 | mean efficiency of 0\.41 ?± ?0\.01 for a neutron source at the center | Bugey, efficiency at the centre
+riley1999 | 0\.29 ?± ?0\.01 as the mean efficiency | Bugey, mean efficiency
+riley1999 | efficiency for two neutrons is the square of the single-neutron efficiency | Bugey, treatment of pairs
+bck2001 | NNNLO contribution will be less than 3% | what the 3% of the effective theory means
+chr2003 | RN C = \(727 ± 190\) | Chen et al. eq. 25, count chosen for the main analysis
+sno2002nc | 6\.42.{0,40}1\.57 \(stat\.\).{0,10}0\.58 \(syst\.\) | SNO 2002, NC without spectrum constraint, both errors
+vershinskii1990 | IMAGE | Rovno 1990: efficiency for two neutrons 0.236, no amplitude selection, p. 97
+kozlov2000 | 0\.619 \(registration the second neutron\) | Krasnoyarsk, separate efficiency for the second neutron
+sno2007d2o | remaining 90% blind | SNO, blind part of the data after June 2000
+riley1999 | Corrected 1-neutron rate 94\.66 ?± ?1\.24 | Bugey, 37.7 is the difference of rates corrected for the software efficiency
+kozlov2000 | \(41\.6 ± 0\.4\) ?% | Krasnoyarsk, efficiency for both neutrons, simulation
+formaggio2012 | primarily using deuterium-filled bub+le | review, muon neutrinos on deuterium at higher energies

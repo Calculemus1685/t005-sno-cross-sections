@@ -1,0 +1,151 @@
+{
+ "SNO": {
+  "flux_unit": "1e6 per cm2 s",
+  "two_fluxes": {
+   "phi_e": 1.7574293983748972,
+   "phi_mutau": 3.4198985490963616,
+   "prediction_CC_NC_ES": [
+    1.7574293983748972,
+    5.177327947471259,
+    2.29059158217902
+   ]
+  },
+  "only_electron_calculated_rates": {
+   "phi_e": 2.1277479343716723,
+   "chi2": 29.117561493249763
+  },
+  "only_electron_measured_rates": {
+   "phi_e": 2.602264642860487,
+   "k_NC": 1.0407674132448987,
+   "k_CC": 0.7832685338452845,
+   "prediction_CC_NC_ES": [
+    2.0382720114907564,
+    2.708352240928569,
+    2.602264642860487
+   ],
+   "chi2": 20.563811108991544
+  }
+ },
+ "variations_drawn": {
+  "main result": [
+   4.534409744415208,
+   3.212731570473285
+  ],
+  "reactor flux error doubled to 10%": [
+   4.524599244694681,
+   3.0892354209564132
+  ],
+  "energy step error doubled to 6%": [
+   4.391403186116854,
+   3.1456548026361166
+  ],
+  "both doubled": [
+   4.388276692085622,
+   3.029228467008722
+  ],
+  "SNO systematics independent": [
+   4.744297633603421,
+   3.312051671798253
+  ],
+  "SNO systematics fully correlated": [
+   5.2823808137036945,
+   3.6162080252303888
+  ],
+  "deviation grows with energy as in the theory": [
+   4.504986016406208,
+   3.10717777792708
+  ],
+  "other reactor spectrum": [
+   4.522879547259761,
+   3.0493215696368865
+  ],
+  "rates printed by Bugey": [
+   4.573090662037632,
+   3.0849638146778235
+  ],
+  "centred on the calculated rates": [
+   4.448785471453966,
+   3.3257722929075126
+  ],
+  "Savannah River included": [
+   4.638990089200679,
+   null
+  ],
+  "Krasnoyarsk 2002, first abstract": [
+   4.503786050898635,
+   null
+  ],
+  "Krasnoyarsk 2002, second abstract": [
+   4.729614030973259,
+   null
+  ],
+  "SNO systematics opposite in NC and CC": [
+   4.365646626188967,
+   3.064428185041798
+  ],
+  "SNO systematics as a share of the true rate": [
+   5.098353209951707,
+   3.358202208698495
+  ],
+  "NC and CC errors of a reactor: correlation $-0.99$": [
+   4.3709991124816145,
+   3.2048576462372043
+  ],
+  "NC and CC errors of a reactor: correlation $+0.99$": [
+   5.072110460005586,
+   4.333962619741842
+  ],
+  "three reactor experiments fully correlated": [
+   4.07272388681398,
+   null
+  ],
+  "without Rovno": [
+   4.125808145492621,
+   null
+  ],
+  "without Krasnoyarsk": [
+   4.221646850453368,
+   null
+  ],
+  "without Bugey": [
+   4.497388976449198,
+   null
+  ],
+  "printed Bugey rates and other spectrum": [
+   null,
+   2.9109372227876222
+  ],
+  "measured energy drift, common to both reactions": [
+   4.587937984311084,
+   2.9251030409774903
+  ],
+  "measured energy drift, independent": [
+   3.7927877063278785,
+   2.7708945277371106
+  ],
+  "Bugey neutron pairs: detection probability 0 or 0.41": [
+   3.6275566245104454,
+   2.505336181561745
+  ],
+  "Bugey neutron pairs: spread as at Rovno": [
+   3.260506905745677,
+   2.1828216865193233
+  ],
+  "four unfavourable choices at once": [
+   2.990109515396353,
+   null
+  ],
+  "the same with the measured energy drift": [
+   2.63555557509726,
+   null
+  ],
+  "without Bugey, the other three choices": [
+   4.198847368748138,
+   null
+  ],
+  "the same with the measured drift": [
+   3.6944403961855943,
+   null
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+group,variation,k_NC,k_NC_error,k_CC,k_CC_error,Z_2002,Z_2005,Z_2011,note
+reference,b1,0.933,0.085,0.954,0.095,4.534,,6.592,
+reference,b2,1.015,0.142,0.902,0.197,3.213,,2.622,
+reference,b3,0.933,0.085,0.93,0.323,3.961,,2.021,
+added errors,"b1, flux 10% instead of 5%",0.933,0.118,0.954,0.126,4.525,,5.762,
+added errors,"b1, extrapolation 6% instead of 3%",0.933,0.098,0.954,0.107,4.391,,5.855,
+added errors,"b1, both doubled",0.933,0.127,0.954,0.135,4.388,,5.249,
+added errors,"b1, both zero",0.933,0.066,0.954,0.077,4.596,,7.32,
+added errors,"b2, flux 10% instead of 5%",1.015,0.167,0.902,0.212,3.089,,2.563,
+added errors,"b2, extrapolation 6% instead of 3%",1.015,0.151,0.902,0.203,3.146,,2.563,
+added errors,"b2, both doubled",1.015,0.175,0.902,0.217,3.029,,2.508,
+added errors,"b2, both zero",1.015,0.129,0.902,0.19,3.294,,2.664,
+correlations,"b1, SNO systematics independent between reactions",0.933,0.085,0.954,0.095,4.744,,,
+correlations,"b2, SNO systematics independent between reactions",1.015,0.142,0.902,0.197,3.312,,,
+correlations,"b3, SNO systematics independent between reactions",0.933,0.085,0.93,0.323,4.108,,,
+correlations,"a, SNO systematics independent between reactions",1.0,0.013,1.0,0.018,5.446,,,
+correlations,"b1, SNO systematics fully correlated",0.933,0.085,0.954,0.095,5.282,,,
+correlations,"b2, SNO systematics fully correlated",1.015,0.142,0.902,0.197,3.616,,,
+correlations,"b3, SNO systematics fully correlated",0.933,0.085,0.93,0.323,4.567,,,
+correlations,"a, SNO systematics fully correlated",1.0,0.013,1.0,0.018,6.049,,,
+correlations,"b1, SNO systematics: NC opposite to CC and scattering",0.933,0.085,0.954,0.095,4.366,,,
+correlations,"b2, SNO systematics: NC opposite to CC and scattering",1.015,0.142,0.902,0.197,3.064,,,
+correlations,"b3, SNO systematics: NC opposite to CC and scattering",0.933,0.085,0.93,0.323,3.753,,,
+correlations,"a, SNO systematics: NC opposite to CC and scattering",1.0,0.013,1.0,0.018,5.38,,,
+correlations,"b1, SNO systematics: NC and scattering opposite to CC",0.933,0.085,0.954,0.095,4.609,,,
+correlations,"b2, SNO systematics: NC and scattering opposite to CC",1.015,0.142,0.902,0.197,3.613,,,
+correlations,"b3, SNO systematics: NC and scattering opposite to CC",0.933,0.085,0.93,0.323,4.463,,,
+correlations,"a, SNO systematics: NC and scattering opposite to CC",1.0,0.013,1.0,0.018,4.772,,,
+correlations,"b1, SNO statistical correlations ignored",0.933,0.085,0.954,0.095,4.667,,,
+correlations,"b2, SNO statistical correlations ignored",1.015,0.142,0.902,0.197,3.269,,,
+correlations,"b3, SNO statistical correlations ignored",0.933,0.085,0.93,0.323,4.044,,,
+correlations,"a, SNO statistical correlations ignored",1.0,0.013,1.0,0.018,5.589,,,
+correlations,"b1, NC and CC errors of one reactor: -0.99",0.933,0.085,0.954,0.095,4.371,,6.056,
+correlations,"b1, NC and CC errors of one reactor: +0.99",0.933,0.085,0.954,0.095,5.072,,9.126,
+correlations,"b1, flux error independent for NC and CC",0.933,0.085,0.954,0.095,4.403,,6.157,
+correlations,"b1, extrapolation error common to NC and CC",0.933,0.085,0.954,0.095,4.586,,6.774,
+correlations,"b2, NC and CC errors of one reactor: -0.99",1.015,0.142,0.902,0.197,3.205,,2.52,
+correlations,"b2, NC and CC errors of one reactor: +0.99",1.015,0.142,0.902,0.197,4.334,,3.771,
+correlations,"b2, flux error independent for NC and CC",1.015,0.142,0.902,0.197,3.204,,2.587,
+correlations,"b2, extrapolation error common to NC and CC",1.015,0.142,0.902,0.197,3.217,,2.635,
+correlations,"b1, errors of the three reactor experiments fully correlated",0.933,0.124,0.954,0.141,4.073,,4.507,no gain from averaging
+correlations,"b1, SNO systematics as a share of the true rate",0.933,0.085,0.954,0.095,5.098,,,
+correlations,"b2, SNO systematics as a share of the true rate",1.015,0.142,0.902,0.197,3.358,,,
+correlations,"b3, SNO systematics as a share of the true rate",0.933,0.085,0.93,0.323,4.362,,,
+correlations,"a, SNO systematics as a share of the true rate",1.0,0.013,1.0,0.018,6.353,,,
+energy,"b1, extrapolation error from the measured drift of CC, common to both reactions",0.933,0.16,0.954,0.14,4.588,,5.829,after the fact; the drift is transferred from the charged to the neutral reaction
+energy,"b1, extrapolation error from the measured drift of CC, independent",0.933,0.16,0.954,0.14,3.793,,4.419,after the fact; the drift is transferred from the charged to the neutral reaction
+energy,"b2, extrapolation error from the measured drift of CC, common to both reactions",1.015,0.205,0.902,0.22,2.925,,2.576,after the fact; the drift is transferred from the charged to the neutral reaction
+energy,"b2, extrapolation error from the measured drift of CC, independent",1.015,0.205,0.902,0.22,2.771,,2.377,after the fact; the drift is transferred from the charged to the neutral reaction
+energy,"b1, deviation from theory grows as L1,A demands",0.927,0.093,0.953,0.097,4.505,,6.458,
+energy,"b1, the same, SNO's threshold for CC (Chen et al.)",0.927,0.093,0.961,0.081,4.665,,7.575,
+energy,"b2, deviation from theory grows as L1,A demands",1.017,0.155,0.901,0.2,3.107,,2.546,
+energy,"b2, the same, SNO's threshold for CC (Chen et al.)",1.017,0.155,0.916,0.168,3.144,,3.004,
+energy,"reactors through L1,A, one constant",0.932,0.071,0.938,0.067,5.069,,12.679,theory enters the ratio NC/CC
+choice of experiments,without Rovno,0.948,0.092,0.897,0.104,4.126,,5.314,
+choice of experiments,without Krasnoyarsk,0.955,0.113,1.03,0.131,4.222,,5.085,
+choice of experiments,without Bugey,0.904,0.093,0.964,0.114,4.497,,5.723,
+choice of experiments,Rovno alone,0.871,0.16,1.107,0.162,4.256,,4.761,
+choice of experiments,Krasnoyarsk alone,0.915,0.104,0.896,0.115,4.084,,4.863,
+choice of experiments,"b1, Bugey neutron pairs, detection probability 0 or 0.41",1.016,0.121,0.872,0.13,3.628,,4.084,"assumed spread of the detection probability; after the fact (D11, D30)"
+choice of experiments,"b2, Bugey neutron pairs, detection probability 0 or 0.41",1.213,0.124,0.638,0.139,2.505,,1.688,"assumed spread of the detection probability; after the fact (D11, D30)"
+all at once,"b1 with four unfavourable choices, pairs: detection probability 0 or 0.41",1.016,0.159,0.872,0.157,3.355,,,"Bugey pairs, both added errors doubled, SNO systematics opposite in NC and CC; after the fact"
+all at once,"b1 with four unfavourable choices, pairs: detection probability 0 or 0.41, extrapolation error from the measured drift",1.016,0.21,0.872,0.177,2.932,,,"as before, but 15% (NC) and 11% (CC), independent, instead of 6%; after the fact"
+choice of experiments,"b1, Bugey neutron pairs, spread as at Rovno",1.046,0.139,0.832,0.152,3.261,,3.197,"assumed spread of the detection probability; after the fact (D11, D30)"
+choice of experiments,"b2, Bugey neutron pairs, spread as at Rovno",1.266,0.121,0.567,0.124,2.183,,1.289,"assumed spread of the detection probability; after the fact (D11, D30)"
+all at once,"b1 with four unfavourable choices, pairs: spread as at Rovno",1.046,0.175,0.832,0.174,2.99,,,"Bugey pairs, both added errors doubled, SNO systematics opposite in NC and CC; after the fact"
+all at once,"b1 with four unfavourable choices, pairs: spread as at Rovno, extrapolation error from the measured drift",1.046,0.225,0.832,0.191,2.636,,,"as before, but 15% (NC) and 11% (CC), independent, instead of 6%; after the fact"
+all at once,"without Bugey, three unfavourable choices",0.904,0.13,0.964,0.15,4.199,,,"both added errors doubled, SNO systematics opposite in NC and CC; after the fact"
+all at once,"without Bugey, three unfavourable choices, extrapolation error from the measured drift",0.904,0.179,0.964,0.175,3.694,,,"15% (NC) and 11% (CC), independent, instead of 6%; after the fact"
+choice of experiments,"b2, printed Bugey rates and Kopeikin spectrum",1.112,0.156,1.099,0.238,2.911,,2.789,
+choice of experiments,"Krasnoyarsk alone, divided by its proton rate, Huber-Mueller spectrum",0.958,0.102,0.938,0.114,4.049,,4.952,reactor flux cancels; 3% error of the proton rate instead of 5%
+choice of experiments,"Krasnoyarsk alone, divided by its proton rate, Kopeikin spectrum",0.946,0.1,0.921,0.112,4.052,,4.938,reactor flux cancels; 3% error of the proton rate instead of 5%
+SNO 2005,"2005 a, with spectrum assumption",1.0,0.011,1.0,0.012,,10.263,,after the fact
+SNO 2005,"2005 a, with spectrum assumption, NC and CC only",1.0,0.011,1.0,0.012,,10.117,,after the fact
+SNO 2005,"2005 b1, with spectrum assumption",0.933,0.085,0.954,0.095,,6.919,,after the fact
+SNO 2005,"2005 b1, with spectrum assumption, NC and CC only",0.933,0.085,0.954,0.095,,5.91,,after the fact
+SNO 2005,"2005 b2, with spectrum assumption",1.015,0.142,0.902,0.197,,3.847,,after the fact
+SNO 2005,"2005 b2, with spectrum assumption, NC and CC only",1.015,0.142,0.902,0.197,,2.332,,after the fact
+SNO 2005,"2005 b3, with spectrum assumption",0.933,0.085,0.93,0.323,,5.536,,after the fact
+SNO 2005,"2005 b3, with spectrum assumption, NC and CC only",0.933,0.085,0.93,0.323,,1.831,,after the fact
+SNO 2005,"2005 b2, extrapolation error from the measured drift of CC, common to both reactions, with spectrum assumption",1.015,0.205,0.902,0.22,,3.262,,after the fact
+SNO 2005,"2005 b2, extrapolation error from the measured drift of CC, independent, with spectrum assumption",1.015,0.205,0.902,0.22,,3.035,,after the fact
+SNO 2005,"2005 b2, deviation from theory grows as L1,A demands, with spectrum assumption",1.017,0.155,0.901,0.2,,3.633,,after the fact
+SNO 2005,"2005 b2, the same, SNO's threshold for CC (Chen et al.), with spectrum assumption",1.017,0.155,0.916,0.168,,3.673,,after the fact
+SNO 2005,"2005 b2, Bugey neutron pairs, detection probability 0 or 0.41, with spectrum assumption",1.213,0.124,0.638,0.139,,3.209,,after the fact
+SNO 2005,"2005 b2, Bugey neutron pairs, spread as at Rovno, with spectrum assumption",1.266,0.121,0.567,0.124,,2.891,,after the fact
+SNO 2005,"2005 b2, printed Bugey rates and Kopeikin spectrum, with spectrum assumption",1.112,0.156,1.099,0.238,,3.37,,after the fact
+SNO 2005,"2005 b1, with spectrum assumption, systematics independent",0.933,0.085,0.954,0.095,,6.44,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, with spectrum assumption, systematics independent",1.015,0.142,0.902,0.197,,3.746,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b3, with spectrum assumption, systematics independent",0.933,0.085,0.93,0.323,,5.3,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, extrapolation error from the measured drift of CC, common to both reactions, with spectrum assumption, systematics independent",1.015,0.205,0.902,0.22,,3.209,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, extrapolation error from the measured drift of CC, independent, with spectrum assumption, systematics independent",1.015,0.205,0.902,0.22,,2.989,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, deviation from theory grows as L1,A demands, with spectrum assumption, systematics independent",1.017,0.155,0.901,0.2,,3.547,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, the same, SNO's threshold for CC (Chen et al.), with spectrum assumption, systematics independent",1.017,0.155,0.916,0.168,,3.591,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, Bugey neutron pairs, detection probability 0 or 0.41, with spectrum assumption, systematics independent",1.213,0.124,0.638,0.139,,3.085,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, Bugey neutron pairs, spread as at Rovno, with spectrum assumption, systematics independent",1.266,0.121,0.567,0.124,,2.772,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, printed Bugey rates and Kopeikin spectrum, with spectrum assumption, systematics independent",1.112,0.156,1.099,0.238,,3.304,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 a, with spectrum assumption, systematics independent",1.0,0.011,1.0,0.012,,8.752,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 a, without spectrum assumption",1.0,0.011,1.0,0.012,,8.899,,after the fact
+SNO 2005,"2005 a, without spectrum assumption, NC and CC only",1.0,0.011,1.0,0.012,,8.791,,after the fact
+SNO 2005,"2005 b1, without spectrum assumption",0.933,0.085,0.954,0.095,,6.916,,after the fact
+SNO 2005,"2005 b1, without spectrum assumption, NC and CC only",0.933,0.085,0.954,0.095,,6.084,,after the fact
+SNO 2005,"2005 b2, without spectrum assumption",1.015,0.142,0.902,0.197,,3.964,,after the fact
+SNO 2005,"2005 b2, without spectrum assumption, NC and CC only",1.015,0.142,0.902,0.197,,2.428,,after the fact
+SNO 2005,"2005 b3, without spectrum assumption",0.933,0.085,0.93,0.323,,5.587,,after the fact
+SNO 2005,"2005 b3, without spectrum assumption, NC and CC only",0.933,0.085,0.93,0.323,,1.883,,after the fact
+SNO 2005,"2005 b2, extrapolation error from the measured drift of CC, common to both reactions, without spectrum assumption",1.015,0.205,0.902,0.22,,3.395,,after the fact
+SNO 2005,"2005 b2, extrapolation error from the measured drift of CC, independent, without spectrum assumption",1.015,0.205,0.902,0.22,,3.146,,after the fact
+SNO 2005,"2005 b2, deviation from theory grows as L1,A demands, without spectrum assumption",1.017,0.155,0.901,0.2,,3.748,,after the fact
+SNO 2005,"2005 b2, the same, SNO's threshold for CC (Chen et al.), without spectrum assumption",1.017,0.155,0.916,0.168,,3.797,,after the fact
+SNO 2005,"2005 b2, Bugey neutron pairs, detection probability 0 or 0.41, without spectrum assumption",1.213,0.124,0.638,0.139,,3.355,,after the fact
+SNO 2005,"2005 b2, Bugey neutron pairs, spread as at Rovno, without spectrum assumption",1.266,0.121,0.567,0.124,,3.048,,after the fact
+SNO 2005,"2005 b2, printed Bugey rates and Kopeikin spectrum, without spectrum assumption",1.112,0.156,1.099,0.238,,3.492,,after the fact
+SNO 2005,"2005 b1, without spectrum assumption, systematics independent",0.933,0.085,0.954,0.095,,6.163,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, without spectrum assumption, systematics independent",1.015,0.142,0.902,0.197,,3.746,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b3, without spectrum assumption, systematics independent",0.933,0.085,0.93,0.323,,5.112,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, extrapolation error from the measured drift of CC, common to both reactions, without spectrum assumption, systematics independent",1.015,0.205,0.902,0.22,,3.275,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, extrapolation error from the measured drift of CC, independent, without spectrum assumption, systematics independent",1.015,0.205,0.902,0.22,,3.042,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, deviation from theory grows as L1,A demands, without spectrum assumption, systematics independent",1.017,0.155,0.901,0.2,,3.561,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, the same, SNO's threshold for CC (Chen et al.), without spectrum assumption, systematics independent",1.017,0.155,0.916,0.168,,3.617,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, Bugey neutron pairs, detection probability 0 or 0.41, without spectrum assumption, systematics independent",1.213,0.124,0.638,0.139,,3.088,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, Bugey neutron pairs, spread as at Rovno, without spectrum assumption, systematics independent",1.266,0.121,0.567,0.124,,2.788,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 b2, printed Bugey rates and Kopeikin spectrum, without spectrum assumption, systematics independent",1.112,0.156,1.099,0.238,,3.334,,after the fact; reproduces the printed error of the difference
+SNO 2005,"2005 a, without spectrum assumption, systematics independent",1.0,0.011,1.0,0.012,,7.688,,after the fact; reproduces the printed error of the difference

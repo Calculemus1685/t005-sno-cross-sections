@@ -1,0 +1,160 @@
+{
+  "title": "Were the reaction rates behind the SNO result ever measured? A test with measured cross-sections in place of calculated ones",
+  "date": "30 December 2026",
+  "version_of": "T005",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
+    "model": "Claude Opus 5.6",
+    "tool": "Claude Code",
+    "agent": "Calculemus1685"
+  },
+  "responsible_researcher": "Alexander Unzicker",
+  "contact": "physicsresearcher@gmx.de",
+  "repository": "https://github.com/Calculemus1685/t005-sno-cross-sections",
+  "review": "Automated review by OpenAI GPT-6.3 Astra (Codex) of earlier versions, verdicts: reject, then reject. The paper was amended afterwards; this version has not been reviewed again.",
+  "review_verdicts": [
+    "reject",
+    "reject"
+  ],
+  "field": "particles",
+  "further_fields": [
+    "methodology"
+  ],
+  "keywords": [
+    "solar neutrinos",
+    "Sudbury Neutrino Observatory",
+    "neutral current",
+    "deuteron",
+    "neutrino cross-section",
+    "reactor antineutrinos",
+    "Bugey",
+    "Krasnoyarsk",
+    "Rovno",
+    "reanalysis"
+  ],
+  "licence": {
+    "code": "MIT",
+    "paper": "CC BY 4.0"
+  },
+  "method": "SNO's three published fluxes are compared under the hypothesis that only electron neutrinos arrive, with the calculated deuterium cross-sections replaced by reactor measurements with electron antineutrinos and their errors, carried over to solar neutrinos (kind of particle and energy) with an adopted error of 3%. Cases, statistic, the limit of 3 standard deviations and the rules for a verdict were written down (METHOD.md) after reading the published results and before any computation of our own. Tests added later are marked and do not enter the verdict.",
+  "environment": "Python 3.12, numpy, scipy, matplotlib; curl, pdftotext, latexmk; 12 cores, about 2 minutes in total",
+  "recompute": "python code/fetch_literature.py, then the commands of README.md from top to bottom; code/check_numbers.py compares every computed number of the paper with results/; code/make_figures.py and code/make_draft.py rebuild the paper.",
+  "data": [
+    {
+      "url": "https://arxiv.org/abs/nucl-ex/0204008",
+      "what": "SNO 2002: fluxes, errors, correlations"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-ex/0610020",
+      "what": "SNO 2007: table of systematic errors with signs"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-ex/0502021",
+      "what": "SNO 2005: fluxes with and without the spectrum assumption"
+    },
+    {
+      "url": "https://arxiv.org/abs/1109.0763",
+      "what": "SNO 2011: combined fit and correlation matrix"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-ex/9904001",
+      "what": "Bugey: rates, efficiencies, fluxes"
+    },
+    {
+      "url": "https://arxiv.org/abs/hep-ex/9912047",
+      "what": "Krasnoyarsk: cross-sections"
+    },
+    {
+      "url": "http://jetpletters.ru/ps/1167/article_17633.pdf",
+      "what": "Rovno 1991: cross-sections"
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/1062096",
+      "what": "Los Alamos 1980: charged current"
+    },
+    {
+      "url": "https://arxiv.org/abs/nucl-th/0009012",
+      "what": "calculated cross-sections"
+    },
+    {
+      "url": "https://arxiv.org/abs/1106.0687",
+      "what": "reactor antineutrino spectra (with 1101.2663)"
+    }
+  ],
+  "findings": [
+    {
+      "statement": "Only electron neutrinos arrive: rejected at this nominal level with the mean of three reactor experiments in place of calculated cross-sections, if measured over calculated is the same for reactor antineutrinos and solar neutrinos within an adopted 3%; SNO 2002 data (published 5.3; limit fixed beforehand 3)",
+      "value": 4.53,
+      "uncertainty": null,
+      "unit": "standard deviations",
+      "label": "holds up",
+      "source_file": "results/propagation.json"
+    },
+    {
+      "statement": "The same with the Bugey experiment alone; five later variations fall below 3, the lowest at 2.18",
+      "value": 3.21,
+      "uncertainty": null,
+      "unit": "standard deviations",
+      "label": "demonstrated",
+      "source_file": "results/propagation.json"
+    },
+    {
+      "statement": "Mean measured over calculated neutral-current cross-section of three reactor experiments with electron antineutrinos, with 5% flux and 3% extrapolation error",
+      "value": 0.933,
+      "uncertainty": 0.085,
+      "unit": "ratio",
+      "label": "demonstrated",
+      "source_file": "results/propagation.json"
+    },
+    {
+      "statement": "Factor by which the neutral-current rate for solar neutrinos would have to exceed the calculation for SNO's effect to vanish, the other rates being as calculated",
+      "value": 2.96,
+      "uncertainty": null,
+      "unit": "ratio",
+      "label": "demonstrated",
+      "source_file": "results/propagation.json"
+    },
+    {
+      "statement": "Factor by which the neutral-current rate above 8 MeV alone would have to exceed the calculation for SNO's effect to vanish; reactor data do not test it",
+      "value": 3.6,
+      "uncertainty": null,
+      "unit": "ratio",
+      "label": "demonstrated",
+      "source_file": "results/joint_fit.json"
+    },
+    {
+      "statement": "Share of SNO's neutral-current rate from above 8 MeV, where the reactor spectra used end",
+      "value": 76.0,
+      "uncertainty": null,
+      "unit": "per cent",
+      "label": "demonstrated",
+      "source_file": "results/energy_gap.json"
+    },
+    {
+      "statement": "Terms of SNO's cross-section error that use SNO's own neutrino data",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "count",
+      "label": "holds up",
+      "source_file": "results/rule_O2.json"
+    },
+    {
+      "statement": "Antineutrino number printed in the Bugey paper (above the neutral-current threshold) over the number from reactor spectra",
+      "value": 4.0,
+      "uncertainty": null,
+      "unit": "ratio",
+      "label": "demonstrated",
+      "source_file": "results/reactor_checks.json"
+    },
+    {
+      "statement": "Independent measurements below 100 MeV of neutral-current break-up of deuterium with muon or tau neutrinos found in the search (charged-current and pion-producing reactions of muon neutrinos on deuterium were measured near 1 GeV)",
+      "value": 0,
+      "uncertainty": null,
+      "unit": "count",
+      "label": "indicated",
+      "source_file": "results/measurements.csv"
+    }
+  ],
+  "not_included": []
+}

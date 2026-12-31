@@ -1,0 +1,582 @@
+{
+ ".github/README.md": {
+  "bytes": 2972,
+  "sha256": "59d5fe350e795c75199c53036e1c29aed5047591407b85ca0d514b1c09c131f6"
+ },
+ ".gitignore": {
+  "bytes": 162,
+  "sha256": "6321b41b08202fe33cc9b347c34895d9cfdbad3d397ab46238523b448bd304d1"
+ },
+ "ASSUMPTIONS.md": {
+  "bytes": 8329,
+  "sha256": "7838c34131bbff8e2ca4e763ec4ddbb9c2c7a140ffb473dbd93596ea82ac1acb"
+ },
+ "DISCREPANCIES.md": {
+  "bytes": 17010,
+  "sha256": "89e8ca92ec96d300ed80846f37f5fc00513738880dc9abec8bee4d2765f6662f"
+ },
+ "LICENSE": {
+  "bytes": 1103,
+  "sha256": "e80b312f2bdbee8e00ee575d992c12ad9f6d2085cad7021157d9f57ab47088db"
+ },
+ "METHOD.md": {
+  "bytes": 7341,
+  "sha256": "33b74379e31c5bde5f5a84cde5a59b6ac9041139ee45c1be8af73cceb7e46b21"
+ },
+ "OBJECTIONS.md": {
+  "bytes": 7919,
+  "sha256": "4ad179567eae98c5c1f25bb80c1f97cc3c59bf916a2fe4f84bbc46fbbd6e9a72"
+ },
+ "README.md": {
+  "bytes": 3307,
+  "sha256": "d134c0e4e54c5ee9a83ab611a1a4b87b3a54033450152b5e9634789a2738e8ef"
+ },
+ "code/build_tables.py": {
+  "bytes": 2367,
+  "sha256": "fb71af355d487e4a3a8e2902fb9ed2975e0c3821b38ebe22f5fc41da08c98d65"
+ },
+ "code/check_calculation.py": {
+  "bytes": 1699,
+  "sha256": "55effee21335cccfa7754c407108fd16feefbf16043c121d782217731d088996"
+ },
+ "code/check_numbers.py": {
+  "bytes": 2214,
+  "sha256": "d7d5041d3f4c6a10f5946ee97e5de351ba3cbe1797ec567c62242fa2d73f17ff"
+ },
+ "code/check_propagation.py": {
+  "bytes": 2442,
+  "sha256": "25654914b09b76b2563cf29c2918629a812cbd42f2cc5ed3357f89df48a3e348"
+ },
+ "code/check_reactor_papers.py": {
+  "bytes": 7469,
+  "sha256": "40cc5382037c4481be2fbe40b918a5b1f40f2f11c9118f7e01c004cca03a03b2"
+ },
+ "code/check_sources.py": {
+  "bytes": 1747,
+  "sha256": "a791c452ad757936d4350d3ceec213952f207f4b5a38dd2eaa1d6245827341b3"
+ },
+ "code/coverage.py": {
+  "bytes": 6352,
+  "sha256": "3558e76c7361ff3e496c9d722a862ec8df011cc94476986ed172e9dc9750e091"
+ },
+ "code/draft_template.tex": {
+  "bytes": 61386,
+  "sha256": "4688cd98c3b1958560cdccbb10fad6d040a8836fb4e1df81a50368427d9ca3a1"
+ },
+ "code/energy_gap.py": {
+  "bytes": 3843,
+  "sha256": "635045ed2d9c209b785490642ca558d352b98f770acccf940b0cbe611c88058a"
+ },
+ "code/fetch_literature.py": {
+  "bytes": 2001,
+  "sha256": "732fae777ae9744005dcd522a60c7cc21db8f44118ea17d53b376a3d1cb1157e"
+ },
+ "code/joint_fit.py": {
+  "bytes": 4508,
+  "sha256": "1cddb96cfb441ebbe08a67e4a9960b6cb76a5dc9f3de4e058753610694622934"
+ },
+ "code/make_draft.py": {
+  "bytes": 12805,
+  "sha256": "2e86affb809ecf6c89aa77d5e56eedf471756815f0600142df4edc18291da73a"
+ },
+ "code/make_figures.py": {
+  "bytes": 12533,
+  "sha256": "e73c68ea72634dc7b9636db758bb04fb88f213eb617f11109a956d8c6db971f1"
+ },
+ "code/pairs.py": {
+  "bytes": 1658,
+  "sha256": "8ab981e8197b43718145254b9471b155253aa1e28783f299636196f15a0f76a6"
+ },
+ "code/paper_claims.txt": {
+  "bytes": 17498,
+  "sha256": "0ce6a4aca9568a4e00c2d495edee68f001bbd12e3ef472939a1b69b63311c0a3"
+ },
+ "code/propagate.py": {
+  "bytes": 22124,
+  "sha256": "6371aff9d8d95593b19eeb91e628e38800e23caebfcde6cc2366b6612d1d0e92"
+ },
+ "code/source_quotes.txt": {
+  "bytes": 4719,
+  "sha256": "4752e3128a416634c8140f9d57c3c82080ffb6653a968c0517d86531a960e02c"
+ },
+ "code/sources.csv": {
+  "bytes": 8324,
+  "sha256": "344b0d4d6dc34829918f9888bc219af54f85fbb5485735a39952016ec6d85f8e",
+  "columns": [
+   "key",
+   "url",
+   "file",
+   "what"
+  ],
+  "rows": 61
+ },
+ "code/vary.py": {
+  "bytes": 19586,
+  "sha256": "e2b18db50575d49b74890fd0d9852231d6532155d88817cbb30bbddfd6df2d25"
+ },
+ "data/analysis_chain.json": {
+  "bytes": 3229,
+  "sha256": "7647706b4aff328a2c89aaa44b8bbe19f0729539a2ea65c2599d05bfbaa681b6",
+  "entries": 10
+ },
+ "data/cross_section_inputs.json": {
+  "bytes": 4846,
+  "sha256": "3258b8fcb8cde19674b2c1f5fada215477a74ee72b3616eb152588d88311120f",
+  "keys": [
+   "note",
+   "printed_total",
+   "inputs",
+   "other_inputs_of_the_calculation",
+   "values_of_L1A"
+  ]
+ },
+ "data/deuterium_above_100_MeV.json": {
+  "bytes": 1157,
+  "sha256": "b521085a19b0efa72f353585d0ab4cb191ec5f1c4b0300bf3437a7d3d05894a1",
+  "keys": [
+   "note",
+   "experiments"
+  ]
+ },
+ "data/direct_measurements.json": {
+  "bytes": 8158,
+  "sha256": "bcda9d616e3cc466bd939f73c0de4312967258b739146a28bd38c6ce11a0fed6",
+  "keys": [
+   "note",
+   "measurements"
+  ]
+ },
+ "data/download_log.json": {
+  "bytes": 21884,
+  "sha256": "e93250533d506dce2e66326a638bd0a716e2c6ad61c6c7a362aa54a93bcc9148",
+  "keys": [
+   "sno2001cc",
+   "sno2002nc",
+   "sno2002dn",
+   "sno2003salt",
+   "sno2005salt",
+   "sno2007d2o",
+   "sno2008ncd",
+   "sno2010leta",
+   "sno2011comb",
+   "riley1999",
+   "nsgk2001",
+   "nsa2002",
+   "bck2001",
+   "bcv2002",
+   "chr2003",
+   "ando2003",
+   "mosconi2007",
+   "acharya2020",
+   "shen2012",
+   "kurylov2002",
+   "savage2017",
+   "winter2006",
+   "ortiz2000",
+   "bahcall1995",
+   "sk2001",
+   "sk2006",
+   "sk2016",
+   "sk2024",
+   "coherent2021",
+   "musun2010",
+   "kozlov2000",
+   "kozlov1999b",
+   "kozlov1998",
+   "formaggio2012",
+   "reactor2018",
+   "lsnd2001c",
+   "willis1980",
+   "osti5086774",
+   "osti5237446",
+   "osti322019"
+  ]
+ },
+ "data/neutral_current_universality.json": {
+  "bytes": 911,
+  "sha256": "d3349e4a08ca2402f43cdebb3997838dba5e286fe8ea77ddcde3b3001cf58ed6",
+  "keys": [
+   "note",
+   "tests"
+  ]
+ },
+ "data/propagation_inputs.json": {
+  "bytes": 3366,
+  "sha256": "67ce9fc9c0341397ecaa45ec009f7b40f28ddf4aafe792ca9f84a07155bb21ad",
+  "keys": [
+   "note",
+   "sno2002_systematics_percent",
+   "ES_ratio_mutau_over_e",
+   "cross_section_error_shared_terms_percent2",
+   "NSA2002_over_NSGK2001",
+   "radiative_corrections_SNO",
+   "superkamiokande",
+   "solar_models",
+   "one_neutron_subtraction"
+  ]
+ },
+ "data/sno_published.json": {
+  "bytes": 3016,
+  "sha256": "c48b2d400f8470caf418bc3fa17aa082df3531c7dd47ef5a60c451497cbfe712",
+  "keys": [
+   "note",
+   "phase1_2002",
+   "phase2_2005",
+   "combined_2011"
+  ]
+ },
+ "data/variation_inputs.json": {
+  "bytes": 9146,
+  "sha256": "eaf1fad578880133c6535a4c7d0479622fc5d6be7af2ba5e5f6a91dfdfdb5a04",
+  "keys": [
+   "note",
+   "proton_reaction_per_fission_of_U235_1e-43_cm2",
+   "Chen_Heeger_Robertson_nucl-th/0210073",
+   "SNO_2005_nucl-ex/0502021"
+  ]
+ },
+ "paper/figures/cross_section.png": {
+  "bytes": 94911,
+  "sha256": "df6fb0d5e05da3a316e527efcc9f10325755bfabe85e2eecaf52b375cafb4194"
+ },
+ "paper/figures/two_cases.png": {
+  "bytes": 58040,
+  "sha256": "b35e420264fe082db6d3caa6ec079725f09caac72318fb1053e65478c6276d71"
+ },
+ "paper/figures/variations.png": {
+  "bytes": 190588,
+  "sha256": "4d0107890790ebb0a21c669bed0762564897624ab8ea1e6be3876ceed2a5a613"
+ },
+ "paper/paper.md": {
+  "bytes": 66800,
+  "sha256": "2da50d0e23ae913537dabcaa9acc34aded8e510b5fbf97e488c19b3898c6ab8a"
+ },
+ "paper/paper.pdf": {
+  "bytes": 554678,
+  "sha256": "ca4debc8f3302bf154c8dab6424ad1dc50724adca8994c98dc735bbe36ba20b0"
+ },
+ "paper/paper.tex": {
+  "bytes": 66656,
+  "sha256": "ec3228968020e8f0ad1c2dd67c9a3e9f75a4366149e770ba9244d9e9e9ea4eb2"
+ },
+ "paper.json": {
+  "bytes": 6418,
+  "sha256": "68ec71be6f270fd26aa910716e7a94b36eba558f1f0cc3126c06fcd107953f6c",
+  "keys": [
+   "title",
+   "date",
+   "version_of",
+   "authors",
+   "produced_with",
+   "responsible_researcher",
+   "contact",
+   "repository",
+   "review",
+   "review_verdicts",
+   "field",
+   "further_fields",
+   "keywords",
+   "licence",
+   "method",
+   "environment",
+   "recompute",
+   "data",
+   "findings",
+   "not_included"
+  ]
+ },
+ "report/REPLY.md": {
+  "bytes": 13101,
+  "sha256": "8ac5f8ed833c84e7566e26099155635fa3bc2eb701774e9dd5ea073cd91a2c36"
+ },
+ "results/L1A_values.csv": {
+  "bytes": 860,
+  "sha256": "a3945cfe02e72c1545e8337446419ff1c6d81a5cf54524754b7bf969fdc205c1",
+  "columns": [
+   "value",
+   "origin",
+   "used_by_SNO",
+   "derived_from_SNO_data",
+   "source"
+  ],
+  "rows": 9
+ },
+ "results/analysis_chain.csv": {
+  "bytes": 2357,
+  "sha256": "bd0a7452a55fb0f2c9da1c158e631492f5c84be55a046cee4989b54a6e846fe5",
+  "columns": [
+   "step",
+   "what",
+   "tier",
+   "where_theory_or_model_enters",
+   "source"
+  ],
+  "rows": 10
+ },
+ "results/calculation_check.json": {
+  "bytes": 1325,
+  "sha256": "a058d4f5f8b754a793187e41fa515c9c00f8461b83c5d19aa73578f1f1b8f5be",
+  "keys": [
+   "note",
+   "ratio",
+   "largest_difference_percent"
+  ]
+ },
+ "results/coverage.json": {
+  "bytes": 7728,
+  "sha256": "b3295c9414fb2dd69543a9a26e4b22c922267df100dbc03f7558e3789e889a7f",
+  "keys": [
+   "b2, most likely",
+   "b2, calculated rates right",
+   "b2, measured means right",
+   "b1, most likely",
+   "b1, calculated rates right"
+  ]
+ },
+ "results/cross_section_error_inputs.csv": {
+  "bytes": 1264,
+  "sha256": "b4dca499807a4f790702544523293ebce1e12147fb50ab2ce9759368d7778d76",
+  "columns": [
+   "input",
+   "NC_2002_percent",
+   "CC_2002_percent",
+   "NC_2005_percent",
+   "CC_2005_percent",
+   "source",
+   "origin",
+   "derived_from_SNO_data"
+  ],
+  "rows": 5
+ },
+ "results/energy_gap.json": {
+  "bytes": 1268,
+  "sha256": "4834ce7a57d0c4d18dd0b6fdb3ee9ba6cbfc4542b380d84550e15cf8fd5e114c",
+  "keys": [
+   "reactor NC, U235 (Krasnoyarsk)",
+   "reactor NC, Bugey fuel",
+   "reactor CC, U235 (Krasnoyarsk)",
+   "reactor CC, Bugey fuel",
+   "boron-8 NC, all energies (SNO)",
+   "boron-8 CC, all energies",
+   "neutrino_over_antineutrino_NC",
+   "tau_neutrino_coupling_if_nothing_else_is_invisible"
+  ]
+ },
+ "results/figure_values.json": {
+  "bytes": 3146,
+  "sha256": "44524229ada03936b9740bd176fadafa2bf362c366acd48bc3a21e585b5f6ea1",
+  "keys": [
+   "SNO",
+   "variations_drawn"
+  ]
+ },
+ "results/joint_fit.json": {
+  "bytes": 6220,
+  "sha256": "cb2d67a4e4a90708d537eb5ad5ae2961144da498fe84f22ff6e409e1ebae5093",
+  "keys": [
+   "inputs",
+   "fit",
+   "Z_for_other_response_in_electron_scattering",
+   "above_8_MeV",
+   "bugey_pairs",
+   "NC_factor_effect_gone"
+  ]
+ },
+ "results/measurements.csv": {
+  "bytes": 4613,
+  "sha256": "940811d66a2b0bcfa160d9b33fb420d80aba1a813b1f8fcbca9edc0dccaea67e",
+  "columns": [
+   "id",
+   "experiment",
+   "particle",
+   "energy",
+   "reactions",
+   "NC",
+   "CC",
+   "unit",
+   "theory_printed_NC",
+   "theory_printed_CC",
+   "where_theory_enters",
+   "source_and_page",
+   "what_was_read",
+   "open_access",
+   "use",
+   "warning"
+  ],
+  "rows": 12
+ },
+ "results/paper_numbers.json": {
+  "bytes": 37543,
+  "sha256": "77952dcbc644fcd90160555a6e910f388d07554e63d1ef8facfe58cea6d4f9e8",
+  "keys": [
+   "gate_phi",
+   "gate_Z",
+   "gate_Z_SK",
+   "gate_stat",
+   "gate_stat_corr",
+   "gate_xs_percent",
+   "gateb_kra_nc",
+   "gateb_kra_cc",
+   "gateb_rov_nc",
+   "gateb_rov_cc",
+   "b1_Z",
+   "b2_Z",
+   "b3_Z",
+   "b1_kNC",
+   "b1_kNC_err",
+   "b1_kCC",
+   "b1_kCC_err",
+   "b2_kNC",
+   "b2_kNC_err",
+   "b2_kCC",
+   "b2_kCC_err",
+   "b3_kCC",
+   "b3_kCC_err",
+   "b1_2011",
+   "b2_2011",
+   "b3_2011",
+   "b2_2011_SK",
+   "b2_SK",
+   "b1_printed_bugey",
+   "b2_printed_bugey",
+   "b1_centred",
+   "b2_centred",
+   "b1_kra2002a",
+   "b1_kra2002b",
+   "b1_srp",
+   "b1_kop",
+   "b2_kop",
+   "b1_nocorr",
+   "b2_nocorr",
+   "b2_edge"
+  ]
+ },
+ "results/propagation.csv": {
+  "bytes": 2111,
+  "sha256": "9b5808d217c4b21f99c0e1454440cf89335295bc8b1ccb7e1b3c3727bca4ffa5",
+  "columns": [
+   "case",
+   "k_NC",
+   "k_NC_error",
+   "k_CC",
+   "k_CC_error",
+   "k_correlation",
+   "Z_2002_linear",
+   "Z_2002_log",
+   "Z_2011_linear",
+   "Z_2011_log",
+   "note"
+  ],
+  "rows": 17
+ },
+ "results/propagation.json": {
+  "bytes": 21732,
+  "sha256": "31fbb25b0841478c129466897aa580ebbb760a4c6bedc2cf29cf5be82f0b8578",
+  "keys": [
+   "share_above_8_MeV_if_fit_extrapolated_U235",
+   "calculated_1e-44_cm2_per_fission",
+   "gate_b_calculated_over_printed_theory",
+   "los_alamos_calculated_1e-40",
+   "measured_over_calculated",
+   "gate_a_2002",
+   "cases",
+   "c1_L1A_free",
+   "c2_common_factor_free",
+   "c3_both_free",
+   "inverted",
+   "NC_upper_95_percent_of_each_measurement",
+   "electron_scattering_against_solar_models",
+   "post_hoc_pairs_with_SK2001",
+   "check_against_Chen_et_al",
+   "post_hoc_2011_with_SK2001",
+   "verdict"
+  ]
+ },
+ "results/propagation_check.json": {
+  "bytes": 1408,
+  "sha256": "321a6b36819503948824d05a25cac5beac9a7fe576057347e54558ee3d494f88",
+  "keys": [
+   "b1 reactor mean Z_k",
+   "b1 reactor mean Z_lnk",
+   "b2 Bugey alone Z_k",
+   "b2 Bugey alone Z_lnk",
+   "b3 CC from Los Alamos Z_k",
+   "b3 CC from Los Alamos Z_lnk",
+   "b2 edge"
+  ]
+ },
+ "results/reactor_checks.json": {
+  "bytes": 4283,
+  "sha256": "86c55b205132cbbb77a464dd76903ff507d13003564e001d1bc8f0eac6632b45",
+  "keys": [
+   "bugey",
+   "rovno1991",
+   "R2_over_R1",
+   "sno_budget"
+  ]
+ },
+ "results/rule_O2.json": {
+  "bytes": 314,
+  "sha256": "c72d3d7cec7d1c654056373359dc1c2a23cbac78fdb25b321773f32bce68f351",
+  "keys": [
+   "inputs_derived_from_SNO_neutrino_data",
+   "error_growth_factor",
+   "limit_for_O2",
+   "quadrature_percent",
+   "printed_percent"
+  ]
+ },
+ "results/source_check.json": {
+  "bytes": 6680,
+  "sha256": "b98e5853a5630abe0af9bb9cf36796db9d54ff815cd5e458312a484849315481",
+  "entries": 70
+ },
+ "results/variations.csv": {
+  "bytes": 16310,
+  "sha256": "072bfa0a972ae8747b1195b3a3cd61d7e08cd032f0471d388dc93397f022cf41",
+  "columns": [
+   "group",
+   "variation",
+   "k_NC",
+   "k_NC_error",
+   "k_CC",
+   "k_CC_error",
+   "Z_2002",
+   "Z_2005",
+   "Z_2011",
+   "note"
+  ],
+  "rows": 123
+ },
+ "results/variations.json": {
+  "bytes": 50826,
+  "sha256": "56d7d96deea1ef98dd4513927f6c3b3c83d0e6e23356b571eb2c38a2539c9e2c",
+  "keys": [
+   "median_energies_MeV",
+   "energy_drift_of_CC_measured",
+   "extrapolation_error_from_measured_drift",
+   "L1A_from_reactors_ours",
+   "Krasnoyarsk_over_protons",
+   "Chen_et_al",
+   "SNO_2005",
+   "Bugey_single_neutrons_per_day",
+   "error_at_which_Z_falls_to_3",
+   "energy_drift_of_NC_needed",
+   "variations",
+   "below_3",
+   "range"
+  ]
+ },
+ "review/reply.md": {
+  "bytes": 13101,
+  "sha256": "8ac5f8ed833c84e7566e26099155635fa3bc2eb701774e9dd5ea073cd91a2c36"
+ },
+ "review/review-2.md": {
+  "bytes": 9351,
+  "sha256": "a5f7134101e041e8597da9c1f629468b0314d22244c5787b29843d5efc8f6ea5"
+ },
+ "review/review.md": {
+  "bytes": 8343,
+  "sha256": "d2c8075e8497045aebc1c6dd3584c7acdb787d89f3a015a67d6abb9e6b3fe892"
+ }
+}

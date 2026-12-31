@@ -1,0 +1,352 @@
+[
+ {
+  "paper": "sno2007d2o",
+  "what": "SNO, first phase, number of triggers",
+  "found": true
+ },
+ {
+  "paper": "sno2002nc",
+  "what": "SNO 2002, selected events",
+  "found": true
+ },
+ {
+  "paper": "sno2002nc",
+  "what": "SNO 2002, phi_mutau",
+  "found": true
+ },
+ {
+  "paper": "sno2002nc",
+  "what": "SNO 2002, significance",
+  "found": true
+ },
+ {
+  "paper": "sno2002nc",
+  "what": "the same with Super-Kamiokande",
+  "found": true
+ },
+ {
+  "paper": "sno2002nc",
+  "what": "solar model BP2000",
+  "found": true
+ },
+ {
+  "paper": "sno2002nc",
+  "what": "SNO 2002, NC without spectrum constraint",
+  "found": true
+ },
+ {
+  "paper": "sno2005salt",
+  "what": "radiative correction NC",
+  "found": true
+ },
+ {
+  "paper": "sno2005salt",
+  "what": "radiative correction CC",
+  "found": true
+ },
+ {
+  "paper": "sno2005salt",
+  "what": "SNO 2005, CC/NC",
+  "found": true
+ },
+ {
+  "paper": "sno2011comb",
+  "what": "SNO 2011, total flux",
+  "found": true
+ },
+ {
+  "paper": "sno2011comb",
+  "what": "SNO 2011, survival probability",
+  "found": true
+ },
+ {
+  "paper": "sno2011comb",
+  "what": "SNO 2011, correlation",
+  "found": true
+ },
+ {
+  "paper": "sno2011comb",
+  "what": "solar model, high metals",
+  "found": true
+ },
+ {
+  "paper": "sno2011comb",
+  "what": "solar model, low metals",
+  "found": true
+ },
+ {
+  "paper": "sno2007d2o",
+  "what": "electron scattering, ratio of the other types to electron neutrinos",
+  "found": true
+ },
+ {
+  "paper": "kozlov2000",
+  "what": "Krasnoyarsk NC",
+  "found": true
+ },
+ {
+  "paper": "kozlov2000",
+  "what": "Krasnoyarsk CC",
+  "found": true
+ },
+ {
+  "paper": "kozlov2000",
+  "what": "Krasnoyarsk, theory NC",
+  "found": true
+ },
+ {
+  "paper": "kozlov2000",
+  "what": "Krasnoyarsk, theory CC",
+  "found": true
+ },
+ {
+  "paper": "kozlov2000",
+  "what": "Krasnoyarsk, proton reaction",
+  "found": true
+ },
+ {
+  "paper": "kozlov2000",
+  "what": "Bugey NC per fission before the erratum",
+  "found": true
+ },
+ {
+  "paper": "riley1999",
+  "what": "Bugey, NC rate per day",
+  "found": true
+ },
+ {
+  "paper": "riley1999",
+  "what": "Bugey, CC rate per day",
+  "found": true
+ },
+ {
+  "paper": "riley1999",
+  "what": "Bugey, expected NC rate",
+  "found": true
+ },
+ {
+  "paper": "riley1999",
+  "what": "Bugey, NC per antineutrino",
+  "found": true
+ },
+ {
+  "paper": "bcv2002",
+  "what": "Bugey NC after erratum",
+  "found": true
+ },
+ {
+  "paper": "bcv2002",
+  "what": "Bugey CC after erratum",
+  "found": true
+ },
+ {
+  "paper": "bcv2002",
+  "what": "L1,A from reactors",
+  "found": true
+ },
+ {
+  "paper": "giunti2022",
+  "what": "proton reaction, U235, Huber-Mueller",
+  "found": true
+ },
+ {
+  "paper": "kopeikin2021",
+  "what": "proton reaction, U235, Kopeikin",
+  "found": true
+ },
+ {
+  "paper": "chr2003",
+  "what": "Chen et al., L1,A free",
+  "found": true
+ },
+ {
+  "paper": "chr2003",
+  "what": "Chen et al., L1,A from reactors",
+  "found": true
+ },
+ {
+  "paper": "chr2003",
+  "what": "Chen et al., NC events",
+  "found": true
+ },
+ {
+  "paper": "sk2001",
+  "what": "Super-Kamiokande 2001",
+  "found": true
+ },
+ {
+  "paper": "sk2024",
+  "what": "Super-Kamiokande 2024",
+  "found": true
+ },
+ {
+  "paper": "sk2024",
+  "what": "Super-Kamiokande, day against night",
+  "found": true
+ },
+ {
+  "paper": "pdg2024z",
+  "what": "coupling of all neutrinos to the Z",
+  "found": true
+ },
+ {
+  "paper": "pdg2024z",
+  "what": "coupling ratio nu_e/nu_mu",
+  "found": true
+ },
+ {
+  "paper": "karmen1996thesis",
+  "what": "KARMEN, muon neutrinos on carbon-12",
+  "found": true
+ },
+ {
+  "paper": "willis1980",
+  "what": "Los Alamos CC",
+  "found": true
+ },
+ {
+  "paper": "willis1980",
+  "what": "Los Alamos, calculated value of its time",
+  "found": true
+ },
+ {
+  "paper": "mosconi2007",
+  "what": "spread between calculations, NC",
+  "found": true
+ },
+ {
+  "paper": "mosconi2007",
+  "what": "spread between calculations, CC",
+  "found": true
+ },
+ {
+  "paper": "nsa2002",
+  "what": "computed part of the error, energy dependence",
+  "found": true
+ },
+ {
+  "paper": "nsa2002",
+  "what": "computed part of the error, tritium",
+  "found": true
+ },
+ {
+  "paper": "nsa2002",
+  "what": "error of the calculation, a judgment",
+  "found": true
+ },
+ {
+  "paper": "bck2001",
+  "what": "error of the effective theory",
+  "found": true
+ },
+ {
+  "paper": "acharya2020",
+  "what": "L1,A, chiral theory",
+  "found": true
+ },
+ {
+  "paper": "savage2017",
+  "what": "L1,A, lattice",
+  "found": true
+ },
+ {
+  "paper": "vershinskii1991",
+  "what": "Rovno 1991: 2.71 +/- 0.46 +/- 0.11, 1.17 +/- 0.14 +/- 0.07, p. 516",
+  "found": "read on the page image"
+ },
+ {
+  "paper": "vershinskii1990",
+  "what": "Rovno 1990: 3.2 +/- 0.9 +/- 0.3, p. 98",
+  "found": "read on the page image"
+ },
+ {
+  "paper": "vidyakin1990",
+  "what": "Krasnoyarsk 1990: 3.0 +/- 1.0, p. 280",
+  "found": "read on the page image"
+ },
+ {
+  "paper": "sno2007d2o",
+  "what": "Table XXIV, systematic errors, p. 60",
+  "found": "read on the page image"
+ },
+ {
+  "paper": "shen2012",
+  "what": "Shen et al. Table II, 10 MeV",
+  "found": true
+ },
+ {
+  "paper": "ando2020",
+  "what": "Ando et al. Table I, 10 MeV (columns NC nu, NC anti, CC anti, CC nu)",
+  "found": true
+ },
+ {
+  "paper": "coherent2026",
+  "what": "COHERENT heavy water, data taking, no cross-section",
+  "found": true
+ },
+ {
+  "paper": "chr2003",
+  "what": "quotation in the introduction",
+  "found": true
+ },
+ {
+  "paper": "riley1999",
+  "what": "Bugey, efficiency at the centre",
+  "found": true
+ },
+ {
+  "paper": "riley1999",
+  "what": "Bugey, mean efficiency",
+  "found": true
+ },
+ {
+  "paper": "riley1999",
+  "what": "Bugey, treatment of pairs",
+  "found": true
+ },
+ {
+  "paper": "bck2001",
+  "what": "what the 3% of the effective theory means",
+  "found": true
+ },
+ {
+  "paper": "chr2003",
+  "what": "Chen et al. eq. 25, count chosen for the main analysis",
+  "found": true
+ },
+ {
+  "paper": "sno2002nc",
+  "what": "SNO 2002, NC without spectrum constraint, both errors",
+  "found": true
+ },
+ {
+  "paper": "vershinskii1990",
+  "what": "Rovno 1990: efficiency for two neutrons 0.236, no amplitude selection, p. 97",
+  "found": "read on the page image"
+ },
+ {
+  "paper": "kozlov2000",
+  "what": "Krasnoyarsk, separate efficiency for the second neutron",
+  "found": true
+ },
+ {
+  "paper": "sno2007d2o",
+  "what": "SNO, blind part of the data after June 2000",
+  "found": true
+ },
+ {
+  "paper": "riley1999",
+  "what": "Bugey, 37.7 is the difference of rates corrected for the software efficiency",
+  "found": true
+ },
+ {
+  "paper": "kozlov2000",
+  "what": "Krasnoyarsk, efficiency for both neutrons, simulation",
+  "found": true
+ },
+ {
+  "paper": "formaggio2012",
+  "what": "review, muon neutrinos on deuterium at higher energies",
+  "found": true
+ }
+]

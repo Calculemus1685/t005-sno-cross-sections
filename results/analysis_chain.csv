@@ -1,0 +1,11 @@
+step,what,tier,where_theory_or_model_enters,source
+1 light to phototube hits,9456 phototubes record time and charge,E1,none,nucl-ex/0204008 p. 2
+2 trigger,"450,188,649 triggers; 191,312,560 pass the hit condition",E1,"no: number of hits, threshold far below the signal","nucl-ex/0610020 pp. 6, 21 Table II"
+3 selection,"2928 events kept, 1 in 153,753 triggers",E1/E2,"cuts tuned on calibration sources; from the end of June 2000 on, 90% of the data (about 30% of the total live time) were kept blind in the signal region","nucl-ex/0610020 pp. 6, 21 Table II"
+4 energy and position,"scale set with a nitrogen-16 gamma source, 1.2%",E2,simulation of electrons (EGS4) between source and neutrino events; no neutrino theory,"nucl-ex/0204008 p. 2; nucl-ex/0610020 pp. 7, 11"
+5 neutron efficiency,"29.9 +/- 1.1% capture, 14.4% within volume and threshold; californium source",E2,neutron transport code MCNP; no neutrino theory,nucl-ex/0204008 p. 2
+6 background,"78 +/- 12 neutrons, 45 (+18 -12) light events",E2,photodisintegration cross-section of the deuteron from theory (1 to 2%),nucl-ex/0204008 p. 3 Table I; nucl-ex/0610020 p. 35; 0910.2984 p. 29
+7 separation into three reactions,"1967.7 CC, 263.6 ES, 576.5 NC",E3,"YES: shapes in energy, angle and radius from simulation with the boron-8 spectrum and the shape of the CC and ES cross-sections. Without the energy shape the NC flux is 6.42 +/- 1.57 (statistical) (+0.55 -0.58) (systematic)",nucl-ex/0204008 pp. 4-5
+8 events to fluxes,"NC 5.09, CC 1.76, ES 2.39",E3,"YES: absolute cross-sections on deuterium, NC 1.3%, CC 1.8%; a factor k in the NC cross-section moves the NC flux by 1/k","nucl-ex/0204008 pp. 4-5; nucl-ex/0502021 p. 27; nucl-ex/0610020 pp. 6, 56-57"
+9 fluxes to neutrino types,"phi_mutau 3.41, 5.3 standard deviations",E3,YES: same neutral-current rate for all three types. The excess shows active neutrinos other than electron neutrinos and does not exclude sterile ones beside them; only reading the NC flux as everything the Sun produced assumes that there are none,"nucl-ex/0204008 pp. 2, 5"
+10 combined analysis 2011,Phi_B 5.25; survival probability,E3,"YES: as steps 7 to 9, and NC, CC and ES rates tied together by the condition that probabilities add to 1. No deuterium cross-section error is named in the text or in Tables XII to XXI","arXiv:1109.0763 pp. 3, 6, 22-26"

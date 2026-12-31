@@ -1,0 +1,267 @@
+{
+ "b2, most likely": {
+  "k_NC": 1.2495412844036695,
+  "k_CC": 0.695959595959596,
+  "phi_e": 2.775429147264849,
+  "simulated": 300000,
+  "levels": {
+   "2.0": {
+    "count_two_sided": 13020,
+    "p_two_sided": 0.0434,
+    "gaussian_two_sided": 0.04550026389635839,
+    "count_excess": 6999,
+    "p_excess": 0.02333,
+    "gaussian_excess": 0.022750131948179195,
+    "equivalent_sigma_excess": 1.9893734310891353
+   },
+   "3.0": {
+    "count_two_sided": 746,
+    "p_two_sided": 0.0024866666666666665,
+    "gaussian_two_sided": 0.0026997960632601866,
+    "count_excess": 408,
+    "p_excess": 0.00136,
+    "gaussian_excess": 0.0013498980316300933,
+    "equivalent_sigma_excess": 2.9977283532625965
+   },
+   "3.21": {
+    "count_two_sided": 364,
+    "p_two_sided": 0.0012133333333333334,
+    "gaussian_two_sided": 0.0013273497228799343,
+    "count_excess": 191,
+    "p_excess": 0.0006366666666666667,
+    "gaussian_excess": 0.0006636748614399672,
+    "equivalent_sigma_excess": 3.221923037981622
+   },
+   "3.5": {
+    "count_two_sided": 127,
+    "p_two_sided": 0.00042333333333333334,
+    "gaussian_two_sided": 0.00046525815807105003,
+    "count_excess": 71,
+    "p_excess": 0.00023666666666666665,
+    "gaussian_excess": 0.00023262907903552502,
+    "equivalent_sigma_excess": 3.4954104057104853
+   },
+   "4.0": {
+    "count_two_sided": 18,
+    "p_two_sided": 6e-05,
+    "gaussian_two_sided": 6.334248366623973e-05,
+    "count_excess": 16,
+    "p_excess": 5.333333333333333e-05,
+    "gaussian_excess": 3.167124183311986e-05,
+    "equivalent_sigma_excess": 3.8749041724312283
+   }
+  }
+ },
+ "b2, calculated rates right": {
+  "k_NC": 1.0,
+  "k_CC": 1.0,
+  "phi_e": 2.1277479343716723,
+  "simulated": 300000,
+  "levels": {
+   "2.0": {
+    "count_two_sided": 12792,
+    "p_two_sided": 0.04264,
+    "gaussian_two_sided": 0.04550026389635839,
+    "count_excess": 6592,
+    "p_excess": 0.021973333333333334,
+    "gaussian_excess": 0.022750131948179195,
+    "equivalent_sigma_excess": 2.014599149569
+   },
+   "3.0": {
+    "count_two_sided": 679,
+    "p_two_sided": 0.0022633333333333333,
+    "gaussian_two_sided": 0.0026997960632601866,
+    "count_excess": 341,
+    "p_excess": 0.0011366666666666667,
+    "gaussian_excess": 0.0013498980316300933,
+    "equivalent_sigma_excess": 3.051985168394423
+   },
+   "3.21": {
+    "count_two_sided": 341,
+    "p_two_sided": 0.0011366666666666667,
+    "gaussian_two_sided": 0.0013273497228799343,
+    "count_excess": 170,
+    "p_excess": 0.0005666666666666667,
+    "gaussian_excess": 0.0006636748614399672,
+    "equivalent_sigma_excess": 3.2551478891169237
+   },
+   "3.5": {
+    "count_two_sided": 115,
+    "p_two_sided": 0.00038333333333333334,
+    "gaussian_two_sided": 0.00046525815807105003,
+    "count_excess": 59,
+    "p_excess": 0.00019666666666666666,
+    "gaussian_excess": 0.00023262907903552502,
+    "equivalent_sigma_excess": 3.5445168695871994
+   },
+   "4.0": {
+    "count_two_sided": 15,
+    "p_two_sided": 5e-05,
+    "gaussian_two_sided": 6.334248366623973e-05,
+    "count_excess": 9,
+    "p_excess": 3e-05,
+    "gaussian_excess": 3.167124183311986e-05,
+    "equivalent_sigma_excess": 4.012810811118254
+   }
+  }
+ },
+ "b2, measured means right": {
+  "k_NC": 1.0151797312101567,
+  "k_CC": 0.9021742359525488,
+  "phi_e": 2.3240915940807385,
+  "simulated": 300000,
+  "levels": {
+   "2.0": {
+    "count_two_sided": 12972,
+    "p_two_sided": 0.04324,
+    "gaussian_two_sided": 0.04550026389635839,
+    "count_excess": 6824,
+    "p_excess": 0.022746666666666665,
+    "gaussian_excess": 0.022750131948179195,
+    "equivalent_sigma_excess": 2.000064186736571
+   },
+   "3.0": {
+    "count_two_sided": 741,
+    "p_two_sided": 0.00247,
+    "gaussian_two_sided": 0.0026997960632601866,
+    "count_excess": 401,
+    "p_excess": 0.0013366666666666666,
+    "gaussian_excess": 0.0013498980316300933,
+    "equivalent_sigma_excess": 3.0029989732547246
+   },
+   "3.21": {
+    "count_two_sided": 322,
+    "p_two_sided": 0.0010733333333333333,
+    "gaussian_two_sided": 0.0013273497228799343,
+    "count_excess": 186,
+    "p_excess": 0.00062,
+    "gaussian_excess": 0.0006636748614399672,
+    "equivalent_sigma_excess": 3.229515867921946
+   },
+   "3.5": {
+    "count_two_sided": 106,
+    "p_two_sided": 0.0003533333333333333,
+    "gaussian_two_sided": 0.00046525815807105003,
+    "count_excess": 64,
+    "p_excess": 0.00021333333333333333,
+    "gaussian_excess": 0.00023262907903552502,
+    "equivalent_sigma_excess": 3.5230153386326344
+   },
+   "4.0": {
+    "count_two_sided": 12,
+    "p_two_sided": 4e-05,
+    "gaussian_two_sided": 6.334248366623973e-05,
+    "count_excess": 6,
+    "p_excess": 2e-05,
+    "gaussian_excess": 3.167124183311986e-05,
+    "equivalent_sigma_excess": 4.10747965458625
+   }
+  }
+ },
+ "b1, most likely": {
+  "k_NC": 1.0348623853211008,
+  "k_CC": 0.7909090909090909,
+  "phi_e": 2.584026511727141,
+  "simulated": 400000,
+  "levels": {
+   "2.0": {
+    "count_two_sided": 17376,
+    "p_two_sided": 0.04344,
+    "gaussian_two_sided": 0.04550026389635839,
+    "count_excess": 8729,
+    "p_excess": 0.0218225,
+    "gaussian_excess": 0.022750131948179195,
+    "equivalent_sigma_excess": 2.0174842790009735
+   },
+   "3.0": {
+    "count_two_sided": 987,
+    "p_two_sided": 0.0024675,
+    "gaussian_two_sided": 0.0026997960632601866,
+    "count_excess": 516,
+    "p_excess": 0.00129,
+    "gaussian_excess": 0.0013498980316300933,
+    "equivalent_sigma_excess": 3.0137974400371355
+   },
+   "3.21": {
+    "count_two_sided": 487,
+    "p_two_sided": 0.0012175,
+    "gaussian_two_sided": 0.0013273497228799343,
+    "count_excess": 249,
+    "p_excess": 0.0006225,
+    "gaussian_excess": 0.0006636748614399672,
+    "equivalent_sigma_excess": 3.22836501693624
+   },
+   "3.5": {
+    "count_two_sided": 177,
+    "p_two_sided": 0.0004425,
+    "gaussian_two_sided": 0.00046525815807105003,
+    "count_excess": 87,
+    "p_excess": 0.0002175,
+    "gaussian_excess": 0.00023262907903552502,
+    "equivalent_sigma_excess": 3.5178855076684585
+   },
+   "4.0": {
+    "count_two_sided": 26,
+    "p_two_sided": 6.5e-05,
+    "gaussian_two_sided": 6.334248366623973e-05,
+    "count_excess": 16,
+    "p_excess": 4e-05,
+    "gaussian_excess": 3.167124183311986e-05,
+    "equivalent_sigma_excess": 3.9444000841594518
+   }
+  }
+ },
+ "b1, calculated rates right": {
+  "k_NC": 1.0,
+  "k_CC": 1.0,
+  "phi_e": 2.1277479343716723,
+  "simulated": 400000,
+  "levels": {
+   "2.0": {
+    "count_two_sided": 17645,
+    "p_two_sided": 0.0441125,
+    "gaussian_two_sided": 0.04550026389635839,
+    "count_excess": 8595,
+    "p_excess": 0.0214875,
+    "gaussian_excess": 0.022750131948179195,
+    "equivalent_sigma_excess": 2.023952882233412
+   },
+   "3.0": {
+    "count_two_sided": 1042,
+    "p_two_sided": 0.002605,
+    "gaussian_two_sided": 0.0026997960632601866,
+    "count_excess": 524,
+    "p_excess": 0.00131,
+    "gaussian_excess": 0.0013498980316300933,
+    "equivalent_sigma_excess": 3.0091265025656053
+   },
+   "3.21": {
+    "count_two_sided": 517,
+    "p_two_sided": 0.0012925,
+    "gaussian_two_sided": 0.0013273497228799343,
+    "count_excess": 264,
+    "p_excess": 0.00066,
+    "gaussian_excess": 0.0006636748614399672,
+    "equivalent_sigma_excess": 3.2115956945614434
+   },
+   "3.5": {
+    "count_two_sided": 189,
+    "p_two_sided": 0.0004725,
+    "gaussian_two_sided": 0.00046525815807105003,
+    "count_excess": 94,
+    "p_excess": 0.000235,
+    "gaussian_excess": 0.00023262907903552502,
+    "equivalent_sigma_excess": 3.4972960133005895
+   },
+   "4.0": {
+    "count_two_sided": 22,
+    "p_two_sided": 5.5e-05,
+    "gaussian_two_sided": 6.334248366623973e-05,
+    "count_excess": 9,
+    "p_excess": 2.25e-05,
+    "gaussian_excess": 3.167124183311986e-05,
+    "equivalent_sigma_excess": 4.080184340495227
+   }
+  }
+ }
+}

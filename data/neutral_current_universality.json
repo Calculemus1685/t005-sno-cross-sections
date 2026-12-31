@@ -1,0 +1,29 @@
+{
+ "note": "Tests outside SNO that the neutral current is the same for the neutrino types.",
+ "tests": [
+  {
+   "what": "coupling ratio g(nu_e)/g(nu_mu)",
+   "value": "1.05 +0.15 -0.18",
+   "energy": "accelerator beam, scattering on electrons",
+   "source": "PDG 2024 Z listing p. 43, from Vilain 94 (not read)"
+  },
+  {
+   "what": "mean coupling of all neutrinos",
+   "value": "0.50076 +/- 0.00076",
+   "energy": "decay of the Z boson",
+   "source": "PDG 2024 Z listing p. 43"
+  },
+  {
+   "what": "NC excitation of carbon-12 by muon neutrinos",
+   "value": "2.75 +/- 0.67 +/- 0.40 e-42 cm2, theory 2.6",
+   "energy": "29.8 MeV",
+   "source": "KARMEN thesis, FZKA 5782, abstract, p. 6 of the file"
+  },
+  {
+   "what": "NC on carbon-12 by nu_e plus anti-nu_mu, over CC by nu_e",
+   "value": "1.14 +/- 0.34, expected 1.08",
+   "energy": "up to 52.8 MeV",
+   "source": "KARMEN review, pp. 4-5 of the file"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+# id | value as printed in the paper | expression over results/ and data/ (names: check_numbers.py)
+# --- gate
+gate_phi | 3.42 | P["gate_a_2002"]["phi_mutau_with_full_covariance"]
+gate_Z | 5.36 | case("a SNO's own errors")
+gate_Z_SK | 5.54 | pair["SNO CC, NC, ES and SK"]["a"]
+gate_stat | 0.45 | P["gate_a_2002"]["stat_error"]
+gate_stat_corr | -0.69 | P["gate_a_2002"]["stat_correlation"]
+gate_xs_percent | 1.4 | P["gate_a_2002"]["cross_section_error_of_phi_mutau_percent_ours_NC_minus_CC"]
+gateb_kra_nc | 1.06 | P["gate_b_calculated_over_printed_theory"]["Krasnoyarsk NC"]
+gateb_kra_cc | 1.095 | P["gate_b_calculated_over_printed_theory"]["Krasnoyarsk CC"]
+gateb_rov_nc | 1.05 | P["gate_b_calculated_over_printed_theory"]["Rovno NC"]
+gateb_rov_cc | 0.98 | P["gate_b_calculated_over_printed_theory"]["Rovno CC"]
+# --- main cases
+b1_Z | 4.53 | case("b1 reactor mean")
+b2_Z | 3.21 | case("b2 Bugey alone")
+b3_Z | 3.96 | case("b3 CC from Los Alamos")
+b1_kNC | 0.933 | km("b1 reactor mean", 0)
+b1_kNC_err | 0.085 | ke("b1 reactor mean", 0)
+b1_kCC | 0.954 | km("b1 reactor mean", 1)
+b1_kCC_err | 0.095 | ke("b1 reactor mean", 1)
+b2_kNC | 1.015 | km("b2 Bugey alone", 0)
+b2_kNC_err | 0.142 | ke("b2 Bugey alone", 0)
+b2_kCC | 0.902 | km("b2 Bugey alone", 1)
+b2_kCC_err | 0.197 | ke("b2 Bugey alone", 1)
+b3_kCC | 0.930 | km("b3 CC from Los Alamos", 1)
+b3_kCC_err | 0.323 | ke("b3 CC from Los Alamos", 1)
+b1_2011 | 6.59 | case("b1 reactor mean", "2011")
+b2_2011 | 2.62 | case("b2 Bugey alone", "2011")
+b3_2011 | 2.02 | case("b3 CC from Los Alamos", "2011")
+b2_2011_SK | 5.55 | P["post_hoc_2011_with_SK2001"]["b2"]
+b2_SK | 3.83 | pair["SNO CC, NC, ES and SK"]["b2"]
+b1_printed_bugey | 4.57 | case("b1 with Bugey 3.29, 1.10")
+b2_printed_bugey | 3.08 | case("b2 with Bugey 3.29, 1.10")
+b1_centred | 4.45 | case("b1 centred on 1")
+b2_centred | 3.33 | case("b2 centred on 1")
+b1_kra2002a | 4.50 | case("b1 with KRA2002a")
+b1_kra2002b | 4.73 | case("b1 with KRA2002b")
+b1_srp | 4.64 | case("b1 with Savannah River")
+b1_kop | 4.52 | case("b1, Kopeikin spectrum")
+b2_kop | 3.05 | case("b2, Kopeikin spectrum")
+b1_nocorr | 4.58 | case("b1, calculation without SNO's corrections")
+b2_nocorr | 3.13 | case("b2, calculation without SNO's corrections")
+b2_edge | 2.91 | K["b2 edge"]["printed rates, Kopeikin"]["Z"]
+c1_low | 5.02 | P["c1_L1A_free"]["alpha_ours_true_cross_sections_1.29_1.19"]["Z_2002"]
+c1_high | 5.16 | P["c1_L1A_free"]["alpha_Chen_et_al_1.3_1.0"]["Z_2002"]
+c2 | 4.95 | P["c2_common_factor_free"]["Z_2002"]["k"]
+# --- measured over calculated
+r_rov_nc | 0.871 | rk("ROV1991", "NC")
+r_rov_nc_e | 0.152 | rk("ROV1991", "NC", "err")
+r_rov_cc | 1.107 | rk("ROV1991", "CC")
+r_rov_cc_e | 0.148 | rk("ROV1991", "CC", "err")
+r_kra_nc | 0.915 | rk("KRA2000", "NC")
+r_kra_nc_e | 0.089 | rk("KRA2000", "NC", "err")
+r_kra_cc | 0.896 | rk("KRA2000", "CC")
+r_kra_cc_e | 0.102 | rk("KRA2000", "CC", "err")
+r_bug_nc | 1.015 | rk("BUG2001", "NC")
+r_bug_nc_e | 0.129 | rk("BUG2001", "NC", "err")
+r_bug_cc | 0.902 | rk("BUG2001", "CC")
+r_bug_cc_e | 0.190 | rk("BUG2001", "CC", "err")
+r_srp_nc | 0.690 | rk("SRP1979", "NC")
+r_rov90_nc | 1.028 | rk("ROV1990", "NC")
+r_kra90_nc | 0.889 | rk("KRA1990", "NC")
+chi2_nc | 0.61 | P["cases"]["b1 reactor mean"]["mean"]["chi2"]["NC"]
+chi2_cc | 1.46 | P["cases"]["b1 reactor mean"]["mean"]["chi2"]["CC"]
+lampf_calc | 0.559 | P["los_alamos_calculated_1e-40"]
+largest95 | 1.63 | P["verdict"]["largest_single_95_limit"]
+mean_plus_3 | 1.19 | P["verdict"]["b1_mean_plus_3_errors"]
+# --- inverted
+F0 | 2.96 | inv["2002 all three reactions"]["F0_NC"]
+F3 | 1.79 | inv["2002 all three reactions"]["F3_NC"]
+F2 | 2.15 | inv["2002 all three reactions"]["F2_NC"]
+F0_pair | 2.89 | inv["2002 NC and CC only"]["F0_NC"]
+F0_2011 | 3.15 | inv["2011"]["F0_NC"]
+F3_2011 | 2.75 | inv["2011"]["F3_NC"]
+F2_2011 | 2.87 | inv["2011"]["F2_NC"]
+F3_CC | 0.66 | inv["2002 all three reactions"]["F3_CC"]
+F2_CC | 0.53 | inv["2002 all three reactions"]["F2_CC"]
+F2_errors_above | 14 | (inv["2002 all three reactions"]["F2_NC"] - km("b1 reactor mean", 0)) / ke("b1 reactor mean", 0)
+# --- pairs
+pair_b1_noCC | 3.87 | pair["NC and SNO ES, no CC"]["b1"]
+pair_b1_noCC_SK | 4.48 | pair["NC and SK, no CC"]["b1"]
+pair_b2_noES | 2.30 | pair["CC and NC"]["b2"]
+pair_b3_noES | 1.85 | pair["CC and NC"]["b3"]
+pair_b2_noCC | 3.20 | pair["NC and SNO ES, no CC"]["b2"]
+# --- electron scattering against solar models
+es_min | 3.12 | min(v["Z"] for v in es.values())
+es_max | 5.44 | max(v["Z"] for v in es.values())
+# --- phase 4: added errors
+v_b1_flux | 4.52 | var("b1, flux 10% instead of 5%")
+v_b1_extr | 4.39 | var("b1, extrapolation 6% instead of 3%")
+v_b1_both | 4.39 | var("b1, both doubled")
+v_b2_flux | 3.09 | var("b2, flux 10% instead of 5%")
+v_b2_extr | 3.15 | var("b2, extrapolation 6% instead of 3%")
+v_b2_both | 3.03 | var("b2, both doubled")
+lim_b1_extr | 23 | 100 * V["error_at_which_Z_falls_to_3"]["b1 extrapolation"]
+lim_b2_extr | 10 | 100 * V["error_at_which_Z_falls_to_3"]["b2 extrapolation"]
+lim_b2_flux | 14 | 100 * V["error_at_which_Z_falls_to_3"]["b2 flux"]
+# --- phase 4: correlations
+v_b1_sys0 | 4.74 | var("b1, SNO systematics independent between reactions")
+v_b1_sys1 | 5.28 | var("b1, SNO systematics fully correlated")
+v_b1_sysm | 4.37 | var("b1, SNO systematics: NC opposite to CC and scattering")
+v_b2_sys0 | 3.31 | var("b2, SNO systematics independent between reactions")
+v_b2_sys1 | 3.62 | var("b2, SNO systematics fully correlated")
+v_b2_sysm | 3.06 | var("b2, SNO systematics: NC opposite to CC and scattering")
+v_b1_rel | 5.10 | var("b1, SNO systematics as a share of the true rate")
+v_b2_rel | 3.36 | var("b2, SNO systematics as a share of the true rate")
+v_b1_reac | 4.07 | var("b1, errors of the three reactor experiments fully correlated")
+v_b1_rhom | 4.37 | var("b1, NC and CC errors of one reactor: -0.99")
+v_b1_rhop | 5.07 | var("b1, NC and CC errors of one reactor: +0.99")
+v_b2_rhom | 3.20 | var("b2, NC and CC errors of one reactor: -0.99")
+v_b2_rhop | 4.33 | var("b2, NC and CC errors of one reactor: +0.99")
+# --- phase 4: energy
+v_b1_L1A | 4.50 | var("b1, deviation from theory grows as L1,A demands")
+v_b2_L1A | 3.11 | var("b2, deviation from theory grows as L1,A demands")
+v_one_L1A | 5.07 | var("reactors through L1,A, one constant")
+L1A | -1.2 | V["L1A_from_reactors_ours"]["value"]
+L1A_err | 5.0 | V["L1A_from_reactors_ours"]["error"]
+grow_3 | 1.47 | dr["b1"]["Z=3"]["growth_reactor_to_SNO"]
+grow_0 | 3.2 | dr["b1"]["effect gone"]["growth_reactor_to_SNO"]
+pow_3 | 0.62 | dr["b1"]["Z=3"]["power"]
+pow_0 | 1.85 | dr["b1"]["effect gone"]["power"]
+grow_3_b2 | 1.06 | dr["b2"]["Z=3"]["growth_reactor_to_SNO"]
+cc_pow | -0.01 | V["energy_drift_of_CC_measured"]["power"]
+cc_pow_up | 0.16 | V["energy_drift_of_CC_measured"]["error_up"]
+cc_pow_dn | 0.24 | V["energy_drift_of_CC_measured"]["error_down"]
+cc_low | 6.0 | V["median_energies_MeV"]["CC reactor"]
+cc_high | 41 | V["median_energies_MeV"]["CC Los Alamos, electron above 25 MeV"]
+nc_react | 5.0 | V["median_energies_MeV"]["NC reactor"]
+nc_b8 | 9.6 | V["median_energies_MeV"]["NC boron-8"]
+ext_nc | 15 | 100 * V["extrapolation_error_from_measured_drift"]["NC"]
+ext_cc | 11 | 100 * V["extrapolation_error_from_measured_drift"]["CC"]
+v_b1_drift | 4.59 | var("b1, extrapolation error from the measured drift of CC, common to both reactions")
+v_b1_drift0 | 3.79 | var("b1, extrapolation error from the measured drift of CC, independent")
+v_b2_drift | 2.93 | var("b2, extrapolation error from the measured drift of CC, common to both reactions")
+v_b2_drift0 | 2.77 | var("b2, extrapolation error from the measured drift of CC, independent")
+above8 | 76 | 100 * E["boron-8 NC, all energies (SNO)"]["share_above_8MeV"]
+nu_anti_10 | 1.055 | E["neutrino_over_antineutrino_NC"]["10"]
+# --- phase 4: choice of experiments
+v_noRov | 4.13 | var("without Rovno")
+v_noKra | 4.22 | var("without Krasnoyarsk")
+v_noBug | 4.50 | var("without Bugey")
+v_Rov | 4.26 | var("Rovno alone")
+v_Kra | 4.08 | var("Krasnoyarsk alone")
+v_KraP | 4.05 | var("Krasnoyarsk alone, divided by its proton rate, Huber-Mueller spectrum")
+kra_p_nc | 0.96 | V["Krasnoyarsk_over_protons"]["Huber-Mueller"]["k_NC"]
+kra_p_nc_e | 0.10 | V["Krasnoyarsk_over_protons"]["Huber-Mueller"]["k_NC_error"]
+v_b1_D11 | 3.63 | var("b1, Bugey neutron pairs, detection probability 0 or 0.41")
+v_b1_rovno | 3.26 | var("b1, Bugey neutron pairs, spread as at Rovno")
+v_b2_D11 | 2.51 | var("b2, Bugey neutron pairs, detection probability 0 or 0.41")
+v_b2_rovno | 2.18 | var("b2, Bugey neutron pairs, spread as at Rovno")
+v_b1_worst | 2.99 | var("b1 with four unfavourable choices, pairs: spread as at Rovno")
+v_b1_worst41 | 3.36 | var("b1 with four unfavourable choices, pairs: detection probability 0 or 0.41")
+v_noBug_worst | 4.20 | var("without Bugey, three unfavourable choices")
+v_noBug_worst_drift | 3.69 | var("without Bugey, three unfavourable choices, extrapolation error from the measured drift")
+v_b1_worst_drift | 2.64 | var("b1 with four unfavourable choices, pairs: spread as at Rovno, extrapolation error from the measured drift")
+v_b1_worst41_drift | 2.93 | var("b1 with four unfavourable choices, pairs: detection probability 0 or 0.41, extrapolation error from the measured drift")
+range_b1_low | 3.26 | V["range"]["b1"][0]
+range_b1_high | 5.28 | V["range"]["b1"][1]
+range_b2_low | 2.18 | V["range"]["b2"][0]
+range_b2_high | 4.33 | V["range"]["b2"][1]
+# --- phase 4: SNO 2005, systematics independent as in print
+s05_b1 | 6.16 | var("2005 b1, without spectrum assumption, systematics independent", "Z_2005")
+s05_b2 | 3.75 | var("2005 b2, without spectrum assumption, systematics independent", "Z_2005")
+s05_b3 | 5.11 | var("2005 b3, without spectrum assumption, systematics independent", "Z_2005")
+s05c_b1 | 6.44 | var("2005 b1, with spectrum assumption, systematics independent", "Z_2005")
+s05c_b2 | 3.75 | var("2005 b2, with spectrum assumption, systematics independent", "Z_2005")
+s05c_b3 | 5.30 | var("2005 b3, with spectrum assumption, systematics independent", "Z_2005")
+s05_b2_rovno | 2.79 | var("2005 b2, Bugey neutron pairs, spread as at Rovno, without spectrum assumption, systematics independent", "Z_2005")
+s05_b2_D11 | 3.09 | var("2005 b2, Bugey neutron pairs, detection probability 0 or 0.41, without spectrum assumption, systematics independent", "Z_2005")
+s05_b2_edge | 3.33 | var("2005 b2, printed Bugey rates and Kopeikin spectrum, without spectrum assumption, systematics independent", "Z_2005")
+s05_b2_drift | 3.28 | var("2005 b2, extrapolation error from the measured drift of CC, common to both reactions, without spectrum assumption, systematics independent", "Z_2005")
+s05_b2_drift0 | 3.04 | var("2005 b2, extrapolation error from the measured drift of CC, independent, without spectrum assumption, systematics independent", "Z_2005")
+s05_diff | 3.26 | V["SNO_2005"]["without_spectrum_assumption"]["NC_minus_CC"]
+s05_err | 0.43 | V["SNO_2005"]["without_spectrum_assumption"]["error_if_systematics_independent"]
+s05_err_printed | 0.43 | V["SNO_2005"]["without_spectrum_assumption"]["printed_combined_lower_side"]
+# --- Bugey counts
+bug_obs | 37.7 | V["Bugey_single_neutrons_per_day"]["observed"][0]
+bug_exp | 37.4 | V["Bugey_single_neutrons_per_day"]["expected_calculated_rate"]
+bug_F0 | 87 | V["Bugey_single_neutrons_per_day"]["expected_if_k_NC_removes_the_effect"]
+bug_factor | 4.0 | B["bugey"]["NC_above_threshold"]["ratio_printed_to_independent"]
+bug_factor_cc | 4.4 | B["bugey"]["CC_above_threshold"]["ratio_printed_to_independent"]
+bug_perfission | 6.8 | B["bugey"]["table7_antineutrinos_per_fission_2_to_8_MeV"]
+bug_nc | 3.29 | B["bugey"]["sigma_1e-44_per_fission"]["NC"]
+rov_nc | 2.72 | B["rovno1991"]["sigma_1e-44"]["NC"]
+# --- simulated data
+cov_b2_n | 191 | cov("b2, most likely", "3.21", "count_excess")
+cov_b2_T | 300000 | C["b2, most likely"]["simulated"]
+cov_b2_n2 | 364 | cov("b2, most likely", "3.21", "count_two_sided")
+cov_b2_exp2 | 398 | cov("b2, most likely", "3.21", "gaussian_two_sided") * C["b2, most likely"]["simulated"]
+cov_kNC | 1.25 | C["b2, most likely"]["k_NC"]
+cov_kCC | 0.70 | C["b2, most likely"]["k_CC"]
+cov_phi | 2.78 | C["b2, most likely"]["phi_e"]
+cov_b2_expected | 199 | cov("b2, most likely", "3.21", "gaussian_excess") * C["b2, most likely"]["simulated"]
+cov_b2_sigma | 3.22 | cov("b2, most likely", "3.21", "equivalent_sigma_excess")
+cov_worst | 3.21 | min(v["levels"]["3.21"]["equivalent_sigma_excess"] for v in C.values())
+cov_worst3 | 3.00 | min(v["levels"]["3.0"]["equivalent_sigma_excess"] for v in C.values())
+# --- Chen et al.
+chen_free | 4.96 | V["Chen_et_al"]["ours"]["NC_with_spectrum_constraint, systematics: True"]["L1A_free"]
+chen_free_unc | 2.52 | V["Chen_et_al"]["ours"]["NC_without_spectrum_constraint, systematics: True"]["L1A_free"]
+chen_reactor | 5.12 | V["Chen_et_al"]["ours"]["NC_with_spectrum_constraint, systematics: True"]["L1A_from_reactors"]
+# --- inputs that are only transcribed
+in_triggers_to_events | 6.5e-6 | 2928 / 450188649
+in_kra_nc | 3.09 | D["KRA2000"]["NC"][0]
+in_phi_b_2011 | 5.25 | S["combined_2011"]["PhiB"]["value"]
+in_ratio | 2.89 | S["phase1_2002"]["NC"]["value"] / S["phase1_2002"]["CC"]["value"]
+# --- phase 5: added with the text
+a_2005 | 7.69 | var("2005 a, without spectrum assumption, systematics independent", "Z_2005")
+fit_e_only | 2.13 | G["SNO"]["only_electron_calculated_rates"]["phi_e"]
+fit_meas_e | 2.60 | G["SNO"]["only_electron_measured_rates"]["phi_e"]
+fit_meas_kNC | 1.04 | G["SNO"]["only_electron_measured_rates"]["k_NC"]
+fit_meas_kCC | 0.78 | G["SNO"]["only_electron_measured_rates"]["k_CC"]
+fit_meas_NC | 2.71 | G["SNO"]["only_electron_measured_rates"]["prediction_CC_NC_ES"][1]
+fit_two_e | 1.76 | G["SNO"]["two_fluxes"]["phi_e"]
+calc_diff_nc | 0.8 | W["largest_difference_percent"]["NC"]
+calc_diff_cc | 1.3 | W["largest_difference_percent"]["CC"]
+react_low | 3.3 | E["reactor NC, Bugey fuel"]["MeV_5_50_95"][0]
+react_high | 7.1 | E["reactor NC, Bugey fuel"]["MeV_5_50_95"][2]
+sno_low | 5.9 | E["boron-8 NC, all energies (SNO)"]["MeV_5_50_95"][0]
+sno_high | 12.8 | E["boron-8 NC, all energies (SNO)"]["MeV_5_50_95"][2]
+b1_noflux | 4.60 | var("b1, both zero")
+rho_2002 | 0.75 | P["cases"]["a SNO's own errors"]["k_correlation"]
+bug_sig_nc | 2.5 | 1e44 * B["bugey"]["NC_above_threshold"]["sigma_from_independent_spectrum"]
+bug_sig_cc | 4.3 | 1e44 * B["bugey"]["CC_above_threshold"]["sigma_from_independent_spectrum"]
+bug_fold_nc | 300 | B["bugey"]["folding"]["NC"]["rate_with_table7"]
+bug_fold_ours | 81.3 | B["bugey"]["folding"]["NC"]["rate_with_independent_spectrum"]
+bug_pair_nc | 19 | 100 * B["bugey"]["two_neutron_efficiency"]["change_at_bound_NC_CC"][0]
+bug_pair_cc | 29 | -100 * B["bugey"]["two_neutron_efficiency"]["change_at_bound_NC_CC"][1]
+kra_calc_lamp | 0.93 | P["cases"]["b3 CC from Los Alamos"]["k_mean_NC_CC"][1]
+quad_cc | 1.5 | P["verdict"]["O2_input"]["quadrature_percent"]["CC_2002"]
+grow_drop_b2 | 2.9 | dr["b2"]["effect gone"]["growth_reactor_to_SNO"]
+cc_sno_pair | 4.53 | pair["CC and NC"]["b1"]
+sk_def_lo | 3.35 | es["SK 2024 against BP2000"]["Z"]
+sk_def_hi | 5.44 | es["SK 2024 against BPS09(GS)"]["Z"]
+sk_rat_lo | 0.40 | min(es[f"SK 2024 against {m}"]["ratio"] for m in ("BP2000", "BPS09(GS)", "BPS09(AGSS09)"))
+sk_rat_hi | 0.48 | max(es[f"SK 2024 against {m}"]["ratio"] for m in ("BP2000", "BPS09(GS)", "BPS09(AGSS09)"))
+tau_g | 0.47 | E["tau_neutrino_coupling_if_nothing_else_is_invisible"]["g"]
+tau_ge | 0.10 | E["tau_neutrino_coupling_if_nothing_else_is_invisible"]["error"]
+b2_noflux | 3.29 | var("b2, both zero")
+# --- after the external review (results/joint_fit.json)
+chen_reactor_unc | 3.11 | V["Chen_et_al"]["ours"]["NC_without_spectrum_constraint, systematics: True"]["L1A_from_reactors"]
+above_F0 | 3.6 | JF["above_8_MeV"]["multiplier_effect_gone_unit_rate_below"]
+above_Z3 | 1.63 | JF["above_8_MeV"]["multiplier_Z3"]["b1"]
+above_Z3_b2 | 1.07 | JF["above_8_MeV"]["multiplier_Z3"]["b2"]
+gof_b1_chi | 20.6 | min(JF["fit"]["b1"][q]["chi2_null"] for q in ("k", "ln k"))
+gof_b2_chi | 10.3 | min(JF["fit"]["b2"][q]["chi2_null"] for q in ("k", "ln k"))
+gof_b1 | 4.1 | min(JF["fit"]["b1"][q]["as_two_sided_standard_deviations"] for q in ("k", "ln k"))
+gof_b2 | 2.8 | min(JF["fit"]["b2"][q]["as_two_sided_standard_deviations"] for q in ("k", "ln k"))
+eps0_b1 | 4.22 | JF["Z_for_other_response_in_electron_scattering"]["b1"]["0.0"]
+eps0_b2 | 3.11 | JF["Z_for_other_response_in_electron_scattering"]["b2"]["0.0"]
+eps2_b1 | 4.26 | JF["Z_for_other_response_in_electron_scattering"]["b1"]["0.3118"]
+eps2_b2 | 2.94 | JF["Z_for_other_response_in_electron_scattering"]["b2"]["0.3118"]
+f_41 | 1.41 | JF["bugey_pairs"]["cases"]["0 or 0.41"]["f"]
+f_rovno | 1.59 | JF["bugey_pairs"]["cases"]["as at Rovno"]["f"]
+rovno_nc | 25 | 100 * JF["bugey_pairs"]["cases"]["as at Rovno"]["NC_change"]
+rovno_cc | 37 | -100 * JF["bugey_pairs"]["cases"]["as at Rovno"]["CC_change"]
+rovno_E | 0.385 | B["rovno1991"]["reading_amplitude_cut_on_singles_only"]["E"]
+f3_b1 | 1.76 | JF["bugey_pairs"]["f_at_which_Z_is_3"]["b1"]
+f3_b2 | 1.12 | JF["bugey_pairs"]["f_at_which_Z_is_3"]["b2"]
+rho_rov | -0.23 | P["measured_over_calculated"]["ROV1991"]["rho"]
+rho_kra | -0.41 | P["measured_over_calculated"]["KRA2000"]["rho"]
+rho_bug | -0.71 | P["measured_over_calculated"]["BUG2001"]["rho"]
+tail_nc | 0.8 | 100 * P["share_above_8_MeV_if_fit_extrapolated_U235"]["NC"]
+# --- after the second external review
+F0_chi2 | 6.3 | JF["NC_factor_effect_gone"]["chi2_only_electron_neutrinos"]
+muthr | 110 | ((105.6584 + 2 * 938.2721)**2 - 1875.6129**2) / (2 * 1875.6129)
